@@ -1,6 +1,6 @@
 from django.contrib import admin
 
-from PDApp9.models import (OS, App, AppScreenImage, CategoryApp, CategoryComic,
+from appstorex.models import (OS, App, AppScreenImage, CategoryApp, CategoryComic,
                            CategoryEbook, Comic, ComicScreenImage, Comment,
                            CommentComic, CommentEbook, Ebook, EbookScreenImage,
                            FeedbackApp, FeedbackComic, FeedbackCommon,

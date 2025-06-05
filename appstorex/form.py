@@ -8,9 +8,9 @@ from django.contrib.auth.models import User
 from django.core.exceptions import ObjectDoesNotExist
 from django.utils.translation import gettext_lazy as _
 
-from PDApp9.models import (OS, CategoryApp, CategoryComic, CategoryEbook,
+from appstorex.models import (OS, CategoryApp, CategoryComic, CategoryEbook,
                            OSVersion)
-from PDApp9Project.settings import MEDIA_ROOT
+from config.settings import MEDIA_ROOT
 
 
 class AccountForm(forms.Form):

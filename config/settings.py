@@ -18,7 +18,7 @@ ALLOWED_HOSTS = []
 DATABASES = {
     "default": {
         "ENGINE": "django.db.backends.sqlite3",
-        "NAME": BASE_DIR / "pdapp9.db",
+        "NAME": BASE_DIR / "appstorex.db",
     }
 }
 
@@ -61,8 +61,8 @@ MIDDLEWARE = [
     "django.middleware.cache.FetchFromCacheMiddleware",
 ]
 
-ROOT_URLCONF = "PDApp9Project.urls"
-WSGI_APPLICATION = "PDApp9Project.wsgi.application"
+ROOT_URLCONF = "config.urls"
+WSGI_APPLICATION = "config.wsgi.application"
 
 TEMPLATES = [
     {
@@ -94,7 +94,7 @@ INSTALLED_APPS = [
     "django.contrib.messages",
     "django.contrib.staticfiles",
     "captcha",
-    "PDApp9",
+    "appstorex",
     "django_comments",
 ]
 

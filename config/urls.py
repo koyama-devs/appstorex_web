@@ -6,10 +6,10 @@ from django.urls import include, path, re_path
 from django.views.generic import TemplateView
 from django.views.static import serve
 
-from PDApp9.feeds import (HotApps, HotComics, HotEbooks, MostDownloadApps,
+from appstorex.feeds import (HotApps, HotComics, HotEbooks, MostDownloadApps,
                           MostDownloadComics, MostDownloadEbooks, NewApps,
                           NewComics, NewEbooks)
-from PDApp9.views import *
+from appstorex.views import *
 
 site_media = os.path.join(os.path.dirname(__file__), "site_media")
 

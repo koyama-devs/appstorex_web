@@ -8,7 +8,7 @@ from django.shortcuts import get_object_or_404
 from django.template.loader import get_template
 from smtplib import SMTPException
 
-from PDApp9Project import settings as PDsettings
+from config import settings as PDsettings
 
 
 class UserPoint(models.Model):

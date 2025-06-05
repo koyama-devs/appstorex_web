@@ -4,8 +4,8 @@ from django.contrib.auth.models import User
 from django.shortcuts import render, get_object_or_404
 from django.template import RequestContext
 from django.template.loader import render_to_string
-from PDApp9.form import *
-from PDApp9.models import *
+from appstorex.form import *
+from appstorex.models import *
 from django.contrib.auth.decorators import login_required
 from datetime import datetime, timedelta
 from django.db.models import Q

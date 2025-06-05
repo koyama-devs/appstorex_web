@@ -8,7 +8,7 @@ if defined _OLD_CODEPAGE (
     "%SystemRoot%\System32\chcp.com" 65001 > nul
 )
 
-set VIRTUAL_ENV=C:\Users\hihig\OneDrive\Desktop\prok_study\20250531_PythonApp\PDApp9Project\venv
+set VIRTUAL_ENV=C:\Users\hihig\OneDrive\Desktop\prok_study\20250531_PythonApp\AppStoreX\venv
 
 if not defined PROMPT set PROMPT=$P$G
 
