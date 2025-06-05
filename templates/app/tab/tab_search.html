@@ -1,0 +1,150 @@
+<div id="tab-container" class="tab-container">
+	  <ul class='etabs'>
+	    <li class='tab' ><a href="#tab-search-apps">Ứng dụng</a></li>
+	    <li class='tab' ><a href="#tab-search-ebooks">Sách điện tử</a></li>
+	    <li class='tab' ><a href="#tab-search-comics">Truyện tranh</a></li>
+	  </ul>
+	  <div id="tabContent">
+	  	<div id="tab-search-apps" class="tabItem">
+			<div id="search-apps">
+				{% if apps %}
+					<ul class="apps">
+						{% for app in apps %}
+							<li>
+								{% include "app/app.html" %}
+							</li>
+						{% endfor %}
+					</ul>
+					{% if show_pagination and apps.paginator.num_pages > 1 %}
+			<div class="search-wrap-paging">
+				<div class="pagination">
+				    <span class="step-links">
+						<span class="app-page-link num-page-link">
+							{% load my_range %}
+							{% load inc %}	
+							{% if apps.paginator.num_pages > 3%}
+								{% if apps.has_previous %}
+		           			   		<a class="search-app-page-{{ apps.previous_page_number }} app-previous" href="?page_app={{ apps.previous_page_number }}">&lt;&lt;</a>
+		           			   {% endif %}
+								<span class="app-change-paging">
+							       {% for i in 3|times %}
+							           	<a class="search-app-page-{{ i|inc }}" href="?page_app={{ i|inc }}" >{{ i|inc }}</a>	 	
+							       {% endfor %}
+						       </span>
+						       {% if apps.has_next %}
+		           			   		<a class="search-app-page-{{ apps.next_page_number }} next" href="?page_app={{ apps.next_page_number }}">&gt;&gt;</a>
+		           			   {% endif %}
+						       <a class="search-app-page-{{ apps.paginator.num_pages }} app-last" href="?page_app={{ apps.paginator.num_pages }}" >Trang cuối</a>	
+							   <input type="hidden" name="app-last" value="{{ apps.paginator.num_pages }}" />
+							 {% else %}
+								 <span class="app-change-paging">
+								      {% for i in apps.paginator.num_pages|times %}
+								          <a class="search-app-page-{{ i|inc }}" href="?page_app={{ i|inc }}" >{{ i|inc }}</a>	 	
+								      {% endfor %}
+							     </span>
+								 <input type="hidden" name="app-last" value="{{ apps.paginator.num_pages }}" />
+							 {% endif %}
+								</span>
+						    </span>
+						</div>
+						</div>
+					{% endif %}
+				{% endif %}
+			</div>
+	    </div>
+	    <div id="tab-search-ebooks" class="tabItem">
+			<div id="search-ebooks">
+				{% if ebooks %}
+					<ul class="ebooks">
+						{% for ebook in ebooks %}
+							<li>
+								{% include "ebook/ebook.html" %}
+							</li>
+						{% endfor %}
+					</ul>
+					{% if show_pagination and ebooks.paginator.num_pages > 1 %}
+			<div class="search-wrap-paging">
+				<div class="pagination">
+				    <span class="step-links">
+						<span class="ebook-page-link num-page-link">
+							{% load my_range %}
+							{% load inc %}	
+							{% if ebooks.paginator.num_pages > 3%}
+								{% if ebooks.has_previous %}
+		           			   		<a class="search-ebook-page-{{ ebooks.previous_page_number }} ebook-previous" href="?page_ebook={{ ebooks.previous_page_number }}">&lt;&lt;</a>
+		           			   {% endif %}
+								<span class="ebook-change-paging">
+							       {% for i in 3|times %}
+							           	<a class="search-ebook-page-{{ i|inc }}" href="?page_ebook={{ i|inc }}" >{{ i|inc }}</a>	 	
+							       {% endfor %}
+						       </span>
+						       {% if ebooks.has_next %}
+		           			   		<a class="search-ebook-page-{{ ebooks.next_page_number }} next" href="?page_ebook={{ ebooks.next_page_number }}">&gt;&gt;</a>
+		           			   {% endif %}
+						       <a class="search-ebook-page-{{ ebooks.paginator.num_pages }} ebook-last" href="?page_ebook={{ ebooks.paginator.num_pages }}" >Trang cuối</a>	
+							   <input type="hidden" name="ebook-last" value="{{ ebooks.paginator.num_pages }}" />
+							 {% else %}
+								 <span class="ebook-change-paging">
+								      {% for i in ebooks.paginator.num_pages|times %}
+								          <a class="search-ebook-page-{{ i|inc }}" href="?page_ebook={{ i|inc }}" >{{ i|inc }}</a>	 	
+								      {% endfor %}
+							     </span>
+								 <input type="hidden" name="ebook-last" value="{{ ebooks.paginator.num_pages }}" />
+							 {% endif %}
+								</span>
+						    </span>
+						</div>
+						</div>
+					{% endif %}
+				{% endif %}
+			</div>
+		</div>
+		<div id="tab-search-comics" class="tabItem">
+			<div id="search-comics">
+				{% if comics %}
+					<ul class="comics">
+						{% for comic in comics %}
+							<li>
+								{% include "comic/comic.html" %}
+							</li>
+						{% endfor %}
+					</ul>
+					{% if show_pagination and comics.paginator.num_pages > 1 %}
+			<div class="search-wrap-paging">
+				<div class="pagination">
+				    <span class="step-links">
+						<span class="comic-page-link num-page-link">
+							{% load my_range %}
+							{% load inc %}	
+							{% if comics.paginator.num_pages > 3%}
+								{% if comics.has_previous %}
+		           			   		<a class="search-comic-page-{{ comics.previous_page_number }} comic-previous" href="?page_comic={{ comics.previous_page_number }}">&lt;&lt;</a>
+		           			   {% endif %}
+								<span class="comic-change-paging">
+							       {% for i in 3|times %}
+							           	<a class="search-comic-page-{{ i|inc }}" href="?page_comic={{ i|inc }}" >{{ i|inc }}</a>	 	
+							       {% endfor %}
+						       </span>
+						       {% if comics.has_next %}
+		           			   		<a class="search-comic-page-{{ comics.next_page_number }} next" href="?page_comic={{ comics.next_page_number }}">&gt;&gt;</a>
+		           			   {% endif %}
+						       <a class="search-comic-page-{{ comics.paginator.num_pages }} comic-last" href="?page_comic={{ comics.paginator.num_pages }}" >Trang cuối</a>	
+							   <input type="hidden" name="comic-last" value="{{ comics.paginator.num_pages }}" />
+							 {% else %}
+								 <span class="comic-change-paging">
+								      {% for i in comics.paginator.num_pages|times %}
+								          <a class="search-comic-page-{{ i|inc }}" href="?page_comic={{ i|inc }}" >{{ i|inc }}</a>	 	
+								      {% endfor %}
+							     </span>
+								 <input type="hidden" name="comic-last" value="{{ comics.paginator.num_pages }}" />
+							 {% endif %}
+								</span>
+						    </span>
+						</div>
+						</div>
+					{% endif %}
+				{% endif %}
+			</div>
+		</div>
+	  </div>
+	</div>

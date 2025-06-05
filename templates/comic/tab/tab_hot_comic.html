@@ -1,0 +1,45 @@
+﻿
+
+			<div id="hot-comic">
+				<ul class="comics">
+					{% for comic in hot_comic_list %}
+						<li>
+							{% include "comic/comic.html" %}
+						</li>
+					{% endfor %}
+				</ul>
+			</div>
+			
+			{% if show_pagination and hot_comic_list.paginator.num_pages > 1 %}
+				<div class="pagination">
+				    <span class="step-links">
+						<span class="hot-page-link num-page-link">
+							   {% load my_range %}
+							{% load inc %}	
+							{% if hot_comic_list.paginator.num_pages > 3%}
+								{% if hot_comic_list.has_previous %}
+		           			   		<a class="hot-comic-page-{{ hot_comic_list.previous_page_number }} hot-previous" href="?page_hot={{ hot_comic_list.previous_page_number }}">&lt;&lt;</a>
+		           			   {% endif %}
+								<span class="hot-change-paging">
+							       {% for i in 3|times %}
+							           	<a class="hot-comic-page-{{ i|inc }}" href="?page_hot={{ i|inc }}" >{{ i|inc }}</a>	 	
+							       {% endfor %}
+						       </span>
+						       {% if hot_comic_list.has_next %}
+		           			   		<a class="hot-comic-page-{{ hot_comic_list.next_page_number }} next" href="?page_hot={{ hot_comic_list.next_page_number }}">&gt;&gt;</a>
+		           			   {% endif %}
+						       <a class="hot-comic-page-{{ hot_comic_list.paginator.num_pages }} hot-last" href="?page_hot={{ hot_comic_list.paginator.num_pages }}" >Trang cuối</a>	
+							   <input type="hidden" name="hot-last" value="{{ hot_comic_list.paginator.num_pages }}" />
+							 {% else %}
+								 <span class="hot-change-paging">
+								      {% for i in hot_comic_list.paginator.num_pages|times %}
+								          <a class="hot-comic-page-{{ i|inc }}" href="?page_hot={{ i|inc }}" >{{ i|inc }}</a>	 	
+								      {% endfor %}
+							     </span>
+								 <input type="hidden" name="hot-last" value="{{ hot_comic_list.paginator.num_pages }}" />
+							 {% endif %}
+						</span>
+				    </span>
+				</div>
+			{% endif %}
+	

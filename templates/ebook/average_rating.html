@@ -1,0 +1,10 @@
+	<span id="r_score">
+	{% if ebook.rating_avgScore == 0.0 %}
+		0
+	{% else %}
+		{{ ebook.rating_avgScore }}
+	{% endif %}
+	</span>
+	<input type="hidden" id="avgScore" value="{{ ebook.rating_avgScore }}" />
+	<input type="hidden" id="ebook_id_value" value="{{ ebook.id }}" />
+	<input type="hidden" id="ebook_rating_count" value="{{ ebook.rating_count }}" />

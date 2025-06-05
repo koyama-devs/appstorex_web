@@ -1,0 +1,8 @@
+<form id="comic-save-form" method="post" action="/save_comic/" enctype="multipart/form-data">
+	{% csrf_token %}
+	{{ formSaveComic.as_p }}
+	<input id="submit-comic" type="submit" value="Đăng"/>
+	{% if comic_id %}
+	<input type="hidden" id="comic_id" value="{{ comic_id }}" />
+	{% endif %}
+</form>

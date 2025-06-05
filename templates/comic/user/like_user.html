@@ -1,0 +1,9 @@
+{% if user.username %}
+	{% if user_like.like %}
+		<a id="like-btn" href="javascript:;" onclick="click_like({{ comic.id }});" class="like" style="display: none;"></a>
+		<a id="undo-like-btn" href="javascript:;" onclick="click_undo_like({{ comic.id }});" class="like"></a>
+	{% else %}
+		<a id="like-btn" href="javascript:;" onclick="click_like({{ comic.id }});" class="like"></a>
+		<a id="undo-like-btn" href="javascript:;" onclick="click_undo_like({{ comic.id }});" class="like" style="display: none;"></a>
+	{% endif %}
+{% endif %}

@@ -1,0 +1,32 @@
+<div class="ebooks review">
+		<div class="snippet-ebook-info">
+		<div class="snippet-tall">
+			{% if ebook.image != "" %}
+<img src="/site_media/{{ ebook.image }}" />
+			{% else %}
+<img src="/site_media/images/no-img-ebook.jpg" class="photo"/>
+			{% endif %}
+		</div>
+		<div id="statistic-ebook">
+			<span class="statistic" class="episode">
+				<img src="/site_media/images/icon/statistic/version.png" />{{ ebook.newest_episode }}</span>
+			<span class="statistic" class="capicity">
+				<img src="/site_media/images/icon/statistic/capicity.png" />{{ ebook.capicity }}</span>
+		</div>
+		<div id="review-info">
+						<input type="hidden" value="{{ ebook.id }}" class="ebook_id" />
+					<ul class="tags">
+							<li>
+								<a href="{{ ebook.link}}">{{ ebook.name | escape}} 
+								</a>
+							</li>
+					</ul>
+				{% if  show_edit %}
+					<a href="/save_ebook/?url={{ ebook.link | escape}}" class="edit"></a>
+				{% endif %}
+		</div>
+	</div>	
+</div>
+<div>
+	<a href="javascript:;" onclick="addNewEbook();" class="addNewButton"></a>
+</div>

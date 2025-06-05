@@ -1,0 +1,45 @@
+	<div id="search-comics">
+				{% if comics %}
+					<ul class="comics">
+						{% for comic in comics %}
+							<li>
+								{% include "comic/comic.html" %}
+							</li>
+						{% endfor %}
+					</ul>
+					{% if show_pagination and comics.paginator.num_pages > 1 %}
+			<div class="search-wrap-paging">
+				<div class="pagination">
+				    <span class="step-links">
+						<span class="comic-page-link num-page-link">
+							{% load my_range %}
+							{% load inc %}	
+							{% if comics.paginator.num_pages > 3%}
+								{% if comics.has_previous %}
+		           			   		<a class="search-comic-page-{{ comics.previous_page_number }} comic-previous" href="?page_comic={{ comics.previous_page_number }}">&lt;&lt;</a>
+		           			   {% endif %}
+								<span class="comic-change-paging">
+							       {% for i in 3|times %}
+							           	<a class="search-comic-page-{{ i|inc }}" href="?page_comic={{ i|inc }}" >{{ i|inc }}</a>	 	
+							       {% endfor %}
+						       </span>
+						       {% if comics.has_next %}
+		           			   		<a class="search-comic-page-{{ comics.next_page_number }} next" href="?page_comic={{ comics.next_page_number }}">&gt;&gt;</a>
+		           			   {% endif %}
+						       <a class="search-comic-page-{{ comics.paginator.num_pages }} comic-last" href="?page_comic={{ comics.paginator.num_pages }}" >Trang cuối</a>	
+							   <input type="hidden" name="comic-last" value="{{ comics.paginator.num_pages }}" />
+							 {% else %}
+								 <span class="comic-change-paging">
+								      {% for i in comics.paginator.num_pages|times %}
+								          <a class="search-comic-page-{{ i|inc }}" href="?page_comic={{ i|inc }}" >{{ i|inc }}</a>	 	
+								      {% endfor %}
+							     </span>
+								 <input type="hidden" name="comic-last" value="{{ comics.paginator.num_pages }}" />
+							 {% endif %}
+								</span>
+						    </span>
+						</div>
+						</div>
+					{% endif %}
+				{% endif %}
+			</div>

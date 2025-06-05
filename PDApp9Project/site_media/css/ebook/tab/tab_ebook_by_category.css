@@ -1,0 +1,64 @@
+#detail-main-content{
+	width: 740px !important;
+	margin:20px 0 0 22px;
+}	
+.tab { 
+	display: inline-block;
+    float: left;
+    height: 40px;
+    margin: 0;
+    width: 185px; 
+    text-align: center;
+    vertical-align: center !important;
+}
+.tab a { 
+	font-size: 18px; 
+    cursor: pointer;
+    display: block;
+    height: 200px;
+    padding: 7px 0 0 0;
+	color: #eee;
+}
+.tab img{
+	height: 200px;
+	width: 153px;
+}
+.tab a:hover { text-decoration: none;; }
+.tab.active {    
+	background: none repeat scroll 0 0 rgba(0, 0, 0, 0.2);
+    box-shadow: 1px 2px 1px rgba(0, 0, 0, 0.75) inset;
+    border-color: #666; 
+    z-index: 999;
+	height: 200px;
+    }
+.tab a.active { font-weight: bold; color: #0099cc !important;}
+.tab-container .panel-container { background: #fff; border: solid #666 1px; padding: 10px; -moz-border-radius: 0 4px 4px 4px; -webkit-border-radius: 0 4px 4px 4px; }
+
+
+.etabs{
+    border-bottom: 0 solid #3D3D3D;
+    cursor: default;
+    height: 200px;
+    list-style: none outside none;
+    margin: 0;
+    outline: medium none;
+    padding: 0;
+    width:680px;
+}
+
+.tab-container ul{
+	width: 740px;
+}
+
+.tab-content{
+background: url("/site_media/images/ebook/bg/wallpaper_ebook.png") repeat-y scroll center top rgba(0, 0, 0, 0);
+    box-shadow: 0 0 5px #222222;
+    border-color: #666666;
+    width: 720px;
+    min-height: 680px;
+    padding: 0 10px;
+    border-top: none;
+}
+#t-content{
+	padding: 0 20px;
+}

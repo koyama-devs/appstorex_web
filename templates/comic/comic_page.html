@@ -1,0 +1,36 @@
+{% extends "comic/comic_base.html" %}
+{% block title %} Truyện tranh{% endblock %}
+{% block head %}{% endblock %}
+{% block external %}
+	<link rel="stylesheet" href="/site_media/css/comic/category/category.css" type="text/css"/>
+	<link rel="stylesheet" href="/site_media/css/comic/tab/tab_comic_by_category.css" type="text/css"/>
+	<link rel="stylesheet" href="/site_media/css/bxslider/jquery.bxslider.css" type="text/css"/>
+	<script type="text/javascript" src="/site_media/js/bxslider/jquery.bxslider.min.js"></script>
+	<script type="text/javascript" src="/site_media/js/comic/category/category.js"></script>
+	<script type="text/javascript" src="/site_media/js/tab/jquery.easytabs.min.js"></script>
+	<script type="text/javascript" src="/site_media/js/app/ratingApp/jquery.raty.js"></script>
+	
+{% endblock %}
+{% block link_rss %}/feeds/recent/{% endblock %}
+{% block content %}
+	<div id="main-content">
+		<div id="comic-header">
+		</div>
+		<div id="bxslider">
+			<ul class="bxslider">
+				<li><a href=""><img src="/site_media/images/comic/bxslider/pic1.png" /></a></li>
+				<li><a href=""><img src="/site_media/images/comic/bxslider/pic2.png" /></a></li>
+				<li><a href=""><img src="/site_media/images/comic/bxslider/pic3.png" /></a></li>
+			</ul>
+		</div>
+		<div id="category-comic">
+			{% include "comic/category/category_list.html" %}
+		</div>
+		<div id="detail-main-content">
+			{% include "comic/tab/tab_home.html" %}
+		</div>
+	</div>
+	<div id="sidebar">
+		{% include 'comic/tag_comic_cloud_page.html' %}
+	</div>
+{% endblock %}

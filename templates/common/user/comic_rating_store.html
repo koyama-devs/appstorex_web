@@ -1,0 +1,48 @@
+
+		<div id="tab-rated-comics" class="tabItem">
+			<div id="rated-comics">
+				{% if rated_comics %}
+					<ul class="comics">
+						{% for comic in rated_comics %}
+							<li>
+								{% include "comic/comic.html" %}
+							</li>
+						{% endfor %}
+					</ul>
+			{% if show_pagination and rated_comics.paginator.num_pages > 1 %}
+			<div class="rated-wrap-paging">
+				<div class="pagination">
+				    <span class="step-links">
+						<span class="comic-page-link num-page-link">
+							{% load my_range %}
+							{% load inc %}	
+							{% if rated_comics.paginator.num_pages > 3%}
+								{% if rated_comics.has_previous %}
+		           			   		<a class="comic-comic-page-{{ rated_comics.previous_page_number }} comic-previous" href="?page_comic={{ rated_comics.previous_page_number }}">&lt;&lt;</a>
+		           			   {% endif %}
+								<span class="comic-change-paging">
+							       {% for i in 3|times %}
+							           	<a class="comic-comic-page-{{ i|inc }}" href="?page_comic={{ i|inc }}" >{{ i|inc }}</a>	 	
+							       {% endfor %}
+						       </span>
+						       {% if rated_comics.has_next %}
+		           			   		<a class="comic-comic-page-{{ rated_comics.next_page_number }} next" href="?page_comic={{ rated_comics.next_page_number }}">&gt;&gt;</a>
+		           			   {% endif %}
+						       <a class="comic-comic-page-{{ rated_comics.paginator.num_pages }} comic-last" href="?page_comic={{ rated_comics.paginator.num_pages }}" >Trang cuối</a>	
+							   <input type="hidden" name="comic-last" value="{{ rated_comics.paginator.num_pages }}" />
+							 {% else %}
+								 <span class="comic-change-paging">
+								      {% for i in rated_comics.paginator.num_pages|times %}
+								          <a class="comic-comic-page-{{ i|inc }}" href="?page_comic={{ i|inc }}" >{{ i|inc }}</a>	 	
+								      {% endfor %}
+							     </span>
+								 <input type="hidden" name="comic-last" value="{{ rated_comics.paginator.num_pages }}" />
+							 {% endif %}
+								</span>
+						    </span>
+						</div>
+						</div>
+					{% endif %}
+				{% endif %}
+			</div>
+		</div>

@@ -1,0 +1,12 @@
+﻿{% if apps %}
+	<ul class="apps">
+		{% for app in apps %}
+			<li>
+				{% include "app/app.html" %}
+			</li>
+		{% endfor %}
+	</ul>
+{% else  %}
+	<p>Không tìm thấy ứng dụng nào!</p>
+{% endif %}
+

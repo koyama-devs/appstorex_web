@@ -1,0 +1,48 @@
+
+		<div id="tab-favorite-ebooks" class="tabItem">
+			<div id="favorite-ebooks">
+				{% if favorite_ebooks %}
+					<ul class="ebooks">
+						{% for ebook in favorite_ebooks %}
+							<li>
+								{% include "ebook/ebook.html" %}
+							</li>
+						{% endfor %}
+					</ul>
+			{% if show_pagination and favorite_ebooks.paginator.num_pages > 1 %}
+			<div class="favorite-wrap-paging">
+				<div class="pagination">
+				    <span class="step-links">
+						<span class="ebook-page-link num-page-link">
+							{% load my_range %}
+							{% load inc %}	
+							{% if favorite_ebooks.paginator.num_pages > 3%}
+								{% if favorite_ebooks.has_previous %}
+		           			   		<a class="favorite-ebook-page-{{ favorite_ebooks.previous_page_number }} ebook-previous" href="?page_ebook={{ favorite_ebooks.previous_page_number }}">&lt;&lt;</a>
+		           			   {% endif %}
+								<span class="ebook-change-paging">
+							       {% for i in 3|times %}
+							           	<a class="favorite-ebook-page-{{ i|inc }}" href="?page_ebook={{ i|inc }}" >{{ i|inc }}</a>	 	
+							       {% endfor %}
+						       </span>
+						       {% if favorite_ebooks.has_next %}
+		           			   		<a class="favorite-ebook-page-{{ favorite_ebooks.next_page_number }} next" href="?page_ebook={{ favorite_ebooks.next_page_number }}">&gt;&gt;</a>
+		           			   {% endif %}
+						       <a class="favorite-ebook-page-{{ favorite_ebooks.paginator.num_pages }} ebook-last" href="?page_ebook={{ favorite_ebooks.paginator.num_pages }}" >Trang cuối</a>	
+							   <input type="hidden" name="ebook-last" value="{{ favorite_ebooks.paginator.num_pages }}" />
+							 {% else %}
+								 <span class="ebook-change-paging">
+								      {% for i in favorite_ebooks.paginator.num_pages|times %}
+								          <a class="favorite-ebook-page-{{ i|inc }}" href="?page_ebook={{ i|inc }}" >{{ i|inc }}</a>	 	
+								      {% endfor %}
+							     </span>
+								 <input type="hidden" name="ebook-last" value="{{ favorite_ebooks.paginator.num_pages }}" />
+							 {% endif %}
+								</span>
+						    </span>
+						</div>
+						</div>
+					{% endif %}
+				{% endif %}
+			</div>
+		</div>

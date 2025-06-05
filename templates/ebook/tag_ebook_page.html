@@ -1,0 +1,22 @@
+{% extends "ebook/ebook_base.html" %}
+{% block title %} Tag: {{ tag_name | escape }} {% endblock %}
+{% block head %} Các sách điện tử cho thẻ: {{ tag_name | escape}} 
+	<input type="hidden" name="tag_name" value="{{ tag_name }}">
+{% endblock %}
+{% block external %}
+	<script type="text/javascript" src="/site_media/ebook/ratingEbook/jquery.raty.js"></script>
+	<script type="text/javascript" src="/site_media/js/app/ratingApp/jquery.raty.js"></script>
+	<script type="text/javascript" src="/site_media/js/ebook/ratingEbook/load_rating_ebook.js"></script>
+{% endblock %}
+{% block content %}
+	<div id="header-page"></div>
+	<div id="body-page">
+		<div id="main-body">
+			{% include "ebook/tag_ebook.html" %}
+		</div>
+		<div id="sidebar-body">
+			<img src="/site_media/images/bg/tieu_de_app.png" alt=""/>
+			<span id="ten-the">{{ tag_name | escape }}</span>
+		</div>	
+	</div>
+{% endblock %}

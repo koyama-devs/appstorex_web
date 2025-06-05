@@ -1,0 +1,11 @@
+<h2>Tương tự</h2>
+{% if the_same_app_list %}
+	<ul class="apps">
+		{% for app in the_same_app_list %}
+			<li>
+				{% include "app/app.html" %}
+			</li>
+		{% endfor %}
+	</ul>
+{% endif %}
+

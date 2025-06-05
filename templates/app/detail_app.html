@@ -1,0 +1,88 @@
+{% extends "app/app_base.html" %}
+{% block external %}
+	<link rel="stylesheet" href="/site_media/css/app/tab/tab.css" type="text/css"/>
+	<script type="text/javascript" src="/site_media/js/app/comment/comment.js"></script>
+	<script type="text/javascript" src="/site_media/js/app/detail_app/detail_app.js"></script>
+	<script type="text/javascript" src="/site_media/js/app/ratingApp/ratingApp.js"></script>
+	<script type="text/javascript" src="/site_media/js/app/ratingApp/jquery.raty.js"></script>
+	<script type="text/javascript" src="/site_media/js/tab/jquery.easytabs.min.js"></script>
+	<script type="text/javascript" src="/site_media/js/ebook/os/os.js"></script>
+	
+	<link rel="stylesheet" href="/site_media/css/bxslider/jquery.bxslider.css" type="text/css"/>
+	<script type="text/javascript" src="/site_media/js/bxslider/jquery.bxslider.min.js"></script>
+{% endblock %}
+{% block link_rss %}{% endblock %}
+{% block title %}Detail App {% endblock %}
+{% block head %} Chi Tiết {% endblock %}
+{% load comments %}
+{% block content %}	
+{% load i18n %}
+<div id="detail_app">
+	<div id="item_header">
+		<p id="rating-error" class="error" style="width: 96%; display: none;"></p>
+			<p id="rating-success" class="success" style="width: 96%; display: none;"></p>
+		<div id="item_intro">
+			<div id="item_icon"><img src="/site_media/{{ app.image }}" class="photo_detail" /></div>
+			<div id="item_name">
+				<h1>{{ app.name }}</h1>
+			</div>
+			<div id="fixed_score"></div>
+			<span id="like-user">
+				{% include "app/user/like_user.html" %}
+			</span>
+			<a class="link-download_detail" href="javascript:void(0);" onclick="openLinkDowload('{{ app.link }}', {{ app.id }});">
+			{% if app.point == 0 %}
+				<span class="price-btn">Miễn phí - Tải</span>
+			{% else %}
+				<span class="price-btn">{{ app.point }} Điểm - Tải</span>
+			{% endif %}
+			</a>
+		</div>
+		<div id="item_info">
+			<div id="item_meta_info">
+				<ul>
+					{% if app.publish_date %}
+						<li><span>Ngày phát hành: </span>{{ app.publish_date }}</li>
+					{% endif %}
+						<li><span>Phiên bản: </span>{{ app.newest_version }}</li>
+					{% if app.osVersion.all %}
+						<li><span>Hệ điều hành: </span>
+							{% for osVersion in app.osVersion.all %}
+								{{ osVersion }}
+							{% endfor %}
+						</li>
+					{% else %}
+						<li><span>Hệ điều hành: </span>
+							{% for os in app.os.all %}
+								{{ os }}
+							{% endfor %}
+						</li>
+					{% endif %}
+					<li><span>Thể loại: </span>{{ app.category }}</li>
+					<li><span>Dung lượng: </span>{{ app.capicity }}</li>
+				</ul>
+			</div>
+			<div id="item_rate">
+				<span>Điểm đánh giá</span>
+				<div id="average-rating-value">
+					<div id="score">
+						{% include "app/average_rating.html" %}
+					</div>
+					<span id="app{{ app.id }}" style="width: 100px; cursor: pointer;display:block; height: 30px;">
+					</span>	
+					<div id="count">
+						<img src="/site_media/images/user.png" alt="rating_users" />
+						<div id="rating_count">{{ app.rating_count }}</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div id="item_content">
+		<div id="same-apps">
+			{% include "app/same_apps/same_apps.html" %}
+		</div>
+		{% include "app/tab/tab_detail_app.html" %}
+	</div>
+</div>
+{% endblock %}

@@ -1,0 +1,53 @@
+<div id="tab-container" class="tab-container">
+  <ul class='etabs'>
+    <li class='tab' id="eb-des"><a href="#tab-description">Nội dung</a></li>
+    <li class='tab' id="eb-cmt"><a href="#tab-comment">Bình luận</a></li>
+    <li class='tab' id="eb-fb"><a href="#tab-feedback">Thắc mắc</a></li>
+  </ul>
+  <div id="tabContent">
+  	<div id="decoration"></div>
+  	<div id="tab-description" class="tabItem">
+  		{% if comic.screen_images.all %}
+   		<h1>Ảnh màn hình</h1>
+   		<div id="screen-img">
+   			<div id="bxslider">
+				<ul class="bxslider">
+					{% for screen_img in comic.screen_images.all %}
+						<li><img src="/site_media/{{ screen_img.image.name }}" /></li>
+					{% endfor %}
+				</ul>
+			</div>
+   		</div>
+   		{% endif %}
+   		
+		<div id="description">
+			{{ comic.description | linebreaks  }}
+		</div>
+  	</div>
+  <div id="tab-comment" class="tabItem">
+		<div id="comment">
+			<p id="comment-error" class="error" style="width: 96%; display: none;"></p>
+			<p id="comment-success" class="success" style="width: 96%; display: none;"></p>
+			<textarea class="areaReview" id="txtareaComment" onfocus="closeLogin();" name="textarea"></textarea>
+			<span class="captcha">
+			 {{ formCaptcha.as_p }}
+			 <input type="button" id="captcha_refresh" value="" onclick="refreshCaptcha();"/>
+            </span>
+            <input type="submit" class="btSendCm" value="Gửi bình luận" id="submit-button" onclick="addCommentComic({{ comic.id }});">
+            <div id="comment-list">
+            	{% include "comic/comment/comment_list.html" %}
+			</div>
+		</div>
+  </div>
+  <div id="tab-feedback" class="tabItem">
+		<div id="feedbackC">
+			<p id="feedback-error" class="error" style="width: 96%; display: none;"></p>
+			<p id="feedback-success" class="success" style="width: 96%; display: none;"></p>
+			{% csrf_token %}
+			{{ feedbackForm.as_p }}
+			<input type="button" onclick="refreshCaptchaC();" value="" id="captcha_refresh_c">
+			<input type="submit" class="btSendFeedback" value="Gửi ý kiến" id="btnFeedback" onclick="addFeedbackComic({{ comic.id }});">
+		</div>
+  </div>
+  </div>
+</div>

@@ -1,0 +1,9 @@
+{% extends "comic/comic_base.html" %}
+{% block external %}
+	<script type="text/javascript" src="/site_media/js/ajaxForm/jquery.form.js"> </script>
+{% endblock %}
+{% block title %} Đăng Truyện Tranh {% endblock %}
+{% block head %} Đăng Truyện Tranh {% endblock %}
+{% block content %}
+ 	{% include 'comic/comic_save_form.html' %}
+{% endblock %}

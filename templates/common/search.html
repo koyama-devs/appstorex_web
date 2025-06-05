@@ -1,0 +1,48 @@
+﻿{% extends "ebook/ebook_base.html" %}
+{% block external %}
+	<link rel="stylesheet" href="/site_media/css/search/search.css" type="text/css"/>
+	<link type="text/css" href="/site_media/css/app/app_list/app_list.css" rel="stylesheet">
+	<link type="text/css" href="/site_media/css/comic/comic_list/comic_list.css" rel="stylesheet">
+	<link rel="stylesheet" href="/site_media/css/app/tab/tab_search.css" type="text/css"/>
+	
+	<script type="text/javascript" src="/site_media/js/app/app_list/app_list.js"></script>
+	<script type="text/javascript" src="/site_media/js/comic/comic_list/comic_list.js"></script>
+	<script type="text/javascript" src="/site_media/js/app/ratingApp/jquery.raty.js"></script>
+	<script type="text/javascript" src="/site_media/js/app/ratingApp/load_rating_app.js"></script>
+	<script type="text/javascript" src="/site_media/js/ebook/ratingEbook/load_rating_ebook.js"></script>
+	<script type="text/javascript" src="/site_media/js/comic/ratingComic/load_rating_comic.js"></script>
+	<script src="/site_media/js/tab/jquery.easytabs.min.js" type="text/javascript"></script>
+{% endblock %}
+{% block title %} Search{% endblock %}
+{% block head %} 
+	{% if keyword %}
+		Kết quả tìm kiếm theo từ khóa '{{ keyword }}'
+		<input type="hidden" name="keyword" value="{{ keyword }}" />
+	{% else %}
+		Không tìm thấy từ khóa tìm kiếm
+	{% endif %} 
+{% endblock %}
+
+{% block content %}
+	<div id="bg-result-search">
+	    <div id="search-results">
+		{% if show_tab %}
+			{% include "app/tab/tab_search.html" %}
+			<input type="hidden" name="has-tab" value="1" />
+		{% else %}
+
+		    	{% if apps%}
+		    		{% include 'common/search/tab_search_app.html' %}
+		    	{% endif %}
+		    	{% if ebooks %}
+		    		{% include 'common/search/tab_search_ebook.html' %}
+		    	{% endif %}
+		    	{% if comics %}
+		    		{% include 'common/search/tab_search_comic.html' %}
+		    	{% endif %}
+		    	
+		    	<input type="hidden" name="has-tab" value="0" />
+	 	{% endif %}
+	    </div>
+	 </div>   
+{% endblock %}

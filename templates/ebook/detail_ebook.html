@@ -1,0 +1,84 @@
+{% extends "ebook/ebook_base.html" %}
+{% block external %}
+	<link rel="stylesheet" href="/site_media/css/ebook/tab/tab.css" type="text/css"/>
+	<script type="text/javascript" src="/site_media/js/ebook/comment/comment.js"></script>
+	<script type="text/javascript" src="/site_media/js/ebook/detail_ebook/detail_ebook.js"></script>
+	<script type="text/javascript" src="/site_media/js/ebook/ratingEbook/ratingEbook.js"></script>
+	<script type="text/javascript" src="/site_media/js/app/ratingApp/jquery.raty.js"></script>
+	<script type="text/javascript" src="/site_media/js/tab/jquery.easytabs.min.js"></script>
+	
+	<link rel="stylesheet" href="/site_media/css/bxslider/jquery.bxslider.css" type="text/css"/>
+	<script type="text/javascript" src="/site_media/js/bxslider/jquery.bxslider.min.js"></script>
+	
+{% endblock %}
+{% block link_rss %}{% endblock %}
+{% block title %}Chi Tiết {% endblock %}
+{% block head %} Chi Tiết {% endblock %}
+{% load comments %}
+{% block content %}	
+{% load i18n %}
+<div id="detail_ebook">
+	<div id="item_header">
+		<p id="rating-error" class="error" style="width: 96%; display: none;"></p>
+			<p id="rating-success" class="success" style="width: 96%; display: none;"></p>
+		<div id="item_intro">
+			<div id="item_icon"><img src="/site_media/{{ ebook.image }}" class="photo_detail" /></div>
+			<div id="item_name">
+				<h1>{{ ebook.name }}</h1>
+			</div>
+			<div id="item_author">
+				<span>{{ ebook.author }}</span>
+			</div>
+			<div id="fixed_score"></div>
+			<span id="like-user">
+				{% include "ebook/user/like_user.html" %}
+			</span>
+			<a class="link-download_detail" href="javascript:void(0);" onclick="openLinkDowload('{{ ebook.link }}', {{ ebook.id }});">
+			{% if ebook.point == 0 %}
+				<span class="price-btn">Miễn phí - Tải</span>
+			{% else %}
+				<span class="price-btn">{{ ebook.point }} Điểm - Tải</span>
+			{% endif %}
+			</a>
+		</div>
+		<div id="item_info">
+			<div id="item_meta_info">
+				<ul>
+					{% if ebook.publish_date %}
+						<li><span>Ngày phát hành: </span>{{ ebook.publish_date }}</li>
+					{% endif %}
+					<li><span>Tập: </span>{{ ebook.newest_episode }}</li>
+	
+					<li><span>Thể loại: </span>{{ ebook.category }}</li>
+					<li><span>Dung lượng: </span>{{ ebook.capicity }}</li>
+				</ul>
+			</div>
+			<div id="item_rate">
+				<span>Điểm đánh giá</span>
+				<div id="average-rating-value">
+					<div id="score">
+						{% include "ebook/average_rating.html" %}
+					</div>
+					<span id="ebook{{ ebook.id }}" style="width: 100px; cursor: pointer;display:block; height: 30px;" class="rating">
+					</span>	
+					<div id="count">
+						<img src="/site_media/images/user.png" alt="rating_users" />
+						<div id="rating_count">{{ ebook.rating_count }}</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div id="item_content">
+		<div id="sidebar">
+			<div id="same-ebooks">
+				{% include "ebook/same_ebooks/same_ebooks.html" %}
+			</div>
+			<div id="same-author-ebooks">
+				{% include "ebook/same_author_ebooks/same_author_ebooks.html" %}
+			</div>
+		</div>
+		{% include "ebook/tab/tab_detail_ebook.html" %}
+	</div>
+</div>
+{% endblock %}

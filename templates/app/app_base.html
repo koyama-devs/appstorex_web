@@ -1,0 +1,76 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>PDApp9 | {% block title %} {% endblock %}</title>
+    
+    <link rel="alternate" 	type="application/rss+xml" title="PDApp9| App Mới nhất" href="/feeds/new_apps/" />
+    <link rel="alternate" 	type="application/rss+xml" title="PDApp9| Ứng dụng nổi bật" href="/feeds/hot_apps/" />
+    <link rel="alternate" 	type="application/rss+xml" title="PDApp9| Ứng dụng tải nhiều" href="/feeds/most_download_apps/" />
+    
+    <link rel="stylesheet" href="/site_media/css/app/style.css" type="text/css"/>
+    <link rel="stylesheet" href="/site_media/css/feedbackbox/feedbackbox.css" type="text/css"/>
+	<link rel="stylesheet" href="/site_media/css/addUserPointBox/addUserPointBox.css" type="text/css"/>
+    <link rel="stylesheet" href="/site_media/css/app/app_list/app_list.css" type="text/css"/>
+    <link rel="stylesheet" href="/site_media/css/os/os.css" type="text/css"/>
+    <link rel="stylesheet" href="/site_media/css/menu/menu.css" type="text/css"/>
+	<script type="text/javascript" src="/site_media/js/common/jquery.js"></script>
+	<script type="text/javascript" src="/site_media/js/login/login.js"></script>
+	<script type="text/javascript" src="/site_media/js/app/feedback/feedback.js"></script>
+	<script type="text/javascript" src="/site_media/js/app/app_list/app_list.js"></script>
+	<script type="text/javascript" src="/site_media/js/menu/purl.js"></script>
+	<script type="text/javascript" src="/site_media/js/menu/menu.js"></script>
+	<script type="text/javascript" src="/site_media/js/common/addUserPoint.js"></script>
+	{% block external %} {% endblock %}
+</head>
+<body>
+	<div id="wrapp">
+		<div id="wrap">
+			{% include "app/topPage.html" %}
+			<a id="btnfeedback-common" class="feedback cboxElement" href="javascript:;">
+			<img id="feedback-common" width="30" alt="feedback" src="/site_media/images/button/btn_feedback.png" style="background-color: rgb(0, 153, 204); left: 0; top: 400px; position: fixed; z-index: 9999;">
+			</a>
+			{% include "common/feedback/feedbackbox.html" %}
+			{% include "common/user/add_user_point_box.html" %}
+			<div id="header">
+				<div id="slogan">
+					<a title="" href="/">
+						<img id="logo" alt="" src="/site_media/images/logo.png">
+					</a>
+				</div>
+				<div id="nav">
+					{% include "common/menu/menu.html" %}
+				</div>
+			</div>
+		
+		
+			<div id="content">
+				<h1>{% block head %} {% endblock %}</h1>
+				
+				<div id="main_content">{% block content %} {% endblock %}</div>
+			
+			</div>
+		</div>
+		<div id="padding"></div>
+	</div>
+	<div id="footer">
+		<div id="contact" class="footer-part">
+			<img class="imgContact" alt="" src="/site_media/images/footer/imgContact.png" />
+			<div id="contact-info">
+				<div><img src="/site_media/images/icon/gmail.png" alt="Email:"/> <span>pdapp9.adm@gmail.com</span></div>
+				<div><img src="/site_media/images/icon/blog.png" alt="Blog:"/> <span>kubum.com</span></div>
+				<div><img src="/site_media/images/icon/mobile.png" alt="Mobile:"/> <span>0127.495.3696</span></div>
+			</div>
+		</div>
+		<div id="rss" class="footer-part">
+			<img class="imgRss" alt="" src="/site_media/images/footer/imgRss.png" />
+			<div id="service">
+				<a href="/feeds/new_apps/"><img src="/site_media/images/icon/rss_icon.png" alt="RSS"/><span>Ứng dụng mới nhất</span></a>
+				<a href="/feeds/hot_apps/"><img src="/site_media/images/icon/rss_icon.png" alt="RSS"/><span>Ứng dụng nổi bật</span></a>
+				<a href="/feeds/most_download_apps/"><img src="/site_media/images/icon/rss_icon.png" alt="RSS"/><span>Ứng dụng tải nhiều</span></a>
+			</div>
+		</div>
+	</div>
+</body>
+</html>

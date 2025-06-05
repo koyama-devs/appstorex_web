@@ -1,0 +1,87 @@
+{% extends "comic/comic_base.html" %}
+{% block external %}
+	<link rel="stylesheet" href="/site_media/css/comic/tab/tab.css" type="text/css"/>
+	<script type="text/javascript" src="/site_media/js/comic/comment/comment.js"></script>
+	<script type="text/javascript" src="/site_media/js/comic/detail_comic/detail_comic.js"></script>
+	<script type="text/javascript" src="/site_media/js/comic/ratingComic/ratingComic.js"></script>
+	<script type="text/javascript" src="/site_media/js/app/ratingApp/jquery.raty.js"></script>
+	<script type="text/javascript" src="/site_media/js/tab/jquery.easytabs.min.js"></script>
+	
+	<link rel="stylesheet" href="/site_media/css/bxslider/jquery.bxslider.css" type="text/css"/>
+	<script type="text/javascript" src="/site_media/js/bxslider/jquery.bxslider.min.js"></script>
+	
+{% endblock %}
+{% block link_rss %}{% endblock %}
+{% block title %}Chi Tiết {% endblock %}
+{% block head %} <span id="title-detail-comic">Chi Tiết</span> {% endblock %}
+{% load comments %}
+{% block content %}	
+{% load i18n %}
+<div id="detail_comic">
+	<div id="item_header">
+		<p id="rating-error" class="error" style="width: 96%; display: none;"></p>
+			<p id="rating-success" class="success" style="width: 96%; display: none;"></p>
+		<div id="item_intro">
+			<div id="item_icon"><img src="/site_media/{{ comic.image }}" class="photo_detail" /></div>
+			<div id="item_name">
+				<h1>{{ comic.name }}</h1>
+			</div>
+			<div id="item_author">
+				<span>{{ comic.author }}</span>
+			</div>
+			<div id="fixed_score"></div>
+			<span id="like-user">
+				{% include "comic/user/like_user.html" %}
+			</span>
+			<div id="comic-point">
+				{% if comic.point == 0 %}
+					Miễn phí
+				{% else %}
+					{{ comic.point }} Điểm
+				{% endif %}
+			</div>
+			<a href="javascript:void(0);" onclick="openLinkDowload('{{ comic.link|escapejs }}', '{{ comic.id }}');">
+				Tải về
+			</a>
+		</div>
+		<div id="item_info">
+			<div id="item_meta_info">
+				<ul>
+					{% if comic.publish_date %}
+						<li><span>Ngày phát hành: </span>{{ comic.publish_date }}</li>
+					{% endif %}
+					<li><span>Tập: </span>{{ comic.newest_episode }}</li>
+	
+					<li><span>Thể loại: </span>{{ comic.category }}</li>
+					<li><span>Dung lượng: </span>{{ comic.capicity }}</li>
+				</ul>
+			</div>
+			<div id="item_rate">
+				<span>Điểm đánh giá</span>
+				<div id="average-rating-value">
+					<div id="score">
+						{% include "comic/average_rating.html" %}
+					</div>
+					<span id="comic{{ comic.id }}" style="width: 100px; cursor: pointer;display:block; height: 30px;" class="rating">
+					</span>	
+					<div id="count">
+						<img src="/site_media/images/user.png" alt="rating_users" />
+						<div id="rating_count">{{ comic.rating_count }}</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div id="item_content">
+		<div id="sidebar">
+			<div id="same-comics">
+				{% include "comic/same_comics/same_comics.html" %}
+			</div>
+			<div id="same-author-comics">
+				{% include "comic/same_author_comics/same_author_comics.html" %}
+			</div>
+		</div>
+		{% include "comic/tab/tab_detail_comic.html" %}
+	</div>
+</div>
+{% endblock %}

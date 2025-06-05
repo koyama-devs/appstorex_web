@@ -1,0 +1,70 @@
+#detail-main-content{
+	width: 800px !important;
+	margin:20px 0 0 22px;
+}	
+.tab { 
+	padding-top: 7px;
+	display: inline-block;
+    float: left;
+    height: 62px;
+    margin: 0;
+    width: 200px; 
+    text-align: center;
+    vertical-align: center !important;
+}
+.tab a { 
+  background: url("/site_media/images/comic/bg/bg-tab-a.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+  color: #E5D3BB;
+  font-size: 13px;
+  font-weight: bold;
+  height: 31px;
+  padding: 3px 0 0 0;
+  text-align: center;
+  text-transform: uppercase;
+  width: 141px;
+  display: block;
+}
+
+.tab img{
+	height: 62px;
+	width: 197px;
+}
+.tab a:hover { text-decoration: none; }
+.tab.active a, .tab a:hover {    
+	background: url("/site_media/images/comic/bg/bg-tab-a-active.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+ }
+ 
+.tab a.active { font-weight: bold;}
+.tab-container .panel-container { background: #fff; border: solid #666 1px; padding: 10px; -moz-border-radius: 0 4px 4px 4px; -webkit-border-radius: 0 4px 4px 4px; }
+
+
+.etabs{
+    border-bottom: 0 solid #3D3D3D;
+    cursor: default;
+    height: 45px;
+    list-style: none outside none;
+    margin: 0;
+    outline: medium none;
+    padding: 0;
+    width:680px;
+}
+
+.tab-container ul{
+	padding-left: 27px;
+	width: 800px;
+	background: url("/site_media/images/comic/bg/bgTabHomeComic.png") no-repeat;
+}
+
+.tab-content{
+	background: url("/site_media/images/comic/bg/wallpaper_comic.png") repeat-y scroll center top rgba(0, 0, 0, 0);
+    box-shadow: 0 0 5px #222222;
+    border-color: #666666;
+    width: 780px;
+    height: 534px;
+    padding: 0 10px;
+    border-top: none;
+    margin-top: 30px;
+}
+#t-content{
+	padding: 0 20px;
+}

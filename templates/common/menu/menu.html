@@ -1,0 +1,29 @@
+<ul id="main-menu">
+	<li>
+		<a href="javascript:;" class="selected" onclick="getMenuPage('/apps/?m_id=m-apps');" id="m-apps">
+			<img alt="" src="/site_media/images/menu/apps.png">
+			<span class="menutitle">Ứng dụng</span>
+		</a>
+	</li>
+	<li>
+		<a href="javascript:;" onclick="getMenuPage('/get_ebook_page/?m_id=m-ebook');" id="m-ebook">
+			<img alt="" src="/site_media/images/menu/ebook.png">
+			<span class="menutitle">Sách điện tử</span>
+		</a>
+	</li>
+	<li>
+		<a href="javascript:;" onclick="getMenuPage('/get_comic_page/?m_id=m-comic');" id="m-comic">
+			<img alt="" src="/site_media/images/menu/comic.png">
+			<span class="menutitle">Truyện tranh</span>
+		</a>
+	</li>
+
+	{% if user.is_authenticated %}
+		<li>
+			<a href="javascript:;" onclick="getMenuPage('/submit/?m_id=m-submit');" id="m-submit">
+				<img alt="" src="/site_media/images/menu/submit.png">
+				<span class="menutitle">Đăng lên</span>
+			</a>
+		</li>					
+	{% endif %}
+</ul>

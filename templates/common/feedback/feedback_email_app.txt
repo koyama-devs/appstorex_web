@@ -1,0 +1,16 @@
+Chào Admin,
+Một thành viên đã gửi ý kiến {% if app %}về ứng dụng {{ app.name }}{% endif %} với nội dung như sau:
+***
+{{ content }}
+***
+Vui lòng xử lý và phản hồi sớm cho thành viên này với thông tin sau:
+{% if name != ""%}
+- Tên: {{ name }}
+{% endif %}
+- Tên đăng nhập: {{ sender }}
+
+- Thư điện tử: {{ email }}
+
+Thân chào!
+
+-- Nhóm PDApp9 --

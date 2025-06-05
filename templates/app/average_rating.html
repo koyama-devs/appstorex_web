@@ -1,0 +1,10 @@
+	<span id="r_score">
+	{% if app.rating_avgScore == 0.0 %}
+		0
+	{% else %}
+		{{ app.rating_avgScore }}
+	{% endif %}
+	</span>
+	<input type="hidden" id="avgScore" value="{{ app.rating_avgScore }}" />
+	<input type="hidden" id="app_id_value" value="{{ app.id }}" />
+	<input type="hidden" id="app_rating_count" value="{{ app.rating_count }}" />

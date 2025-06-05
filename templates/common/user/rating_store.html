@@ -1,0 +1,167 @@
+{% extends "ebook/ebook_base.html" %}
+{% block title %}Ứng dụng đã đánh giá{% endblock %}
+{% block head %}{% endblock %}
+{% block external %}
+	<link rel="stylesheet" href="/site_media/css/ebook/tab/tab_store.css" type="text/css"/>
+    <link rel="stylesheet" href="/site_media/css/app/app_list/app_list.css" type="text/css"/>
+    <link rel="stylesheet" href="/site_media/css/comic/comic_list/comic_list.css" type="text/css"/>
+    <script type="text/javascript" src="/site_media/js/app/app_list/app_list.js"></script>
+    <script type="text/javascript" src="/site_media/js//comic/comic_list/comic_list.js"></script>
+	<script type="text/javascript" src="/site_media/js/app/ratingApp/jquery.raty.js"></script>
+	<script type="text/javascript" src="/site_media/js/app/ratingApp/load_rating_app.js"></script>
+	<script type="text/javascript" src="/site_media/js/ebook/ratingEbook/load_rating_ebook.js"></script>
+	<script type="text/javascript" src="/site_media/js/comic/ratingComic/load_rating_comic.js"></script>
+	<script src="/site_media/js/tab/jquery.easytabs.min.js" type="text/javascript"></script>
+{% endblock %}
+{% block content %}
+	<div id="tab-container" class="tab-container">
+	  <ul class='etabs'>
+	    <li class='tab app' ><a href="#tab-rated-apps"></a></li>
+	    <li class='tab ebook' ><a href="#tab-rated-ebooks"></a></li>
+	    <li class='tab comic' ><a href="#tab-rated-comics"></a></li>
+	  </ul>
+	  <div id="tabContentRating">
+	  	<div id="tab-rated-apps" class="tabItem">
+			<div id="rated-apps">
+				{% if rated_apps %}
+					<ul class="apps">
+						{% for app in rated_apps %}
+							<li>
+								{% include "app/app.html" %}
+							</li>
+						{% endfor %}
+					</ul>
+					{% if show_pagination and rated_apps.paginator.num_pages > 1 %}
+			<div class="rated-wrap-paging">
+				<div class="pagination">
+				    <span class="step-links">
+						<span class="app-page-link num-page-link">
+							{% load my_range %}
+							{% load inc %}	
+							{% if rated_apps.paginator.num_pages > 3%}
+								{% if rated_apps.has_previous %}
+		           			   		<a class="app-app-page-{{ rated_apps.previous_page_number }} app-previous" href="?page_app={{ rated_apps.previous_page_number }}">&lt;&lt;</a>
+		           			   {% endif %}
+								<span class="app-change-paging">
+							       {% for i in 3|times %}
+							           	<a class="app-app-page-{{ i|inc }}" href="?page_app={{ i|inc }}" >{{ i|inc }}</a>	 	
+							       {% endfor %}
+						       </span>
+						       {% if rated_apps.has_next %}
+		           			   		<a class="app-app-page-{{ rated_apps.next_page_number }} next" href="?page_app={{ rated_apps.next_page_number }}">&gt;&gt;</a>
+		           			   {% endif %}
+						       <a class="app-app-page-{{ rated_apps.paginator.num_pages }} app-last" href="?page_app={{ rated_apps.paginator.num_pages }}" >Trang cuối</a>	
+							   <input type="hidden" name="app-last" value="{{ rated_apps.paginator.num_pages }}" />
+							 {% else %}
+								 <span class="app-change-paging">
+								      {% for i in rated_apps.paginator.num_pages|times %}
+								          <a class="app-app-page-{{ i|inc }}" href="?page_app={{ i|inc }}" >{{ i|inc }}</a>	 	
+								      {% endfor %}
+							     </span>
+								 <input type="hidden" name="app-last" value="{{ rated_apps.paginator.num_pages }}" />
+							 {% endif %}
+								</span>
+						    </span>
+						</div>
+						</div>
+					{% endif %}
+				{% endif %}
+			</div>
+	    </div>
+	    <div id="tab-rated-ebooks" class="tabItem">
+			<div id="rated-ebooks">
+				{% if rated_ebooks %}
+					<ul class="ebooks">
+						{% for ebook in rated_ebooks %}
+							<li>
+								{% include "ebook/ebook.html" %}
+							</li>
+						{% endfor %}
+					</ul>
+				{% if show_pagination and rated_ebooks.paginator.num_pages > 1 %}
+			<div class="rated-wrap-paging">
+				<div class="pagination">
+				    <span class="step-links">
+						<span class="ebook-page-link num-page-link">
+							{% load my_range %}
+							{% load inc %}	
+							{% if rated_ebooks.paginator.num_pages > 3%}
+								{% if rated_ebooks.has_previous %}
+		           			   		<a class="ebook-ebook-page-{{ rated_ebooks.previous_page_number }} ebook-previous" href="?page_ebook={{ rated_ebooks.previous_page_number }}">&lt;&lt;</a>
+		           			   {% endif %}
+								<span class="ebook-change-paging">
+							       {% for i in 3|times %}
+							           	<a class="ebook-ebook-page-{{ i|inc }}" href="?page_ebook={{ i|inc }}" >{{ i|inc }}</a>	 	
+							       {% endfor %}
+						       </span>
+						       {% if rated_ebooks.has_next %}
+		           			   		<a class="ebook-ebook-page-{{ rated_ebooks.next_page_number }} next" href="?page_ebook={{ rated_ebooks.next_page_number }}">&gt;&gt;</a>
+		           			   {% endif %}
+						       <a class="ebook-ebook-page-{{ rated_ebooks.paginator.num_pages }} ebook-last" href="?page_ebook={{ rated_ebooks.paginator.num_pages }}" >Trang cuối</a>	
+							   <input type="hidden" name="ebook-last" value="{{ rated_ebooks.paginator.num_pages }}" />
+							 {% else %}
+								 <span class="ebook-change-paging">
+								      {% for i in rated_ebooks.paginator.num_pages|times %}
+								          <a class="ebook-ebook-page-{{ i|inc }}" href="?page_ebook={{ i|inc }}" >{{ i|inc }}</a>	 	
+								      {% endfor %}
+							     </span>
+								 <input type="hidden" name="ebook-last" value="{{ rated_ebooks.paginator.num_pages }}" />
+							 {% endif %}
+								</span>
+						    </span>
+						</div>
+						</div>
+					{% endif %}
+				{% endif %}
+			</div>
+		</div>
+		<div id="tab-rated-comics" class="tabItem">
+			<div id="rated-comics">
+				{% if rated_comics %}
+					<ul class="comics">
+						{% for comic in rated_comics %}
+							<li>
+								{% include "comic/comic.html" %}
+							</li>
+						{% endfor %}
+					</ul>
+			{% if show_pagination and rated_comics.paginator.num_pages > 1 %}
+			<div class="rated-wrap-paging">
+				<div class="pagination">
+				    <span class="step-links">
+						<span class="comic-page-link num-page-link">
+							{% load my_range %}
+							{% load inc %}	
+							{% if rated_comics.paginator.num_pages > 3%}
+								{% if rated_comics.has_previous %}
+		           			   		<a class="comic-comic-page-{{ rated_comics.previous_page_number }} comic-previous" href="?page_comic={{ rated_comics.previous_page_number }}">&lt;&lt;</a>
+		           			   {% endif %}
+								<span class="comic-change-paging">
+							       {% for i in 3|times %}
+							           	<a class="comic-comic-page-{{ i|inc }}" href="?page_comic={{ i|inc }}" >{{ i|inc }}</a>	 	
+							       {% endfor %}
+						       </span>
+						       {% if rated_comics.has_next %}
+		           			   		<a class="comic-comic-page-{{ rated_comics.next_page_number }} next" href="?page_comic={{ rated_comics.next_page_number }}">&gt;&gt;</a>
+		           			   {% endif %}
+						       <a class="comic-comic-page-{{ rated_comics.paginator.num_pages }} comic-last" href="?page_comic={{ rated_comics.paginator.num_pages }}" >Trang cuối</a>	
+							   <input type="hidden" name="comic-last" value="{{ rated_comics.paginator.num_pages }}" />
+							 {% else %}
+								 <span class="comic-change-paging">
+								      {% for i in rated_comics.paginator.num_pages|times %}
+								          <a class="comic-comic-page-{{ i|inc }}" href="?page_comic={{ i|inc }}" >{{ i|inc }}</a>	 	
+								      {% endfor %}
+							     </span>
+								 <input type="hidden" name="comic-last" value="{{ rated_comics.paginator.num_pages }}" />
+							 {% endif %}
+								</span>
+						    </span>
+						</div>
+						</div>
+					{% endif %}
+				{% endif %}
+			</div>
+		</div>
+	  </div>
+	</div>
+{% endblock %}

@@ -1,0 +1,46 @@
+﻿{% if apps %}
+	<ul class="apps">
+		{% for app in apps %}
+			<li>
+				{% include "app/app.html" %}
+			</li>
+		{% endfor %}
+	</ul>
+	{% if show_pagination and apps.paginator.num_pages > 1 %}
+			<div class="tag-wrap-paging">
+				<div class="pagination">
+				    <span class="step-links">
+						<span class="page-link num-page-link">
+							{% load my_range %}
+							{% load inc %}	
+							{% if apps.paginator.num_pages > 3%}
+								{% if apps.has_previous %}
+		           			   		<a class="page-{{ apps.previous_page_number }} previous" href="?page={{ apps.previous_page_number }}">&lt;&lt;</a>
+		           			   {% endif %}
+								<span class="change-paging">
+							       {% for i in 3|times %}
+							           	<a class="page-{{ i|inc }}" href="?page={{ i|inc }}" >{{ i|inc }}</a>	 	
+							       {% endfor %}
+						       </span>
+						       {% if apps.has_next %}
+		           			   		<a class="page-{{ apps.next_page_number }} next" href="?page={{ apps.next_page_number }}">&gt;&gt;</a>
+		           			   {% endif %}
+						       <a class="page-{{ apps.paginator.num_pages }} last" href="?page={{ apps.paginator.num_pages }}" >Trang cuối</a>	
+							   <input type="hidden" name="last" value="{{ apps.paginator.num_pages }}" />
+							 {% else %}
+								 <span class="change-paging">
+								      {% for i in apps.paginator.num_pages|times %}
+								          <a class="page-{{ i|inc }}" href="?page={{ i|inc }}" >{{ i|inc }}</a>	 	
+								      {% endfor %}
+							     </span>
+								 <input type="hidden" name="last" value="{{ apps.paginator.num_pages }}" />
+							 {% endif %}
+								</span>
+						    </span>
+						</div>
+						</div>
+		{% endif %}
+{% else  %}
+	<p>Không tìm thấy ứng dụng nào!</p>
+{% endif %}
+

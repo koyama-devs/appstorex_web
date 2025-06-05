@@ -1,0 +1,32 @@
+<div class="comics comic-review">
+		<div class="snippet-comic-info">
+		<div class="snippet-tall">
+			{% if comic.image != "" %}
+<img src="/site_media/{{ comic.image }}" />
+			{% else %}
+<img src="/site_media/images/no-img-comic.jpg" class="photo"/>
+			{% endif %}
+		</div>
+		<div id="statistic-comic">
+			<span class="statistic" class="episode">
+				<img src="/site_media/images/icon/statistic/version.png" />{{ comic.newest_episode }}</span>
+			<span class="statistic" class="capicity">
+				<img src="/site_media/images/icon/statistic/capicity.png" />{{ comic.capicity }}</span>
+		</div>
+		<div id="review-info">
+						<input type="hidden" value="{{ comic.id }}" class="comic_id" />
+					<ul class="tags">
+							<li>
+								<a href="{{ comic.link}}">{{ comic.name | escape}} 
+								</a>
+							</li>
+					</ul>
+				{% if  show_edit %}
+					<a href="/save_comic/?url={{ comic.link | escape}}" class="edit"></a>
+				{% endif %}
+		</div>
+	</div>	
+</div>
+<div>
+	<a href="javascript:;" onclick="addNewComic();" class="addNewButton"></a>
+</div>

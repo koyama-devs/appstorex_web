@@ -1,0 +1,82 @@
+
+	<div class="snippet-ebook-info">
+		<div class="snippet-tall">
+			{% if ebook.image != "" %}
+				<a class="book" href="/detail_ebook/?ebook_id={{ ebook.id }}&m_id=m-ebook"><img src="/site_media/{{ ebook.image }}" /></a>
+			{% else %}
+				<a href="/detail_ebook/?ebook_id={{ ebook.id }}&m_id=m-ebook"><img src="/site_media/images/no-img-ebook.jpg" class="photo"/></a>
+			{% endif %}
+		</div>
+		<div id="statistic-ebook">
+			<span class="statistic" class="episode">
+				<img src="/site_media/images/icon/statistic/version.png" />{{ ebook.newest_episode }}</span>
+			<span class="statistic" class="capicity">
+				<img src="/site_media/images/icon/statistic/capicity.png" />{{ ebook.capicity }}</span>
+		</div>
+		<a class="link-download" href="/detail_ebook/?ebook_id={{ ebook.id }}&m_id=m-ebook">
+			{% if ebook.point == 0 %}
+				<span class="price-btn">Miễn phí</span>
+			{% else %}
+				<span class="price-btn">{{ ebook.point }} Điểm</span>
+			{% endif %}
+		</a>
+	
+		<div id="info">
+			<a href="/detail_ebook/?ebook_id={{ ebook.id }}&m_id=m-ebook" class="title">{{ ebook.name | escape}}</a>
+			<input type="hidden" value="{{ ebook.category.id }}" class="category_id" />
+			<input type="hidden" value="{{ ebook.id }}" class="ebook_id" />
+			<span id="ebook{{ ebook.id }}" class="rating-score">
+				<input type="hidden" value="{{ ebook.id }}" class="ebook_id" />
+				<input type="hidden" class="avgScore" name="avgScore" value="{{ ebook.rating_avgScore }}" />
+			</span>
+		</div>
+	</div>
+	
+	<div class="full-ebook-info">
+		<div class="overview">
+			{% if ebook.image != "" %}
+				<a href="/detail_ebook/?ebook_id={{ ebook.id }}&m_id=m-ebook"><img src="/site_media/{{ ebook.image }}"/></a>
+			{% else %}
+				<a href="/detail_ebook/?ebook_id={{ ebook.id }}&m_id=m-ebook"><img src="/site_media/images/no-img-ebook.jpg" class="photo"/></a>
+			{% endif %}
+		</div>
+		<div id="statistic-ebook">
+			<span class="statistic" class="episode">
+				<img src="/site_media/images/icon/statistic/version.png" />{{ ebook.newest_episode }}</span>
+			<span class="statistic" class="capicity">
+				<img src="/site_media/images/icon/statistic/capicity.png" />{{ ebook.capicity }}</span>
+		</div>
+		<a class="link-download" href="/detail_ebook/?ebook_id={{ ebook.id }}&m_id=m-ebook">
+			{% if ebook.point == 0 %}
+				<span class="price-btn">Miễn phí</span>
+			{% else %}
+				<span class="price-btn">{{ ebook.point }} Điểm</span>
+			{% endif %}
+		</a>
+		
+		<div id="info">
+			<a href="/detail_ebook/?ebook_id={{ ebook.id }}&m_id=m-ebook" class="title">{{ ebook.name | escape}}</a>
+			<input type="hidden" value="{{ ebook.category.id }}" class="category_id" />
+			<input type="hidden" value="{{ ebook.id }}" class="ebook_id" />
+			<span id="ebook{{ ebook.id }}" class="rating-score">
+				<input type="hidden" value="{{ ebook.id }}" class="ebook_id" />
+				<input type="hidden" class="avgScore" name="avgScore" value="{{ ebook.rating_avgScore }}" />
+			</span>
+			<div id="statistic-user">
+				<span class="statistic" class="cmt-count">
+					<img src="/site_media/images/icon/statistic/comment.png" />{{ ebook.get_comment_count }}</span>
+				<span class="statistic" class="view-count">
+					<img src="/site_media/images/icon/statistic/view.png" />{{ ebook.view_count }}</span>
+				<span class="statistic" class="download">
+					<img src="/site_media/images/icon/statistic/download.png" />{{ ebook.downloadnum }}</span>
+				<span class="statistic" class="download">
+					<img src="/site_media/images/icon/statistic/like.png" />{{ ebook.like_count }}</span>
+			</div>
+			<div class="social">
+				<a class="iconSocial facebook" onclick="sharer('https://www.facebook.com/sharer/sharer.php?u=http://127.0.0.1:8000/detail_ebook/?ebook_id={{ ebook.id }}&m_id=m-ebook');" href="javascript:;"></a>
+				<a class="iconSocial googleplus" onclick="sharer('https://plus.google.com/share?url=http://127.0.0.1:8000/detail_ebook/?ebook_id={{ ebook.id }}&m_id=m-ebook');" href="javascript:;"></a>
+				<a class="iconSocial zingme" onclick="sharer('http://link.ebooks.zing.vn/share?u=http://127.0.0.1:8000/detail_ebook/?ebook_id={{ ebook.id }}&m_id=m-ebook');" href="javascript:;"></a>
+			</div>
+		</div>
+	</div>
+	

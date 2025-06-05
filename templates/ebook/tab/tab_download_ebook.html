@@ -1,0 +1,47 @@
+﻿
+
+			<div id="download-ebook">
+				<ul class="ebooks">
+					{% for ebook in most_downloaded_ebook_list %}
+						<li>
+							{% include "ebook/ebook.html" %}
+						</li>
+					{% endfor %}
+				</ul>
+			</div>
+			
+			{% if show_pagination and most_downloaded_ebook_list.paginator.num_pages > 1 %}
+			<div class="wrap-paging">
+				<div class="pagination">
+				    <span class="step-links">
+						<span class="download-page-link num-page-link">
+							{% load my_range %}
+							{% load inc %}	
+							{% if most_downloaded_ebook_list.paginator.num_pages > 3%}
+								{% if most_downloaded_ebook_list.has_previous %}
+		           			   		<a class="download-ebook-page-{{ most_downloaded_ebook_list.previous_page_number }} download-previous" href="?page_download={{ most_downloaded_ebook_list.previous_page_number }}">&lt;&lt;</a>
+		           			   {% endif %}
+								<span class="download-change-paging">
+							       {% for i in 3|times %}
+							           	<a class="download-ebook-page-{{ i|inc }}" href="?page_download={{ i|inc }}" >{{ i|inc }}</a>	 	
+							       {% endfor %}
+						       </span>
+						       {% if most_downloaded_ebook_list.has_next %}
+		           			   		<a class="download-ebook-page-{{ most_downloaded_ebook_list.next_page_number }} next" href="?page_download={{ most_downloaded_ebook_list.next_page_number }}">&gt;&gt;</a>
+		           			   {% endif %}
+						       <a class="download-ebook-page-{{ most_downloaded_ebook_list.paginator.num_pages }} download-last" href="?page_download={{ most_downloaded_ebook_list.paginator.num_pages }}" >Trang cuối</a>	
+							   <input type="hidden" name="download-last" value="{{ most_downloaded_ebook_list.paginator.num_pages }}" />
+							 {% else %}
+								 <span class="download-change-paging">
+								      {% for i in most_downloaded_ebook_list.paginator.num_pages|times %}
+								          <a class="download-ebook-page-{{ i|inc }}" href="?page_download={{ i|inc }}" >{{ i|inc }}</a>	 	
+								      {% endfor %}
+							     </span>
+								 <input type="hidden" name="download-last" value="{{ most_downloaded_ebook_list.paginator.num_pages }}" />
+							 {% endif %}
+						</span>
+				    </span>
+				</div>
+				</div>
+			{% endif %}
+	

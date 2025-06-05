@@ -1,0 +1,253 @@
+.iconSocial{
+	display: block;
+	width: 16px;
+	height:16px;
+	background: url('/site_media/images/icon/widget16x16.png') center;
+	float: left;
+	margin: 0 10px 0 0;
+}
+.comics .social{
+	left: 30px;
+    position: absolute;
+    top: 150px;
+}
+.comics .faccomic{
+	background-position: center 104px;
+}
+
+.comics .googleplus{
+	background-position: center 72px;
+}
+.comics .zingme{
+	background-position: center 56px;
+}
+.comics #info span{
+	font-size: 70%;
+}
+
+.comics #info{
+	width: 195px;
+	height: 17px;
+	padding: 5px 0 0 0;
+	float: right;
+	margin: 50px 0 0;
+}
+.comics #info a{
+	color: #eee;
+    display: block;
+    font-weight: bold;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-decoration: none;
+}
+.comics #info a:hover {
+    color: #0099cc;
+    cursor: pointer;
+}
+
+.comics #statistic-user{
+	margin: 0 0 5px 0;
+	left: 30px;
+    position: absolute;
+    top: 170px;
+} 
+#statistic-comic {
+	font-size: 70%;
+	width: 105px;
+	height: 15px;
+	float: right;
+	margin: 10px 90px  0 0;
+}
+#rated-comics .snippet-comic-info #statistic-comic, #favorite-comics .snippet-comic-info #statistic-comic{
+	margin: 10px 60px  0 0;
+}
+#rated-comics .snippet-comic-info .link-download, #favorite-comics .snippet-comic-info .link-download{
+	left: 140px;
+}
+#rated-comics .snippet-comic-info #info, #favorite-comics .snippet-comic-info #info{
+	width: 165px;
+}
+#favorite-comics .snippet-comic-info #info a{
+	color: #555 !important;
+}
+#rated-comics .overview, #favorite-comics .overview{
+	left: 10px;
+}
+#statistic-comic span{
+	display: block;
+	width: 65px;
+	height: 20px;
+} 
+.statistic img{
+	width: 14px;
+	height:14px;
+	margin: 0 2px -3px 0;
+}
+.comics .statistic{
+	width: 14px;
+	height:14px;
+	margin: 0 3px 0 0;
+}
+
+.comics  .price-btn{
+	border: 0 solid white;
+    display: block;
+    padding: 3px 6px 3px 6px;
+    text-shadow: 0 1px 0 #FFFFFF;
+}  
+
+.comics .link-download{
+	background-clip: padding-box;
+    background-color: #FDFDFD;
+    background-image: linear-gradient(to bottom, #FDFDFD, #EEEEEE);
+    border: 1px solid #DEDEDE;
+    border-radius: 3px 3px 3px 3px;
+    color: #666666;
+    cursor: pointer;
+    display: block;
+    font-size: 11px;
+    line-height: 1em;
+    float:right;
+    text-decoration: none;
+	position: absolute;
+	left: 110px;
+    top: 62px;
+}
+.comics .overview{
+	margin: 35px 0 0 30px;
+}
+.full-comic-info #info a.title{
+	position: absolute;
+	left: 80px;
+    top: 10px;
+    color: #fff !important;
+}
+
+.full-comic-info #statistic-comic{
+	margin: 60px 160px 0 0;
+}
+.full-comic-info .rating-score{
+	margin: -20px 0 0 -65px;
+}
+.full-comic-info #info{
+	margin: 30px 0 0 0;
+}
+.full-comic-info #statistic-user{
+	top: 150px;
+	left: 165px;
+	margin-top: -10px;
+}
+.description {
+  font-size: 12px;
+  height: 50px;
+  left: 30px;
+  line-height: 17px;
+  overflow: hidden;
+  position: absolute;
+  text-overflow: ellipsis;
+  top: 230px;
+  width: 367px;
+}
+
+.full-comic-info #vv {
+  left: 40px;
+  position: absolute;
+  top: 266px;
+}
+.full-comic-info .link-download{
+	top: 173px;
+	left: 165px;
+}
+.full-comic-info .overview{
+	margin: 60px 0 0 40px;
+}
+.full-comic-info .social{
+	top: 210px;
+	left: 320px;
+}
+.full-comic-info{
+	display: none;
+	z-index: 999999999;
+    margin: 0;
+    padding: 10px;
+    position: absolute;
+    text-overflow: ellipsis;
+    top: 90px;
+    left: 90px;
+    width: 419px;
+    height: 312px;
+    background: url('/site_media/images/comic/bg/bgOverviewComic.png') 0 0 no-repeat;
+	color: #010;
+	text-overflow: ellipsis;
+    border-radius: 3px;
+}
+.all-comic, .all-comic img{
+	height: 227px !important;
+}
+.all-comic img{
+	margin-top: 18px;
+}
+.full-comic-info a{
+	color: #010 !important;
+}
+.full-comic-info a:hover{
+	color: #09c !important;
+}
+.comics li{
+	position: relative;
+}
+
+
+
+ul.comics .edit{
+	font-size: 70%;
+}
+
+ul.comics li{
+	float: left;
+	list-style: none;
+	margin: 30px 5px -25px 5px;
+	padding: 5px;
+	width: 300px;
+}
+ul.comics li a{
+	font-size: 80%;
+}
+.snippet-comic-info{
+	width: 300px;
+	height: 100px;
+}
+
+.comics .snippet-tall, .comics .overview{
+	float: left;
+	display: block;
+    position: relative;
+    background: url("/site_media/images/comic/bg/bgBookSmall.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+    height: 130px;
+    width: 100px;
+}
+
+.comics .snippet-tall a, .comics .overview a{
+	position: relative;
+}
+
+.comics .snippet-tall img, .comics .overview img{
+    height: 115px;
+    left: 3px;
+    position: absolute;
+    top: 21px;
+    width: 84px;
+}
+.tab-content{
+	position: relative;
+}
+.wrap-paging{
+	position: absolute;
+	top: 525px;
+	padding: 10px 0 0 0 !important;
+	left: 0;
+	text-align: center;
+	width: 800px;
+	height: 76px;
+}

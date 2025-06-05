@@ -1,0 +1,72 @@
+#nav{
+	height: 110px;
+    margin-top: 25px;
+    max-width: 550px;
+	border-radius: 6px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.75) inset, 0 -1px 0 rgba(255, 255, 255, 0.15) inset;
+    float: right;
+    height: 110px;
+    overflow: hidden;
+    padding: 10px;
+    position: relative;
+    right: 0;
+}
+
+#nav ul	{
+ 	list-style: none outside none;
+    margin: 0;
+    padding: 0;
+}
+
+#nav ul	li{
+ 	display: inline;
+    float: left;
+    height: 110px;
+    margin-left: 6px;
+    width: 130px;
+}
+#nav a{
+ 	background-clip: padding-box;
+    background-color: #343434;
+    background-image: -moz-linear-gradient(center top , rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0) 100%), url("../images/tab/nav-item-pattern.png");
+    border-radius: 5px;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.6), 0 1px 0 rgba(255, 255, 255, 0.15) inset;
+    color: #8C8C8C;
+    display: block;
+    float: left;
+    font-size: 13px;
+    font-weight: bold;
+    height: 110px;
+    position: relative;
+    text-align: center;
+    text-shadow: -1px -1px #000000;
+    text-transform: uppercase;
+    width: 130px;
+}
+#nav a:hover, #nav a.selected{
+ 	background: url("../images/tab/noise.png") repeat scroll 0 0px, -moz-linear-gradient(center top , #1d83a5 0%, #3c89a3 50%, #04759b 51%, #1e96be 100%) repeat scroll 0 0 rgba(0, 0, 0, 0);
+    box-shadow: 0 0 1px rgba(255, 255, 255, 0.5) inset, 0 1px 0 rgba(255, 255, 255, 0.5) inset, 0 2px 4px rgba(0, 0, 0, 0.6);
+    color: #FFFFFF;
+}
+
+#nav a img {
+    margin: 0 auto;
+    width: 80px;
+    height: 80px;
+}
+
+#nav a:hover span, #nav a.selected span {
+    color: #FFFFFF;
+}
+
+#nav a span {
+    bottom: 5px;
+    color: #8C8C8C;
+    font-weight: normal;
+    left: 0;
+    position: absolute;
+    right: 0;
+    text-align: center;
+    text-transform: none;
+    width: 120px;
+}

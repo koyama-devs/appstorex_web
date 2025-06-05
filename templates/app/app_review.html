@@ -1,0 +1,32 @@
+<div class="apps app-review">
+		<div class="snippet-app-info">
+		<div>
+			{% if app.image != "" %}
+<img src="/site_media/{{ app.image }}" class="photo"/>
+			{% else %}
+<img src="/site_media/images/no-img-app.jpg" class="photo"/>
+			{% endif %}
+		</div>
+		<div id="statistic-app">
+			<span class="statistic" class="episode">
+				<img src="/site_media/images/icon/statistic/version.png" />{{ app.newest_episode }}</span>
+			<span class="statistic" class="capicity">
+				<img src="/site_media/images/icon/statistic/capicity.png" />{{ app.capicity }}</span>
+		</div>
+		<div id="review-info">
+						<input type="hidden" value="{{ app.id }}" class="app_id" />
+					<ul class="tags">
+							<li>
+								<a href="{{ app.link}}">{{ app.name | escape}} 
+								</a>
+							</li>
+					</ul>
+				{% if  show_edit %}
+					<a href="/save_app/?url={{ app.link | escape}}" class="edit"></a>
+				{% endif %}
+		</div>
+	</div>	
+</div>
+<div>
+	<a href="javascript:;" onclick="addNewApp();" class="addNewButton"></a>
+</div>

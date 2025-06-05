@@ -1,0 +1,204 @@
+﻿.apps .iconSocial{
+	display: block;
+	width: 16px;
+	height:16px;
+	background: url('/site_media/images/icon/widget16x16.png') center;
+	float: left;
+	margin: 0 10px 0 0;
+}
+
+.apps .facebook{
+	background-position: center 104px;
+}
+#favorite-apps .snippet-app-info #info a,#favorite-apps  .snippet-app-info #statistic-app span{
+	color: #555 !important;
+}
+.apps .googleplus{
+	background-position: center 72px;
+}
+.apps .zingme{
+	background-position: center 56px;
+}
+.apps #info span{
+	font-size: 70%;
+}
+
+.apps #info{
+	width: 170px;
+	height: 17px;
+	padding: 5px 0 0 0;
+	clear: both;
+}
+.snippet-app-info #statistic-app span{
+	color: #fff;
+}
+.apps #info a{
+	color: #fff;
+    display: block;
+    font-weight: bold;
+    max-width: 170px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-decoration: none;
+}
+.apps #info a:hover {
+    color: #0099cc;
+    cursor: pointer;
+}
+
+.apps #statistic-user{
+	margin: -20px 0 5px 0;
+} 
+#statistic-app {
+	font-size: 70%;
+	width: 65px;
+	height: 15px;
+	float: right;
+	margin: 0 7px 0 0;
+}
+#statistic-app span{
+	display: block;
+	width: 65px;
+	height: 20px;
+} 
+.statistic img{
+	width: 14px;
+	height:14px;
+	margin: 0 2px -3px 0;
+}
+.statistic{
+	width: 14px;
+	height:14px;
+	margin: 0 3px 0 0;
+}
+
+.price-btn{
+	border: 0 solid white;
+    display: block;
+    padding: 3px 7px 3px 5px;
+    text-shadow: 0 1px 0 #FFFFFF;
+}  
+#detail_app #item_intro .price-btn{
+    width: 200px;
+}
+.link-download{
+	background-clip: padding-box;
+    background-color: #FDFDFD;
+    background-image: linear-gradient(to bottom, #FDFDFD, #EEEEEE);
+    border: 1px solid #DEDEDE;
+    border-radius: 3px 3px 3px 3px;
+    color: #666666;
+    cursor: pointer;
+    display: block;
+    font-size: 11px;
+    line-height: 1em;
+    text-decoration: none;
+	position: absolute;
+	left: 115px;
+    top: 54px;
+}
+.full-app-info .link-download{
+	left: 97px;
+    top: 59px;
+}
+
+.full-app-info{
+	display: none;
+	z-index: 9999;
+    margin: 0;
+    max-height: 200px;
+    max-width: 180px;
+    padding: 10px;
+    position: absolute;
+    text-overflow: ellipsis;
+    top: -5px;
+    left: -5px;
+    width:157px;
+    height: 172px;
+    background: #fff;
+	color: #010;
+	text-overflow: ellipsis;
+    border-radius: 3px;
+    box-shadow: 0 0 20px #AAAAAA;
+}
+
+.full-app-info a{
+	color: #010 !important;
+}
+.full-app-info a:hover{
+	color: #09c !important;
+}
+.apps li{
+	position: relative;
+}
+
+
+
+ul.apps .edit{
+	font-size: 70%;
+}
+
+ul.apps li{
+	float: left;
+	list-style: none;
+	margin: 30px 0 30px 0;
+	padding: 5px;
+	width: 183px;
+}
+ul.apps li a{
+	font-size: 75%;
+}
+ul.apps li a span{
+	font-size: 95% !important;
+}
+.snippet-app-info{
+	width: 157px;
+	height: 100px;
+}
+.full-app-info, .snippet-app-info{
+	margin: 0 0 0 23px;
+}
+.tab-content{
+	position: relative;
+}
+.tab-content .pagination{
+	
+}
+.wrap-paging{
+	position: absolute;
+	top: 748px;
+	padding: 10px 0 0 0 !important;
+	left: 0;
+	text-align: center;
+	width: 780px;
+	height: 76px;
+}
+.rated-wrap-paging{
+	position: absolute;
+	top: 995px;
+	padding: 10px 0 0 0 !important;
+	left: 212px;
+	text-align: center;
+	width: 935px;
+	height: 76px;
+}
+
+.favorite-wrap-paging{
+	position: absolute;
+	top: 900px;
+	padding: 10px 0 0 0 !important;
+	left: 212px;
+	text-align: center;
+	width: 935px;
+	height: 76px;
+}
+
+.search-wrap-paging{
+	position: absolute;
+	top: 560px;
+	padding: 10px 0 0 0 !important;
+	left: 150px;
+	text-align: center;
+	width: 780px;
+}

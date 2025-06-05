@@ -1,0 +1,259 @@
+#topPage{
+	background-color: #343434;
+    background-image: -moz-linear-gradient(center top , rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.7) 100%), url("/site_media/images/bg/bg-body.jpg");
+    border-bottom: 1px solid #000000;
+    box-shadow: 0 0 5px #111111;
+    height: 40px;
+    left: 0;
+    margin: 0 auto;
+    padding: 0;
+    position: fixed;
+    right: 0;
+    top: 0;
+    z-index: 1000;
+}
+
+
+#loginNav {
+    height: 40px;
+    margin: 0 auto;
+    width: 1024px;
+}
+
+.subStore {
+    float: left;
+}
+
+.subStore ul {
+    height: 40px;
+    list-style: none outside none;
+    margin: 0;
+    overflow: hidden;
+    padding: 0;
+}
+
+.subStore ul li.selected {
+    background-color: #3798FA;
+    background-image: -moz-linear-gradient(left center , #3688FA 20%, #4DBAFC 50%, #3688FA 80%);
+    box-shadow: 0 1px 0 0 #60E5FE inset;
+    margin-top: 0;
+    padding-top: 3px;
+    borderp: 2px solid #0099cc !important;
+}
+.subStore ul li {
+    display: inline;
+    float: left;
+    height: 37px;
+    margin-top: 3px;
+    padding: 0;
+}
+
+.subStore ul li.selected a {
+    background-color: #222222;
+    box-shadow: 0 -1px 10px rgba(0, 0, 0, 0.5) inset;
+}
+
+.subStore ul li a {
+    display: block;
+    overflow: hidden;
+    padding: 0 12px 0 6px;
+}
+
+.subStore ul li.selected .imgHover {
+    display: none;
+}
+.subStore ul li.selected:hover .imgHover, .subStore ul li .imgHover {
+    display: block;
+    opacity: 0.6;
+}
+
+.subStore ul li img {
+    float: left;
+    margin-top: 3px;
+    position: absolute;
+    width: 30px;
+    z-index: 1000;
+}
+
+.subStore ul li a:hover span{
+	color: #fff !important;
+}
+
+.subStore ul li.selected .imgBlock {
+    display: block !important;
+}
+
+.subStore ul li .imgBlock {
+    display: none;
+}
+.subStore ul li.selected span {
+    color: #FFFFFF;
+}
+.subStore ul li span {
+    color: #aaa;
+    float: left;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 37px;
+    margin-left: 30px;
+    text-shadow: 0 -1px 0 #000000;
+}
+
+.user {
+    float: right;
+    margin: 7px 0 0;
+    position: relative;
+    z-index: 1000;
+}
+
+.user ul {
+    list-style: none outside none;
+    margin: 0;
+    padding: 0;
+}
+
+.user ul li {
+    display: inline;
+    float: left;
+    margin: 0 0 0 5px;
+    padding: 0;
+    position: relative;
+}
+element.style {
+    display: none;
+}
+#searchInput {
+    display: block !important;
+    float: left;
+    height: 24px;
+    position: relative;
+    top: -2px;
+}
+#searchInput .searchQuery {
+    -moz-border-bottom-colors: none;
+    -moz-border-left-colors: none;
+    -moz-border-right-colors: none;
+    -moz-border-top-colors: none;
+    background: none repeat scroll 0 0 rgba(255, 255, 255, 0.2);
+    border-color: #000000;
+    border-image: initial;
+    border-radius: 4px;
+    border-style: solid;
+    border-width: 0;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.3) inset;
+    color: #aaa;
+    float: left;
+    font-size: 12px;
+    font-weight: normal;
+    height: 26px;
+    padding: 0 10px;
+    position: relative;
+    text-shadow: 0 0 0 #000000;
+    text-transform: none;
+    top: 2px;
+    width: 200px;
+    z-index: 900;
+
+}
+
+#searchInput .searchQuery:focus {
+	background: none repeat scroll 0 0 #fff !important; 
+	border: 0 solid #000 !important;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.3) inset !important;
+	color: #333 !important;	
+}
+
+#searchInput .searchQuery:hover {
+	background: none repeat scroll 0 0 rgba(255, 255, 255, 0.5); 
+	border: 0 solid #000;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.3) inset;
+	color: #000;	
+}
+
+
+#loginNav #search {
+    display: none !important;
+}
+#loginNav a.button {
+    -moz-border-bottom-colors: none;
+    -moz-border-left-colors: none;
+    -moz-border-right-colors: none;
+    -moz-border-top-colors: none;
+    background: none repeat scroll 0 0 padding-box rgba(255, 255, 255, 0.2);
+    border-color: #000000;
+    border-image: initial;
+    border-radius: 4px 4px 4px 4px;
+    border-style: solid;
+    border-width: 0;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.3) inset;
+    color: #999999;
+    float: left;
+    font-size: 12px;
+    font-weight: bold;
+    height: 26px;
+    line-height: 26px;
+    padding: 0 10px;
+    text-shadow: 0 -1px 0 #000000;
+    text-transform: uppercase;
+}
+#mainUser .infoMember {
+    color: #5B636A;
+    text-shadow: 0 1px 0 #FFFFFF;
+}
+
+
+#mainUser .infoMember .infoForm ul li:first-child {
+    border-top: 0 solid #FFFFFF;
+}
+#mainUser .infoMember .infoForm ul li {
+    border-bottom: 1px solid #CCCCCC;
+    border-top: 1px solid #FFFFFF;
+    clear: both;
+    color: #333333;
+    display: block;
+    padding: 3px 0;
+    width: 180px;
+}
+.user ul li {
+    display: inline;
+    float: left;
+    margin: 0 0 0 5px;
+    padding: 0;
+    position: relative;
+}
+
+#mainUser .infoMember .infoForm ul li a {
+    color: #0099cc;
+    display: block !important;
+    font-size: 14px;
+}
+#mainUser .infoMember .infoForm ul li a span {
+    display: block !important;
+}
+
+#mainLogin {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 30px;
+    width: 220px;
+    z-index: 99999;
+}
+
+#mainLogin .titleForm {
+    float: right;
+    height: 30px;
+    position: absolute;
+    right: 0;
+    top: -30px;
+    z-index: 999999;
+}
+
+
+.user {
+    color: #000;
+}
+.user ul li:first-child {
+    border-top: 0 solid #ECECEC;
+}
+

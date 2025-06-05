@@ -1,0 +1,79 @@
+
+	<div class="snippet-app-info">
+	
+		{% if app.image != "" %}
+			<a href="/detail_app/?app_id={{ app.id }}&m_id=m-apps"><img src="/site_media/{{ app.image }}" class="photo"/></a>
+		{% else %}
+			<a href="/detail_app/?app_id={{ app.id }}&m_id=m-apps"><img src="/site_media/images/no-img-app.jpg" class="photo"/></a>
+		{% endif %}
+		<div id="statistic-app">
+			<span class="statistic" class="version">
+				<img src="/site_media/images/icon/statistic/version.png" />{{ app.newest_version }}</span>
+			<span class="statistic" class="capicity">
+				<img src="/site_media/images/icon/statistic/capicity.png" />{{ app.capicity }}</span>
+		</div>
+		<a class="link-download" href="/detail_app/?app_id={{ app.id }}&m_id=m-apps">
+			{% if app.point == 0 %}
+				<span class="price-btn">Miễn phí</span>
+			{% else %}
+				<span class="price-btn">{{ app.point }} Điểm</span>
+			{% endif %}
+		</a>
+	
+		<div id="info">
+			<a href="/detail_app/?app_id={{ app.id }}&m_id=m-apps" class="title">{{ app.name | escape}}</a>
+			<input type="hidden" value="{{ app.category.id }}" class="category_id" />
+			<input type="hidden" value="{{ app.id }}" class="app_id" />
+			<span id="app{{ app.id }}" class="rating-score">
+				<input type="hidden" value="{{ app.id }}" class="app_id" />
+				<input type="hidden" class="avgScore" name="avgScore" value="{{ app.rating_avgScore }}" />
+			</span>
+		</div>
+	</div>
+	
+	<div class="full-app-info">
+		{% if app.image != "" %}
+			<a href="/detail_app/?app_id={{ app.id }}&m_id=m-apps"><img src="/site_media/{{ app.image }}" class="photo"/></a>
+		{% else %}
+			<a href="/detail_app/?app_id={{ app.id }}&m_id=m-apps"><img src="/site_media/images/no-img-app.jpg" class="photo"/></a>
+		{% endif %}
+		<div id="statistic-app">
+			<span class="statistic" class="version">
+				<img src="/site_media/images/icon/statistic/version.png" />{{ app.newest_version }}</span>
+			<span class="statistic" class="capicity">
+				<img src="/site_media/images/icon/statistic/capicity.png" />{{ app.capicity }}</span>
+		</div>
+		<a class="link-download" href="/detail_app/?app_id={{ app.id }}&m_id=m-apps">
+			{% if app.point == 0 %}
+				<span class="price-btn">Miễn phí</span>
+			{% else %}
+				<span class="price-btn">{{ app.point }} Điểm</span>
+			{% endif %}
+		</a>
+		
+		<div id="info">
+			<a href="/detail_app/?app_id={{ app.id }}&m_id=m-apps" class="title">{{ app.name | escape}}</a>
+			<input type="hidden" value="{{ app.category.id }}" class="category_id" />
+			<input type="hidden" value="{{ app.id }}" class="app_id" />
+			<span id="app{{ app.id }}" class="rating-score">
+				<input type="hidden" value="{{ app.id }}" class="app_id" />
+				<input type="hidden" class="avgScore" name="avgScore" value="{{ app.rating_avgScore }}" />
+			</span>
+			<div id="statistic-user">
+				<span class="statistic" class="cmt-count">
+					<img src="/site_media/images/icon/statistic/comment.png" />{{ app.get_comment_count }}</span>
+				<span class="statistic" class="view-count">
+					<img src="/site_media/images/icon/statistic/view.png" />{{ app.view_count }}</span>
+				<span class="statistic" class="download">
+					<img src="/site_media/images/icon/statistic/download.png" />{{ app.downloadnum }}</span>
+				<span class="statistic" class="download">
+					<img src="/site_media/images/icon/statistic/like.png" />{{ app.like_count }}</span>
+			</div>
+			<div class="social">
+				<a class="iconSocial facebook" onclick="sharer('https://www.facebook.com/sharer/sharer.php?u=http://127.0.0.1:8000/detail_app/?app_id={{ app.id }}&m_id=m-apps');" href="javascript:;"></a>
+				<a class="iconSocial googleplus" onclick="sharer('https://plus.google.com/share?url=http://127.0.0.1:8000/detail_app/?app_id={{ app.id }}&m_id=m-apps');" href="javascript:;"></a>
+				<a class="iconSocial zingme" onclick="sharer('http://link.apps.zing.vn/share?u=http://127.0.0.1:8000/detail_app/?app_id={{ app.id }}&m_id=m-apps');" href="javascript:;"></a>
+			</div>
+		</div>
+	</div>
+	

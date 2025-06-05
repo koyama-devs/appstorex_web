@@ -1,0 +1,63 @@
+<div id="tab-container" class="tab-container">
+  <ul class='etabs'>
+    <li class='tab'><a href="#tab-description">Mô tả</a></li>
+    <li class='tab'><a href="#tab-comment">Bình luận</a></li>
+    <li class='tab'><a href="#tab-feedback">Thắc mắc - Hỗ trợ</a></li>
+  </ul>
+  <div id="tabContent">
+  	<div id="tab-description">
+   		
+   		{% if app.screen_images.all %}
+   		<h1>Ảnh màn hình</h1>
+   		<div id="screen-img">
+   			<div id="bxslider">
+				<ul class="bxslider">
+					{% for screen_img in app.screen_images.all %}
+						<li><img src="/site_media/{{ screen_img.image.name }}" /></li>
+					{% endfor %}
+				</ul>
+			</div>
+   		</div>
+   		{% endif %}
+   		
+   		<h1>Mô tả</h1>
+		<div id="description">
+			{{ app.description | linebreaks }}
+		</div>
+		
+		{% if app.new_function %}
+			<h1>Tính năng mới</h1>
+			<div id="new-function">
+				{{ app.new_function | linebreaks }}
+			</div>
+		{% endif %}
+  </div>
+  <div id="tab-comment">
+    <h1>Bình luận</h1>
+		<div id="comment">
+			<p id="comment-error" class="error" style="width: 96%; display: none;"></p>
+			<p id="comment-success" class="success" style="width: 96%; display: none;"></p>
+			<textarea class="areaReview" id="txtareaComment" onfocus="closeLogin();" name="textarea"></textarea>
+			<span class="captcha">
+			 {{ formCaptcha.as_p }}
+			 <input type="button" id="captcha_refresh" value="" onclick="refreshCaptcha();"/>
+            </span>
+            <input type="submit" class="btSendCm" value="Gửi bình luận" id="submit-button" onclick="addComment({{ app.id }});">
+            <div id="comment-list">
+            	{% include "app/comment/comment_list.html" %}
+			</div>
+		</div>
+  </div>
+  <div id="tab-feedback">
+    <h1>Thắc mắc - Hỗ trợ</h1>
+		<div id="feedbackA">
+			<p id="feedback-error" class="error" style="width: 96%; display: none;"></p>
+			<p id="feedback-success" class="success" style="width: 96%; display: none;"></p>
+			{% csrf_token %}
+			{{ feedbackForm.as_p }}
+			<input type="button" onclick="refreshCaptchaA();" value="" id="captcha_refresh_a">
+			<input type="submit" class="btSendFeedback" value="Gửi ý kiến" id="btnFeedback" onclick="addFeedbackApp({{ app.id }});">
+		</div>
+  </div>
+  </div>
+</div>

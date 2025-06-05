@@ -1,0 +1,27 @@
+{% extends "ebook/ebook_base.html" %}
+{% block external %}
+	<script type="text/javascript" src="/site_media/js/ajaxForm/jquery.form.js"> </script>
+	<script type="text/javascript" src="/site_media/js/ebook/ebook_edit.js"></script>
+	
+	<link rel="alternate" type="ebooklication/rss+xml"
+							title="PDGame |
+							App list />
+{% endblock %}
+{% block link_rss %}/feeds/user/{{ username }}{% endblock %}
+{% block title %} Đăng Sách Điện Tử {% endblock %}
+{% block head %} Đăng Sách Điện Tử {% endblock %}
+{% block content %}	
+	{% if ebook %}
+		<div id="iform">Thanks for submitting your ebook! Please wait for processing before display in the site.</div>
+		<input type="hidden" id="ebook_id" value="{{ ebook.id }}" />
+		<div id="ebook-review">
+			{% include "ebook/ebook_review.html" %}
+		</div>
+	{% else  %}
+		<p>No ebooks found.</p>
+	{% endif %}
+{% endblock %}
+
+
+
+

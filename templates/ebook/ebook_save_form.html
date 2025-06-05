@@ -1,0 +1,8 @@
+<form id="ebook-save-form" method="post" action="/save_ebook/" enctype="multipart/form-data">
+	{% csrf_token %}
+	{{ formSaveEbook.as_p }}
+	<input id="submit-ebook" type="submit" value="Đăng"/>
+	{% if ebook_id %}
+	<input type="hidden" id="ebook_id" value="{{ ebook_id }}" />
+	{% endif %}
+</form>

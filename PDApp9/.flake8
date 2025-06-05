@@ -1,0 +1,3 @@
+[flake8]
+ma-x-line-length = 88
+exclude = .git,__pycache__,.venv

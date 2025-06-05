@@ -1,0 +1,96 @@
+﻿<div id="topPage">
+	<div id="loginNav">
+		<div class="subStore">
+		  <ul>
+			<li>
+				<a href="/">
+					<img class="imgHover" alt="" src="/site_media/images/logo/ios_b.png">
+					<img class="imgBlock" alt="" src="/site_media/images/logo/ios.png">
+					<span>iOS</span>
+				</a>
+			</li>    
+			<li>
+				<a href="/get_page_by_os/Android">
+					<img class="imgHover" alt="" src="/site_media/images/logo/droid_b.png">
+					<img class="imgBlock" alt="" src="/site_media/images/logo/droid.png">
+					<span>Android</span>
+				</a>
+			</li>
+			<li>
+				<a href="/get_page_by_os/Java">
+					<img class="imgHover" alt="" src="/site_media/images/logo/java_b.png">
+					<img class="imgBlock" alt="" src="/site_media/images/logo/java.png"><span>Java</span>
+				</a>
+			</li>
+			<li>
+				<a href="/get_page_by_os/Blackberry">
+					<img class="imgHover" alt="" src="/site_media/images/logo/bb_b.png">
+					<img class="imgBlock" alt="" src="/site_media/images/logo/bb.png"><span>Blackberry</span>
+				</a>
+			</li>
+			<li>
+				<a href="/get_page_by_os/Windows Phone">
+					<img class="imgHover" alt="" src="/site_media/images/logo/wp_b.png">
+					<img class="imgBlock" alt="" src="/site_media/images/logo/wp.png"><span>Windows Phone</span>
+				</a>
+			</li>
+		  </ul>
+		</div>
+		<div id="topuser">&#65279;
+			<div class="user">
+				<ul>
+					<li class="bxSearch">
+						<form method="post" action="/search/" id="searchInput" style="display: none;">
+							{% csrf_token %}
+							<input type="text" placeholder="Nhập từ khóa tìm kiếm..." class="searchQuery" name="keyword" value="">
+							<input type="submit" class="searchButton" name="searchSubmit" value="">
+							<input type="hidden" id="m-id-to-search" value="m-apps" name="m-id-to-search">
+						</form>
+						<a href="#" id="search" class="button"><img width="18" height="20" border="0" alt="Search" src="/site_media/images/icon/icon-search.png"></a> 
+					</li>
+				
+					<li class="bxLag"><a href="#" class="button btLag"><img height="14" alt="vietnam" src="/site_media/images/icon/vn.png"></a></li>
+					<li class="bxUser"><div class="welcomeUser">
+						{% if user.is_authenticated %}
+							{% include "common/welcomeUser.html" %}
+						{% else %}
+							{% include "common/registry_login.html" %}
+						{% endif %}
+						</div>
+					</li>
+				</ul>
+		<!--Login-->
+		<div id="mainLogin">
+			<div class="titleForm">
+			</div>
+			<div class="loginAppota">
+
+				<div class="loginForm">
+					<form onsubmit="return login();" action="" id="loginForm">
+						<ul>
+							<li class="username">
+								<label><img src="/site_media/images/icon/username.png"/></label>
+								<input type="text" id="login_username" name="login_username"></li>
+							<li class="password">
+								<label><label><img src="/site_media/images/icon/password.png"/></label></label>
+								<input type="password" autocomplete="off" id="login_pass" name="login_password">
+							</li>
+							<li>
+								<p style="margin-top:10px;"><a class="forgot-pwd" href="/account/password_reset/">Quên mật khẩu</a></p>
+							</li>
+						</ul>
+						
+						<p style="display:none;" id="login-error" class="error"></p>
+						<p style="display:none" id="login-success" class="success">Đăng nhập thành công...</p>
+						<input type="submit" value="Đăng nhập" name="submit_login" id="submit_login" onclick="return login();" class="btSubmit">
+					</form>
+
+				
+					</div>
+				</div>
+			</div>
+		<!--End Login-->
+			</div> <!--End USer-->
+		</div><!--End topuser-->
+	</div><!--End loginNav-->
+</div><!--End topPage-->

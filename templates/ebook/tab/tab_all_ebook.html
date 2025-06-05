@@ -1,0 +1,47 @@
+﻿
+
+			<div id="all-ebook">
+				<ul class="ebooks">
+					{% for ebook in all_ebook_list %}
+						<li>
+							{% include "ebook/ebook.html" %}
+						</li>
+					{% endfor %}
+				</ul>
+			</div>
+			
+			{% if show_pagination and all_ebook_list.paginator.num_pages > 1 %}
+			<div class="wrap-paging">
+				<div class="pagination">
+				    <span class="step-links">
+						<span class="all-page-link num-page-link">
+							{% load my_range %}
+							{% load inc %}	
+							{% if all_ebook_list.paginator.num_pages > 3%}
+								{% if all_ebook_list.has_previous %}
+		           			   		<a class="all-ebook-page-{{ all_ebook_list.previous_page_number }} all-previous" href="?page_all={{ all_ebook_list.previous_page_number }}">&lt;&lt;</a>
+		           			   {% endif %}
+								<span class="all-change-paging">
+							       {% for i in 3|times %}
+							           	<a class="all-ebook-page-{{ i|inc }}" href="?page_all={{ i|inc }}" >{{ i|inc }}</a>	 	
+							       {% endfor %}
+						       </span>
+						       {% if all_ebook_list.has_next %}
+		           			   		<a class="all-ebook-page-{{ all_ebook_list.next_page_number }} next" href="?page_all={{ all_ebook_list.next_page_number }}">&gt;&gt;</a>
+		           			   {% endif %}
+						       <a class="all-ebook-page-{{ all_ebook_list.paginator.num_pages }} all-last" href="?page_all={{ all_ebook_list.paginator.num_pages }}" >Trang cuối</a>	
+							   <input type="hidden" name="all-last" value="{{ all_ebook_list.paginator.num_pages }}" />
+							 {% else %}
+								 <span class="all-change-paging">
+								      {% for i in all_ebook_list.paginator.num_pages|times %}
+								          <a class="all-ebook-page-{{ i|inc }}" href="?page_all={{ i|inc }}" >{{ i|inc }}</a>	 	
+								      {% endfor %}
+							     </span>
+								 <input type="hidden" name="all-last" value="{{ all_ebook_list.paginator.num_pages }}" />
+							 {% endif %}
+						</span>
+				    </span>
+				</div>
+				</div>
+			{% endif %}
+	

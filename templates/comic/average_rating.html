@@ -1,0 +1,10 @@
+	<span id="r_score">
+	{% if comic.rating_avgScore == 0.0 %}
+		0
+	{% else %}
+		{{ comic.rating_avgScore }}
+	{% endif %}
+	</span>
+	<input type="hidden" id="avgScore" value="{{ comic.rating_avgScore }}" />
+	<input type="hidden" id="comic_id_value" value="{{ comic.id }}" />
+	<input type="hidden" id="comic_rating_count" value="{{ comic.rating_count }}" />

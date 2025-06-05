@@ -1,0 +1,27 @@
+﻿{% extends "comic/comic_base.html" %}
+{% block external %}
+	<script type="text/javascript" src="/site_media/js/ajaxForm/jquery.form.js"> </script>
+	<script type="text/javascript" src="/site_media/js/comic/comic_edit.js"></script>
+	
+	<link rel="alternate" type="comiclication/rss+xml"
+							title="PDGame |
+							App list />
+{% endblock %}
+{% block link_rss %}/feeds/user/{{ username }}{% endblock %}
+{% block title %} Đăng truyện tranh {% endblock %}
+{% block head %} Đăng truyện tranh{% endblock %}
+{% block content %}	
+	{% if comic %}
+		<div id="iform">Cảm ơn bạn đã đóng góp, PDAapp9 sẽ duyệt sớm nhất có thể.</div>
+		<input type="hidden" id="comic_id" value="{{ comic.id }}" />
+		<div id="comic-review">
+			{% include "comic/comic_review.html" %}
+		</div>
+	{% else  %}
+		<p>Không tìm truyện tranh nào!</p>
+	{% endif %}
+{% endblock %}
+
+
+
+

@@ -1,0 +1,45 @@
+	<div id="search-apps">
+				{% if apps %}
+					<ul class="apps">
+						{% for app in apps %}
+							<li>
+								{% include "app/app.html" %}
+							</li>
+						{% endfor %}
+					</ul>
+			{% if show_pagination and apps.paginator.num_pages > 1 %}
+			<div class="search-wrap-paging">
+				<div class="pagination">
+				    <span class="step-links">
+						<span class="app-page-link num-page-link">
+							{% load my_range %}
+							{% load inc %}	
+							{% if apps.paginator.num_pages > 3%}
+								{% if apps.has_previous %}
+		           			   		<a class="search-app-page-{{ apps.previous_page_number }} app-previous" href="?page_app={{ apps.previous_page_number }}">&lt;&lt;</a>
+		           			   {% endif %}
+								<span class="app-change-paging">
+							       {% for i in 3|times %}
+							           	<a class="search-app-page-{{ i|inc }}" href="?page_app={{ i|inc }}" >{{ i|inc }}</a>	 	
+							       {% endfor %}
+						       </span>
+						       {% if apps.has_next %}
+		           			   		<a class="search-app-page-{{ apps.next_page_number }} next" href="?page_app={{ apps.next_page_number }}">&gt;&gt;</a>
+		           			   {% endif %}
+						       <a class="search-app-page-{{ apps.paginator.num_pages }} app-last" href="?page_app={{ apps.paginator.num_pages }}" >Trang cuối</a>	
+							   <input type="hidden" name="app-last" value="{{ apps.paginator.num_pages }}" />
+							 {% else %}
+								 <span class="app-change-paging">
+								      {% for i in apps.paginator.num_pages|times %}
+								          <a class="search-app-page-{{ i|inc }}" href="?page_app={{ i|inc }}" >{{ i|inc }}</a>	 	
+								      {% endfor %}
+							     </span>
+								 <input type="hidden" name="app-last" value="{{ apps.paginator.num_pages }}" />
+							 {% endif %}
+								</span>
+						    </span>
+						</div>
+						</div>
+					{% endif %}
+				{% endif %}
+			</div>

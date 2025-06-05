@@ -1,0 +1,10 @@
+
+	<div id="tag-cloud">
+		<ul class="tags green">
+		{% for tag in tags %}
+			{% if tag.weight > 0 %}
+			<li><a href="/tag_comic/{{ tag.name | escape}}/?m_id=m-comic" class="tag-cloud-{{ tag.weight }}"> {{ tag.name | escape}}<span>{{ tag.weight }}</span> </a></li>
+			{% endif %}
+		{% endfor %} 
+		</ul>
+	</div>

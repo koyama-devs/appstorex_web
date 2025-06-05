@@ -1,0 +1,47 @@
+﻿
+
+			<div id="hot-app">
+				<ul class="apps">
+					{% for app in hot_app_list %}
+						<li>
+							{% include "app/app.html" %}
+						</li>
+					{% endfor %}
+				</ul>
+			</div>
+			
+			{% if show_pagination and hot_app_list.paginator.num_pages > 1 %}
+			<div class="wrap-paging">
+				<div class="pagination">
+				    <span class="step-links">
+						<span class="hot-page-link num-page-link">
+							   {% load my_range %}
+							{% load inc %}	
+							{% if hot_app_list.paginator.num_pages > 3%}
+								{% if hot_app_list.has_previous %}
+		           			   		<a class="hot-app-page-{{ hot_app_list.previous_page_number }} hot-previous" href="?page_hot={{ hot_app_list.previous_page_number }}">&lt;&lt;</a>
+		           			   {% endif %}
+								<span class="hot-change-paging">
+							       {% for i in 3|times %}
+							           	<a class="hot-app-page-{{ i|inc }}" href="?page_hot={{ i|inc }}" >{{ i|inc }}</a>	 	
+							       {% endfor %}
+						       </span>
+						       {% if hot_app_list.has_next %}
+		           			   		<a class="hot-app-page-{{ hot_app_list.next_page_number }} next" href="?page_hot={{ hot_app_list.next_page_number }}">&gt;&gt;</a>
+		           			   {% endif %}
+						       <a class="hot-app-page-{{ hot_app_list.paginator.num_pages }} hot-last" href="?page_hot={{ hot_app_list.paginator.num_pages }}" >Trang cuối</a>	
+							   <input type="hidden" name="hot-last" value="{{ hot_app_list.paginator.num_pages }}" />
+							 {% else %}
+								 <span class="hot-change-paging">
+								      {% for i in hot_app_list.paginator.num_pages|times %}
+								          <a class="hot-app-page-{{ i|inc }}" href="?page_hot={{ i|inc }}" >{{ i|inc }}</a>	 	
+								      {% endfor %}
+							     </span>
+								 <input type="hidden" name="hot-last" value="{{ hot_app_list.paginator.num_pages }}" />
+							 {% endif %}
+						</span>
+				    </span>
+				</div>
+				</div>
+			{% endif %}
+	

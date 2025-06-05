@@ -1,0 +1,15 @@
+eclipse.preferences.version=1
+encoding//PDApp9/form.py=UTF-8
+encoding//PDApp9Project/templates/app/app_base.html=UTF-8
+encoding//PDApp9Project/templates/app/app_page.html=UTF-8
+encoding//PDApp9Project/templates/app/detail_app.html=UTF-8
+encoding//PDApp9Project/templates/app/tab/tab_home.html=UTF-8
+encoding//PDApp9Project/templates/comic/comic_page.html=UTF-8
+encoding//PDApp9Project/templates/comic/detail_comic.html=UTF-8
+encoding//PDApp9Project/templates/comic/submit_comic_done.html=UTF-8
+encoding//PDApp9Project/templates/comic/topPage.html=UTF-8
+encoding//PDApp9Project/templates/common/registry_login.html=UTF-8
+encoding//PDApp9Project/templates/common/welcomeUser.html=UTF-8
+encoding//PDApp9Project/templates/ebook/ebook_page.html=UTF-8
+encoding//PDApp9Project/templates/ebook/topPage.html=UTF-8
+encoding/<project>=UTF-8

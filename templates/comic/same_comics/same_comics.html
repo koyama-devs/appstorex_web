@@ -1,0 +1,11 @@
+<h3>Tương tự</h3>
+{% if the_same_comic_list %}
+	<ul class="comics">
+		{% for comic in the_same_comic_list %}
+			<li>
+				{% include "comic/comic.html" %}
+			</li>
+		{% endfor %}
+	</ul>
+{% endif %}
+

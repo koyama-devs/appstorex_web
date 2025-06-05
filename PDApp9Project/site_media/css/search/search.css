@@ -1,0 +1,32 @@
+#bg-result-search{
+    padding-top: 0;
+    position: relative;
+    text-align: left;
+    width: 1024px;
+    background: #0099cc;
+    padding: 0 50px 30px;
+    margin-left: -50px;
+    margin-top: 40px;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 1.75) inset;
+    border-radius:5px 5px 5px 5px;
+}
+#search-results{
+	background: url("/site_media/images/bg/bg-tab.png") repeat-y scroll 0 0 rgba(0, 0, 0, 0);
+    clear: both;
+    margin: 0 auto;
+    position: relative;
+    top: -30px;
+    left: 0;
+	padding: 20px 20px 50px 20px;
+	color: #414242 !important;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 1.75) inset;
+	border-radius:3px 3px 3px 3px;
+	min-height: 500px;
+}
+
+#search-results #info a{
+	color: #414242 !important;
+}
+#search-results #info a:hover{
+	color: #0099cc !important;
+}

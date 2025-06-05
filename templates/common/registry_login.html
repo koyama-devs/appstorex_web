@@ -1,0 +1,7 @@
+<a href="/register/" class="button btUser">Đăng ký</a>
+<a id="btLoginOpen" href="javascript:openLogin();" class="button btUser">Đăng nhập</a>
+{% if user.username %}
+    <input type="hidden" id="username" value="{{ user.username }}" />
+{% else %}
+	<input type="hidden" id="username" value="" />
+{% endif %}

@@ -1,0 +1,196 @@
+.iconSocial{
+	display: block;
+	width: 16px;
+	height:16px;
+	background: url('/site_media/images/icon/widget16x16.png') center;
+	float: left;
+	margin: 0 10px 0 0;
+}
+.ebooks .social{
+	left: 60px;
+    position: absolute;
+    top: 150px;
+}
+.ebooks .facebook{
+	background-position: center 104px;
+}
+#favorite-ebooks .snippet-ebook-info #info a{
+	color: #555 !important;
+}
+.ebooks .googleplus{
+	background-position: center 72px;
+}
+.ebooks .zingme{
+	background-position: center 56px;
+}
+.ebooks #info span{
+	font-size: 70%;
+}
+
+.ebooks #info{
+	width: 140px;
+	height: 17px;
+	padding: 5px 0 0 0;
+	float: right;
+	margin: 50px 0 0;
+}
+.ebooks #info a{
+	color: #eee;
+    display: block;
+    font-weight: bold;
+    max-width: 170px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-decoration: none;
+}
+.ebooks #info a:hover {
+    color: #0099cc;
+    cursor: pointer;
+}
+
+.ebooks #statistic-user{
+	margin: 0 0 5px 0;
+	left: 60px;
+    position: absolute;
+    top: 170px;
+} 
+#statistic-ebook {
+	font-size: 70%;
+	width: 105px;
+	height: 15px;
+	float: right;
+	margin: 10px 35px  0 0;
+}
+#statistic-ebook span{
+	display: block;
+	width: 65px;
+	height: 20px;
+} 
+.statistic img{
+	width: 14px;
+	height:14px;
+	margin: 0 2px -3px 0;
+}
+.ebooks .statistic{
+	width: 14px;
+	height:14px;
+	margin: 0 3px 0 0;
+}
+
+.ebooks  .price-btn{
+	border: 0 solid white;
+    display: block;
+    padding: 3px 5px 3px 5px;
+    text-shadow: 0 1px 0 #FFFFFF;
+}  
+#detail_ebook .price-btn{
+    width: 200px;
+}
+.ebooks .link-download{
+	background-clip: padding-box;
+    background-color: #FDFDFD;
+    background-image: linear-gradient(to bottom, #FDFDFD, #EEEEEE);
+    border: 1px solid #DEDEDE;
+    border-radius: 3px 3px 3px 3px;
+    color: #666666;
+    cursor: pointer;
+    display: block;
+    font-size: 11px;
+    line-height: 1em;
+    float:right;
+    text-decoration: none;
+	position: absolute;
+	left: 165px;
+    top: 62px;
+}
+.full-ebook-info .link-download{
+	left: 170px !important;
+	top: 67px !important;
+}
+.full-ebook-info{
+	display: none;
+	z-index: 9999;
+    margin: 0;
+    max-height: 200px;
+    max-width: 300px;
+    padding: 10px;
+    position: absolute;
+    text-overflow: ellipsis;
+    top: -5px;
+    left: -5px;
+    width:300px;
+    height: 200px;
+    background: url('/site_media/images/ebook/bg/bgOverviewEbook.png') 0 0 no-repeat;
+	color: #010;
+	text-overflow: ellipsis;
+    border-radius: 3px;
+}
+.all-ebook, .all-ebook img{
+	height: 227px !important;
+}
+.all-ebook img{
+	margin-top: 18px;
+}
+.full-ebook-info a{
+	color: #010 !important;
+}
+.full-ebook-info a:hover{
+	color: #09c !important;
+}
+.ebooks li{
+	position: relative;
+}
+
+
+
+ul.ebooks .edit{
+	font-size: 70%;
+}
+
+ul.ebooks li{
+	float: left;
+	list-style: none;
+	margin: 30px 5px -25px 5px;
+	padding: 5px;
+	width: 300px;
+}
+ul.ebooks li a{
+	font-size: 80%;
+}
+.snippet-ebook-info{
+	width: 300px;
+	height: 100px;
+}
+
+.snippet-tall, .overview{
+	float: left;
+	display: block;
+	width: 130px;
+	height: 150px;
+	background: url('/site_media/images/ebook/bg/bgBook.png') 0 -15px no-repeat;
+    position: relative;
+    left: 30px;
+}
+
+.snippet-tall a, .overview a{
+	position: relative;
+}
+
+.snippet-tall img, .overview img{
+	height: 105px;
+    width: 70px;
+    left: 32px;
+    position: absolute;
+    top: 28px;
+}
+
+.wrap-paging{
+ 	height: 76px;
+    left: 450px;
+    padding: 10px 0 0 !important;
+    position: absolute;
+    text-align: center;
+    top: 1620px;
+    width: 735px;
+}

@@ -1,0 +1,35 @@
+{% extends "app/app_base.html" %}
+{% block title %} Ứng dụng {% endblock %}
+{% block head %}{% endblock %}
+{% block external %}
+	<script type="text/javascript" src="/site_media/js/app/os/os.js"></script>
+	<link rel="stylesheet" href="/site_media/css/app/category/category.css" type="text/css"/>
+	<link rel="stylesheet" href="/site_media/css/app/tab/tab_app_by_category.css" type="text/css"/>
+	<link rel="stylesheet" href="/site_media/css/bxslider/jquery.bxslider.css" type="text/css"/>
+	<script type="text/javascript" src="/site_media/js/bxslider/jquery.bxslider.min.js"></script>
+	<script type="text/javascript" src="/site_media/js/app/category/category.js"></script>
+	<script type="text/javascript" src="/site_media/js/tab/jquery.easytabs.min.js"></script>
+	<script type="text/javascript" src="/site_media/js/app/ratingApp/jquery.raty.js"></script>
+	
+{% endblock %}
+{% block link_rss %}/feeds/recent/{% endblock %}
+{% block content %}
+	<div id="main-content">
+		<div id="bxslider">
+			<ul class="bxslider">
+				<li><a href=""><img src="/site_media/images/bxslider/pic1.png" /></a></li>
+				<li><a href=""><img src="/site_media/images/bxslider/pic2.png" /></a></li>
+				<li><a href=""><img src="/site_media/images/bxslider/pic3.png" /></a></li>
+			</ul>
+		</div>
+		<div id="category-app">
+			{% include "app/category/category_list.html" %}
+		</div>
+		<div id="detail-main-content">
+			{% include "app/tab/tab_home.html" %}
+		</div>
+	</div>
+	<div id="sidebar">
+		{% include 'app/tag_app_cloud_page.html' %}
+	</div>
+{% endblock %}

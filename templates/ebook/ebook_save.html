@@ -1,0 +1,9 @@
+{% extends "ebook/ebook_base.html" %}
+{% block external %}
+	<script type="text/javascript" src="/site_media/js/ajaxForm/jquery.form.js"> </script>
+{% endblock %}
+{% block title %} Đăng Sách Điện Tử {% endblock %}
+{% block head %} Đăng Sách Điện Tử {% endblock %}
+{% block content %}
+ 	{% include 'ebook/ebook_save_form.html' %}
+{% endblock %}

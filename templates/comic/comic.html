@@ -1,0 +1,86 @@
+
+	<div class="snippet-comic-info">
+		<div class="snippet-tall">
+			{% if comic.image != "" %}
+				<a class="book" href="/detail_comic/?comic_id={{ comic.id }}&m_id=m-comic"><img src="/site_media/{{ comic.image }}" /></a>
+			{% else %}
+				<a href="/detail_comic/?comic_id={{ comic.id }}&m_id=m-comic"><img src="/site_media/images/no-img-comic.jpg" class="photo"/></a>
+			{% endif %}
+		</div>
+		<div id="statistic-comic">
+			<span class="statistic" class="episode">
+				<img src="/site_media/images/icon/statistic/version.png" />{{ comic.newest_episode }}</span>
+			<span class="statistic" class="capicity">
+				<img src="/site_media/images/icon/statistic/capicity.png" />{{ comic.capicity }}</span>
+		</div>
+		<a class="link-download" href="/detail_comic/?comic_id={{ comic.id }}&m_id=m-comic}">
+			{% if comic.point == 0 %}
+				<span class="price-btn">Miễn phí</span>
+			{% else %}
+				<span class="price-btn">{{ comic.point }} Điểm</span>
+			{% endif %}
+		</a>
+	
+		<div id="info">
+			<a href="/detail_comic/?comic_id={{ comic.id }}&m_id=m-comic" class="title">{{ comic.name | escape}}</a>
+			<input type="hidden" value="{{ comic.category.id }}" class="category_id" />
+			<input type="hidden" value="{{ comic.id }}" class="comic_id" />
+			<span id="comic{{ comic.id }}" class="rating-score">
+				<input type="hidden" value="{{ comic.id }}" class="comic_id" />
+				<input type="hidden" class="avgScore" name="avgScore" value="{{ comic.rating_avgScore }}" />
+			</span>
+		</div>
+	</div>
+	
+	<div class="full-comic-info">
+		<div class="overview">
+			{% if comic.image != "" %}
+				<a href="/detail_comic/?comic_id={{ comic.id }}&m_id=m-comic"><img src="/site_media/{{ comic.image }}"/></a>
+			{% else %}
+				<a href="/detail_comic/?comic_id={{ comic.id }}&m_id=m-comic"><img src="/site_media/mages/no-img-comic.jpg" class="photo"/></a>
+			{% endif %}
+		</div>
+		<div id="statistic-comic">
+			<span class="statistic" class="episode">
+				<img src="/site_media/images/icon/statistic/version.png" />{{ comic.newest_episode }}</span>
+			<span class="statistic" class="capicity">
+				<img src="/site_media/images/icon/statistic/capicity.png" />{{ comic.capicity }}</span>
+		</div>
+		<a class="link-download" href="/detail_comic/?comic_id={{ comic.id }}&m_id=m-comic">
+			{% if comic.point == 0 %}
+				<span class="price-btn">Miễn phí</span>
+			{% else %}
+				<span class="price-btn">{{ comic.point }} Điểm</span>
+			{% endif %}
+		</a>
+		
+		<div id="info">
+			<a href="/detail_comic/?comic_id={{ comic.id }}&m_id=m-comic" class="title">{{ comic.name | escape}}</a>
+			<input type="hidden" value="{{ comic.category.id }}" class="category_id" />
+			<input type="hidden" value="{{ comic.id }}" class="comic_id" />
+			<span id="comic{{ comic.id }}" class="rating-score">
+				<input type="hidden" value="{{ comic.id }}" class="comic_id" />
+				<input type="hidden" class="avgScore" name="avgScore" value="{{ comic.rating_avgScore }}" />
+			</span>
+			<div id="statistic-user">
+				<span class="statistic" class="cmt-count">
+					<img src="/site_media/images/icon/statistic/comment.png" />{{ comic.get_comment_count }}</span>
+				<span class="statistic" class="view-count">
+					<img src="/site_media/images/icon/statistic/view.png" />{{ comic.view_count }}</span>
+				<span class="statistic" class="download">
+					<img src="/site_media/images/icon/statistic/download.png" />{{ comic.downloadnum }}</span>
+				<span class="statistic" class="download">
+					<img src="/site_media/images/icon/statistic/like.png" />{{ comic.like_count }}</span>
+			</div>
+			<div class="social">
+				<a class="iconSocial faccomic" onclick="sharer('https://www.faccomic.com/sharer/sharer.php?u=http://127.0.0.1:8000/detail_comic/?comic_id={{ comic.id }}&m_id=m-comic');" href="javascript:;"></a>
+				<a class="iconSocial googleplus" onclick="sharer('https://plus.google.com/share?url=http://127.0.0.1:8000/detail_comic/?comic_id={{ comic.id }}&m_id=m-comic');" href="javascript:;"></a>
+				<a class="iconSocial zingme" onclick="sharer('http://link.comics.zing.vn/share?u=http://127.0.0.1:8000/detail_comic/?comic_id={{ comic.id }}&m_id=m-comic');" href="javascript:;"></a>
+			</div>
+		</div>
+		<div id="vv">.......</div>
+		<div class="description">
+			{{ comic.description }}
+		</div>
+	</div>
+	

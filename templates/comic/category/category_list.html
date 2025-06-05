@@ -1,0 +1,13 @@
+<h2>Thể loại</h2>
+<ul id="cate_list">
+	{% for category in category_list%}
+		<li id="{{ category.id }}">
+			<a href="javascript:;" class="category_link" onclick="getComicByCategory({{ category.id }});">
+				<span>{{ category.name }}</span>
+				{% if category.count_new_app_of_category > 0 %}
+					<small>{{ category.count_new_app_of_category }} new</small>
+				{% endif %}	
+			</a>
+		</li>
+	{% endfor %}
+</ul>

@@ -1,0 +1,48 @@
+
+		<div id="tab-favorite-apps" class="tabItem">
+			<div id="favorite-apps">
+				{% if favorite_apps %}
+					<ul class="apps">
+						{% for app in favorite_apps %}
+							<li>
+								{% include "app/app.html" %}
+							</li>
+						{% endfor %}
+					</ul>
+			{% if show_pagination and favorite_apps.paginator.num_pages > 1 %}
+			<div class="favorite-wrap-paging">
+				<div class="pagination">
+				    <span class="step-links">
+						<span class="app-page-link num-page-link">
+							{% load my_range %}
+							{% load inc %}	
+							{% if favorite_apps.paginator.num_pages > 3%}
+								{% if favorite_apps.has_previous %}
+		           			   		<a class="favorite-app-page-{{ favorite_apps.previous_page_number }} app-previous" href="?page_app={{ favorite_apps.previous_page_number }}">&lt;&lt;</a>
+		           			   {% endif %}
+								<span class="app-change-paging">
+							       {% for i in 3|times %}
+							           	<a class="favorite-app-page-{{ i|inc }}" href="?page_app={{ i|inc }}" >{{ i|inc }}</a>	 	
+							       {% endfor %}
+						       </span>
+						       {% if favorite_apps.has_next %}
+		           			   		<a class="favorite-app-page-{{ favorite_apps.next_page_number }} next" href="?page_app={{ favorite_apps.next_page_number }}">&gt;&gt;</a>
+		           			   {% endif %}
+						       <a class="favorite-app-page-{{ favorite_apps.paginator.num_pages }} app-last" href="?page_app={{ favorite_apps.paginator.num_pages }}" >Trang cuối</a>	
+							   <input type="hidden" name="app-last" value="{{ favorite_apps.paginator.num_pages }}" />
+							 {% else %}
+								 <span class="app-change-paging">
+								      {% for i in favorite_apps.paginator.num_pages|times %}
+								          <a class="favorite-app-page-{{ i|inc }}" href="?page_app={{ i|inc }}" >{{ i|inc }}</a>	 	
+								      {% endfor %}
+							     </span>
+								 <input type="hidden" name="app-last" value="{{ favorite_apps.paginator.num_pages }}" />
+							 {% endif %}
+								</span>
+						    </span>
+						</div>
+						</div>
+					{% endif %}
+				{% endif %}
+			</div>
+		</div>

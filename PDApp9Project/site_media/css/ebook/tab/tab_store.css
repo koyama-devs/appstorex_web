@@ -1,0 +1,98 @@
+.etabs { 
+	background: url('/site_media/images/bg/bgBtnTabStore.png') 0 0 no-repeat;
+    border-radius: 4px;
+    color: #222222;
+    font-weight: bold;
+	height: 80px;
+	padding-left: 8px;
+	width: 500px;
+	margin-left: 350px;
+ }
+ #detail_ebook .etabs{
+	border: none;
+	height: 50px;
+	padding: 0;
+}
+.tabItem{
+	padding: 30px 0 0 0;
+} 
+ #detail_ebook .tab{
+	border: none;
+	width: 245px;
+	height: 70px;
+	margin-bottom: 10px;
+}
+ #detail_ebook .tab a{
+	display: block;
+	width: 245px;
+	height: 70px;
+}
+#eb-des{
+	background: url("/site_media/images/ebook/bg/bgEbookDes.png") no-repeat;
+}
+#eb-cmt{
+	background: url("/site_media/images/ebook/bg/bgEbookComment.png") no-repeat;
+}
+#eb-fb{
+	background: url("/site_media/images/ebook/bg/bgEbookFeedback.png") no-repeat;
+}
+.tab { 
+	width:120px; height: 80px;display: inline-block;*display:inline;margin-left: 0; }
+.tab a {display: block; outline: none; width:120px; height: 80px;}
+.tab a:hover { text-decoration: underline; }
+.tab.app.active, .tab.app.active a:hover{ 
+	background: url('/site_media/images/bg/bgBtnTabStore.png') -8px -173px no-repeat;
+}
+.tab.ebook, .tab.comic { 
+	margin-left: 5px;
+}
+.tab.ebook.active, .tab.ebook.active a:hover{ 
+	background: url('/site_media/images/bg/bgBtnTabStore.png') -137px -173px no-repeat;
+}
+.tab.comic.active, .tab.comic.active a:hover { 
+	background: url('/site_media/images/bg/bgBtnTabStore.png') -266px -173px no-repeat;
+}
+
+.tab.app a:hover{ 
+	background: url('/site_media/images/bg/bgBtnTabStore.png') -8px -86px no-repeat;
+}
+
+.tab.ebook a:hover{ 
+	background: url('/site_media/images/bg/bgBtnTabStore.png') -137px -86px no-repeat;
+}
+.tab.comic a:hover { 
+	background: url('/site_media/images/bg/bgBtnTabStore.png') -266px -86px no-repeat;
+}
+
+#description{
+	width: 650px;
+}
+#tabContent{
+	width: 850px;
+	margin-top: 10px;
+	margin-left: 12px;
+	background: url('/site_media/images/bg/bgStore1.png') no-repeat;
+    padding: 50px 60px 10px 100px;
+    border-color: -moz-use-text-color #666666 #666666;
+    border-radius: 5px;
+    color: #555555;
+	height: 700px;
+}
+#tabContentRating{
+	width: 850px;
+	margin-top: 10px;
+	margin-left: 12px;
+	background: url('/site_media/images/bg/bgStore2.png') no-repeat;
+    padding: 50px 60px 10px 100px;
+    border-color: -moz-use-text-color #666666 #666666;
+    border-radius: 5px;
+    color: #555555;
+	height: 700px;
+}tabContentRating
+#tabContent label{
+    font-weight: bold;
+}
+
+.tab-container .panel-container { background: #fff; border: solid #666 1px; padding: 10px; -moz-border-radius: 0 4px 4px 4px; -webkit-border-radius: 0 4px 4px 4px; }
+.tab-container{width: 1024px; float: right;}
+

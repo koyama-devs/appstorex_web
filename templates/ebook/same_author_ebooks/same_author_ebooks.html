@@ -1,0 +1,11 @@
+<h2>Cùng tác giả</h2>
+{% if the_same_author_ebook_list %}
+	<ul class="ebooks">
+		{% for ebook in the_same_author_ebook_list %}
+			<li>
+				{% include "ebook/ebook.html" %}
+			</li>
+		{% endfor %}
+	</ul>
+{% endif %}
+

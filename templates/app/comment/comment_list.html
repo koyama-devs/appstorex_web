@@ -1,0 +1,90 @@
+{% if comment_list %}
+	{% if show_pagination and comment_list.paginator.num_pages > 1 %}
+				<div class="comment-wrap-paging">
+				<div class="pagination">
+				    <span class="step-links">
+						<span class="comment-page-link num-page-link">
+							{% load my_range %}
+							{% load inc %}	
+							{% if comment_list.paginator.num_pages > 3%}
+								{% if comment_list.has_previous %}
+		           			   		<a class="cm-page-{{ comment_list.previous_page_number }} comment-previous" href="?app_id={{ app_id }}&page={{ comment_list.previous_page_number }}">&lt;&lt;</a>
+		           			   {% endif %}
+								<span class="comment-change-paging">
+							       {% for i in 3|times %}
+							           	<a class="cm-page-{{ i|inc }}" href="?app_id={{ app_id }}&page={{ i|inc }}" >{{ i|inc }}</a>	 	
+							       {% endfor %}
+						       </span>
+						       {% if comment_list.has_next %}
+		           			   		<a class="cm-page-{{ comment_list.next_page_number }} next" href="?app_id={{ app_id }}&page={{ comment_list.next_page_number }}">&gt;&gt;</a>
+		           			   {% endif %}
+						       <a class="cm-page-{{ comment_list.paginator.num_pages }} comment-last" href="?app_id={{ app_id }}&page={{ comment_list.paginator.num_pages }}" >Trang cuối</a>	
+							   <input type="hidden" name="comment-last" value="{{ comment_list.paginator.num_pages }}" />
+							 {% else %}
+								 <span class="comment-change-paging">
+								      {% for i in comment_list.paginator.num_pages|times %}
+								          <a class="cm-page-{{ i|inc }}" href="?app_id={{ app_id }}&page={{ i|inc }}" >{{ i|inc }}</a> 	
+								      {% endfor %}
+							     </span>
+								 <input type="hidden" name="comment-last" value="{{ comment_list.paginator.num_pages }}" />
+							 {% endif %}
+						</span>
+				    </span>
+				</div>
+				</div>
+			{% endif %}
+
+	{% for comment in comment_list %}
+		<div class="comment-item">
+				<p class="comment-item-info">
+					<img src="/site_media/images/icon/calendar.png" alt="date_comment"/><span class="text">{{ comment.date }}</span>
+					<img src="/site_media/images/icon/user_comment.png" alt="user_comment"/><span class="text">by <b>{{ comment.user.username }}</b></span>
+				</p>
+				<div class="rating-user">
+					<span id="rating-user-{{ comment.user.username }}"></span>
+					<input type="hidden" class="rating-user-score" id="rating-user-score-{{ comment.user.username }}" value="{{ comment.user_rating.rating_score }}"/>
+				</div>
+				
+				<div class="comment-item-content">
+					{{ comment.comment|escape|urlizetrunc:40|linebreaks }}
+				</div> 
+		</div>
+	{% endfor %}
+	
+{% if show_pagination and comment_list.paginator.num_pages > 1 %}
+				<div class="comment-wrap-paging">
+				<div class="pagination">
+				    <span class="step-links">
+						<span class="comment-page-link num-page-link">
+							{% load my_range %}
+							{% load inc %}	
+							{% if comment_list.paginator.num_pages > 3%}
+								{% if comment_list.has_previous %}
+		           			   		<a class="cm-page-{{ comment_list.previous_page_number }} comment-previous" href="?app_id={{ app_id }}&page={{ comment_list.previous_page_number }}">&lt;&lt;</a>
+		           			   {% endif %}
+								<span class="comment-change-paging">
+							       {% for i in 3|times %}
+							           	<a class="cm-page-{{ i|inc }}" href="?app_id={{ app_id }}&page={{ i|inc }}" >{{ i|inc }}</a>	 	
+							       {% endfor %}
+						       </span>
+						       {% if comment_list.has_next %}
+		           			   		<a class="cm-page-{{ comment_list.next_page_number }} next" href="?app_id={{ app_id }}&page={{ comment_list.next_page_number }}">&gt;&gt;</a>
+		           			   {% endif %}
+						       <a class="cm-page-{{ comment_list.paginator.num_pages }} comment-last" href="?app_id={{ app_id }}&page={{ comment_list.paginator.num_pages }}" >Trang cuối</a>	
+							   <input type="hidden" name="comment-last" value="{{ comment_list.paginator.num_pages }}" />
+							 {% else %}
+								 <span class="comment-change-paging">
+								      {% for i in comment_list.paginator.num_pages|times %}
+								          <a class="cm-page-{{ i|inc }}" href="?app_id={{ app_id }}&page={{ i|inc }}" >{{ i|inc }}</a> 	
+								      {% endfor %}
+							     </span>
+								 <input type="hidden" name="comment-last" value="{{ comment_list.paginator.num_pages }}" />
+							 {% endif %}
+						</span>
+				    </span>
+				</div>
+				</div>
+			{% endif %}
+	
+{% endif %}
+
