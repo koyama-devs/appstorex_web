@@ -1,53 +1,48 @@
+# settings.py
+
 import os
 from pathlib import Path
-
 from django.utils.translation import gettext_lazy as _
+from dotenv import load_dotenv
+
+load_dotenv()  # Load environment variables from .env file
+
+# =======================================
+# 🔐 ENVIRONMENT CONFIGURATION
+# =======================================
+
+SECRET_KEY = os.environ["DJANGO_SECRET_KEY"]
+DEBUG = os.environ["DEBUG"].lower() == "true"
+ALLOWED_HOSTS = os.environ["ALLOWED_HOSTS"].split(",")
+
+# =======================================
+# 📁 PROJECT STRUCTURE
+# =======================================
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-DEBUG = True
+# =======================================
+# 🔧 APPLICATIONS AND MIDDLEWARE
+# =======================================
 
-ADMINS = [
-    ("heo con", "hihig9@gmail.com"),
+INSTALLED_APPS = [
+    # Django built-in apps
+    "django.contrib.admin",
+    "django.contrib.admindocs",
+    "django.contrib.auth",
+    "django.contrib.contenttypes",
+    "django.contrib.sessions",
+    "django.contrib.sites",
+    "django.contrib.messages",
+    "django.contrib.staticfiles",
+
+    # Third-party apps
+    "captcha",
+    "django_comments",
+
+    # Local apps
+    "appstorex",
 ]
-
-MANAGERS = ADMINS
-
-ALLOWED_HOSTS = []
-
-DATABASES = {
-    "default": {
-        "ENGINE": "django.db.backends.sqlite3",
-        "NAME": BASE_DIR / "appstorex.db",
-    }
-}
-
-TIME_ZONE = "Asia/Ho_Chi_Minh"
-LANGUAGE_CODE = "vi"
-
-LANGUAGES = [
-    ("vi", _("Vietnamese")),
-]
-
-LANGUAGE_COOKIE_NAME = "django_language"
-LOCALE_PATHS = [os.path.join(BASE_DIR, "locale")]
-
-USE_I18N = True
-USE_L10N = True
-USE_TZ = True
-
-MEDIA_ROOT = os.path.join(BASE_DIR, "site_media")
-MEDIA_URL = "/site_media/"
-
-STATIC_URL = "/static/"
-STATIC_ROOT = os.path.join(BASE_DIR, "staticfiles")
-STATICFILES_DIRS = [
-    os.path.join(BASE_DIR, "static"),
-]
-
-SECRET_KEY = os.environ.get(
-    "DJANGO_SECRET_KEY", "eyaqvd$==rl@q*c!xk(35ec)g84)$spgj5x4&ej&b%@t8w#iny"
-)
 
 MIDDLEWARE = [
     "django.middleware.cache.UpdateCacheMiddleware",
@@ -63,6 +58,10 @@ MIDDLEWARE = [
 
 ROOT_URLCONF = "config.urls"
 WSGI_APPLICATION = "config.wsgi.application"
+
+# =======================================
+# 🧩 TEMPLATE CONFIGURATION
+# =======================================
 
 TEMPLATES = [
     {
@@ -84,19 +83,81 @@ TEMPLATES = [
     },
 ]
 
-INSTALLED_APPS = [
-    "django.contrib.admin",
-    "django.contrib.admindocs",
-    "django.contrib.auth",
-    "django.contrib.contenttypes",
-    "django.contrib.sessions",
-    "django.contrib.sites",
-    "django.contrib.messages",
-    "django.contrib.staticfiles",
-    "captcha",
-    "appstorex",
-    "django_comments",
+# =======================================
+# 🗃️ DATABASE CONFIGURATION
+# =======================================
+
+DATABASES = {
+    "default": {
+        "ENGINE": "django.db.backends.sqlite3",
+        "NAME": BASE_DIR / "appstorex.db",
+    }
+}
+
+# =======================================
+# 🌍 INTERNATIONALIZATION
+# =======================================
+
+LANGUAGE_CODE = os.environ["LANGUAGE_CODE"]
+TIME_ZONE = os.environ["TIME_ZONE"]
+
+USE_I18N = True
+USE_L10N = True
+USE_TZ = True
+
+LANGUAGES = [
+    ("vi", _("Vietnamese")),
 ]
+
+LANGUAGE_COOKIE_NAME = "django_language"
+LOCALE_PATHS = [os.path.join(BASE_DIR, "locale")]
+
+# =======================================
+# 🖼️ STATIC AND MEDIA FILES
+# =======================================
+
+STATIC_URL = "/static/"
+STATIC_ROOT = os.path.join(BASE_DIR, "staticfiles")
+STATICFILES_DIRS = [os.path.join(BASE_DIR, "static")]
+
+MEDIA_URL = "/site_media/"
+MEDIA_ROOT = os.path.join(BASE_DIR, "site_media")
+
+# =======================================
+# ✉️ EMAIL SETTINGS
+# =======================================
+
+EMAIL_BACKEND = "django.core.mail.backends.smtp.EmailBackend"
+EMAIL_HOST = "smtp.gmail.com"
+EMAIL_HOST_USER = os.environ["EMAIL_USER"]
+EMAIL_HOST_PASSWORD = os.environ["EMAIL_PASS"]
+EMAIL_PORT = 587
+EMAIL_USE_TLS = True
+DEFAULT_FROM_EMAIL = f"AppStoreX <{EMAIL_HOST_USER}>"
+
+# =======================================
+# 🛡️ SECURITY SETTINGS
+# =======================================
+
+CSRF_COOKIE_HTTPONLY = True
+CSRF_USE_SESSIONS = False
+SESSION_COOKIE_SAMESITE = "Lax"
+
+# =======================================
+# 👥 ADMIN & SITE CONFIGURATION
+# =======================================
+
+ADMIN_EMAIL = os.environ["ADMIN_EMAIL"]
+ADMINS = [("heo con", ADMIN_EMAIL)]
+MANAGERS = ADMINS
+
+LOGIN_URL = "/login/"
+SITE_ID = 1
+SITE_HOST = os.environ["SITE_HOST"]
+
+# =======================================
+# 📝 LOGGING CONFIGURATION
+# =======================================
 
 LOGGING = {
     "version": 1,
@@ -104,14 +165,14 @@ LOGGING = {
     "filters": {
         "require_debug_false": {
             "()": "django.utils.log.RequireDebugFalse",
-        }
+        },
     },
     "handlers": {
         "mail_admins": {
             "level": "ERROR",
             "filters": ["require_debug_false"],
             "class": "django.utils.log.AdminEmailHandler",
-        }
+        },
     },
     "loggers": {
         "django.request": {
@@ -122,31 +183,8 @@ LOGGING = {
     },
 }
 
-import ssl
-import certifi
-
-# ssl_context = ssl.create_default_context(cafile=certifi.where())
-# EMAIL_USE_TLS = True
-# EMAIL_SSL_CONTEXT = ssl_context  # Django 4.2+ hỗ trợ
-
-
-EMAIL_BACKEND = "django.core.mail.backends.smtp.EmailBackend"
-EMAIL_HOST = "smtp.gmail.com"
-EMAIL_HOST_USER = os.environ.get("EMAIL_USER", "appstorex.contact@gmail.com")
-EMAIL_HOST_PASSWORD = os.environ.get("EMAIL_PASS", "dsga pfiw joqz ezrf")
-EMAIL_PORT = 587
-# EMAIL_USE_SSL = True
-EMAIL_USE_TLS = True
-DEFAULT_FROM_EMAIL = "AppStoreX <appstorex.contact@gmail.com>"
-ADMIN_EMAIL = "appstorex.contact@gmail.com"
-
-LOGIN_URL = "/login/"
-SITE_HOST = "127.0.0.1:8000"
-SITE_ID = 1
+# =======================================
+# ⚙️ MISCELLANEOUS
+# =======================================
 
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
-
-# CSRF and Session Settings
-CSRF_COOKIE_HTTPONLY = True  # tốt cho bảo mật
-CSRF_USE_SESSIONS = False    # hoặc True nếu bạn không dùng cookie
-SESSION_COOKIE_SAMESITE = 'Lax'  # hoặc 'None' nếu cần login qua subdomain
