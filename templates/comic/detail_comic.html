@@ -13,7 +13,7 @@
 {% endblock %}
 {% block link_rss %}{% endblock %}
 {% block title %}Chi Tiết {% endblock %}
-{% block head %} <span id="title-detail-comic">Chi Tiết</span> {% endblock %}
+{% block head %} <span id="title-detail-comic">{% trans "Chi Tiết" %}</span> {% endblock %}
 {% load comments %}
 {% block content %}	
 {% load i18n %}
@@ -40,24 +40,22 @@
 					{{ comic.point }} Điểm
 				{% endif %}
 			</div>
-			<a href="javascript:void(0);" onclick="openLinkDowload('{{ comic.link|escapejs }}', '{{ comic.id }}');">
-				Tải về
-			</a>
+			<a href="javascript:void(0);" onclick="openLinkDowload('{{ comic.link|escapejs }}', '{{ comic.id }}');">{% trans "Tải về" %}</a>
 		</div>
 		<div id="item_info">
 			<div id="item_meta_info">
 				<ul>
 					{% if comic.publish_date %}
-						<li><span>Ngày phát hành: </span>{{ comic.publish_date }}</li>
+						<li><span>{% trans "Ngày phát hành:" %}</span>{{ comic.publish_date }}</li>
 					{% endif %}
-					<li><span>Tập: </span>{{ comic.newest_episode }}</li>
+					<li><span>{% trans "Tập:" %}</span>{{ comic.newest_episode }}</li>
 	
-					<li><span>Thể loại: </span>{{ comic.category }}</li>
-					<li><span>Dung lượng: </span>{{ comic.capicity }}</li>
+					<li><span>{% trans "Thể loại:" %}</span>{{ comic.category }}</li>
+					<li><span>{% trans "Dung lượng:" %}</span>{{ comic.capicity }}</li>
 				</ul>
 			</div>
 			<div id="item_rate">
-				<span>Điểm đánh giá</span>
+				<span>{% trans "Điểm đánh giá" %}</span>
 				<div id="average-rating-value">
 					<div id="score">
 						{% include "comic/average_rating.html" %}

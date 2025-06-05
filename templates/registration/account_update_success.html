@@ -2,9 +2,5 @@
 {% block title %} Cập nhật thông tin tài khoản thành công {% endblock %}
 {% block head %} Cập nhật thông tin tài khoản thành công {% endblock %}
 {% block content %}
-<div id="update">
-    Thông tin tài khoản đã được cập nhật. Trở lại 
-    <a href="/account/">trang thông tin tài khoản</a> hoặc
-    <a href="/">trang chủ</a>.
-	</div>
+<div id="update">{% trans "Thông tin tài khoản đã được cập nhật." %}<a href="/account/">{% trans "Trở lại trang thông tin tài khoản" %}</a>{% trans "hoặc" %}<a href="/">{% trans "trang chủ." %}</a></div>
 {% endblock %}

@@ -15,7 +15,7 @@
 		</div>
 		<a class="link-download" href="/detail_ebook/?ebook_id={{ ebook.id }}&m_id=m-ebook">
 			{% if ebook.point == 0 %}
-				<span class="price-btn">Miễn phí</span>
+				<span class="price-btn">{% trans "Miễn phí" %}</span>
 			{% else %}
 				<span class="price-btn">{{ ebook.point }} Điểm</span>
 			{% endif %}
@@ -48,7 +48,7 @@
 		</div>
 		<a class="link-download" href="/detail_ebook/?ebook_id={{ ebook.id }}&m_id=m-ebook">
 			{% if ebook.point == 0 %}
-				<span class="price-btn">Miễn phí</span>
+				<span class="price-btn">{% trans "Miễn phí" %}</span>
 			{% else %}
 				<span class="price-btn">{{ ebook.point }} Điểm</span>
 			{% endif %}

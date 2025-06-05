@@ -1,5 +1,5 @@
 
 	{% if userpoint %}
-		<a href="/add_user_point/"><div id="userpoint"><div id="point-value">{{ userpoint.point }}</div><div id="point-text">Điểm</div></div></a>
-		<a href="/submit/?m_id=m-submit"><div id="free-download"><div id="free-value">{{ userpoint.free_download_times }}</div> <div id="free-text">Tải miễn phí</div></div></a>
+		<a href="/add_user_point/"><div id="userpoint"><div id="point-value">{{ userpoint.point }}</div><div id="point-text">{% trans "Điểm" %}</div></div></a>
+		<a href="/submit/?m_id=m-submit"><div id="free-download"><div id="free-value">{{ userpoint.free_download_times }}</div> <div id="free-text">{% trans "Tải miễn phí" %}</div></div></a>
 	{% endif %}

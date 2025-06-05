@@ -1,9 +1,9 @@
 ﻿<div id="tab-container" class="tab-container">
   <ul class='etabs'>
-    <li class='tab'><a href="#tab-new-comic">Mới Nhất</a></li>
-    <li class='tab'><a href="#tab-download-comic">Tải Nhiều</a></li>
-    <li class='tab'><a href="#tab-hot-comic">Nổi Bật</a></li>
-    <li class='tab'><a href="#tab-all-comic">Tất cả</a></li>
+    <li class='tab'><a href="#tab-new-comic">{% trans "Mới Nhất" %}</a></li>
+    <li class='tab'><a href="#tab-download-comic">{% trans "Tải Nhiều" %}</a></li>
+    <li class='tab'><a href="#tab-hot-comic">{% trans "Nổi Bật" %}</a></li>
+    <li class='tab'><a href="#tab-all-comic">{% trans "Tất cả" %}</a></li>
   </ul>
   <div id="tab-content-header"></div>
   <div class="tab-content">
@@ -36,7 +36,7 @@
 						       {% if new_comic_list.has_next %}
 		           			   		<a class="new-comic-page-{{ new_comic_list.next_page_number }} next" href="?page_new={{ new_comic_list.next_page_number }}">&gt;&gt;</a>
 		           			   {% endif %}
-						       <a class="new-comic-page-{{ new_comic_list.paginator.num_pages }} new-last" href="?page_new={{ new_comic_list.paginator.num_pages }}" >Trang cuối</a>	
+						       <a class="new-comic-page-{{ new_comic_list.paginator.num_pages }} new-last" href="?page_new={{ new_comic_list.paginator.num_pages }}" >{% trans "Trang cuối" %}</a>	
 							   <input type="hidden" name="new-last" value="{{ new_comic_list.paginator.num_pages }}" />
 							 {% else %}
 								 <span class="new-change-paging">
@@ -81,7 +81,7 @@
 						       {% if most_downloaded_comic_list.has_next %}
 		           			   		<a class="download-comic-page-{{ most_downloaded_comic_list.next_page_number }} next" href="?page_download={{ most_downloaded_comic_list.next_page_number }}">&gt;&gt;</a>
 		           			   {% endif %}
-						       <a class="download-comic-page-{{ most_downloaded_comic_list.paginator.num_pages }} download-last" href="?page_download={{ most_downloaded_comic_list.paginator.num_pages }}" >Trang cuối</a>	
+						       <a class="download-comic-page-{{ most_downloaded_comic_list.paginator.num_pages }} download-last" href="?page_download={{ most_downloaded_comic_list.paginator.num_pages }}" >{% trans "Trang cuối" %}</a>	
 							   <input type="hidden" name="download-last" value="{{ most_downloaded_comic_list.paginator.num_pages }}" />
 							 {% else %}
 								 <span class="download-change-paging">
@@ -126,7 +126,7 @@
 						       {% if hot_comic_list.has_next %}
 		           			   		<a class="hot-comic-page-{{ hot_comic_list.next_page_number }} next" href="?page_hot={{ hot_comic_list.next_page_number }}">&gt;&gt;</a>
 		           			   {% endif %}
-						       <a class="hot-comic-page-{{ hot_comic_list.paginator.num_pages }} hot-last" href="?page_hot={{ hot_comic_list.paginator.num_pages }}" >Trang cuối</a>	
+						       <a class="hot-comic-page-{{ hot_comic_list.paginator.num_pages }} hot-last" href="?page_hot={{ hot_comic_list.paginator.num_pages }}" >{% trans "Trang cuối" %}</a>	
 							   <input type="hidden" name="hot-last" value="{{ hot_comic_list.paginator.num_pages }}" />
 							 {% else %}
 								 <span class="hot-change-paging">
@@ -172,7 +172,7 @@
 						       {% if all_comic_list.has_next %}
 		           			   		<a class="all-comic-page-{{ all_comic_list.next_page_number }} next" href="?page_all={{ all_comic_list.next_page_number }}">&gt;&gt;</a>
 		           			   {% endif %}
-						       <a class="all-comic-page-{{ all_comic_list.paginator.num_pages }} all-last" href="?page_all={{ all_comic_list.paginator.num_pages }}" >Trang cuối</a>	
+						       <a class="all-comic-page-{{ all_comic_list.paginator.num_pages }} all-last" href="?page_all={{ all_comic_list.paginator.num_pages }}" >{% trans "Trang cuối" %}</a>	
 							   <input type="hidden" name="all-last" value="{{ all_comic_list.paginator.num_pages }}" />
 							 {% else %}
 								 <span class="all-change-paging">

@@ -12,13 +12,13 @@
 {% block head %} Đăng App {% endblock %}
 {% block content %}	
 	{% if app %}
-		<div id="iform">Thanks for submitting your app! Please wait for processing before display in the site.</div>
+		<div id="iform">{% trans "Thanks for submitting your app! Please wait for processing before display in the site." %}</div>
 		<input type="hidden" id="app_id" value="{{ app.id }}" />
 		<div id="app-review">
 			{% include "app/app_review.html" %}
 		</div>
 	{% else  %}
-		<p>Không tìm thấy ứng dụng nào!</p>
+		<p>{% trans "Không tìm thấy ứng dụng nào!" %}</p>
 	{% endif %}
 {% endblock %}
 

@@ -28,7 +28,7 @@
 						       {% if rated_apps.has_next %}
 		           			   		<a class="app-app-page-{{ rated_apps.next_page_number }} next" href="?page_app={{ rated_apps.next_page_number }}">&gt;&gt;</a>
 		           			   {% endif %}
-						       <a class="app-app-page-{{ rated_apps.paginator.num_pages }} app-last" href="?page_app={{ rated_apps.paginator.num_pages }}" >Trang cuối</a>	
+						       <a class="app-app-page-{{ rated_apps.paginator.num_pages }} app-last" href="?page_app={{ rated_apps.paginator.num_pages }}" >{% trans "Trang cuối" %}</a>	
 							   <input type="hidden" name="app-last" value="{{ rated_apps.paginator.num_pages }}" />
 							 {% else %}
 								 <span class="app-change-paging">

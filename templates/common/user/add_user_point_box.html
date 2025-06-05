@@ -4,17 +4,17 @@
         <div id='addPointBox'>
             <div class="addPointDialog">
                 <div class="title-bx">
-                    <div id="addPointBoxClose" style="float: left;">close</div>
+                    <div id="addPointBoxClose" style="float: left;">{% trans "close" %}</div>
                 </div>
                 <div class="content-bx-add-point">
                     <div class="bxAddPoint">
-                        <span class="titleItem">Để nạp thêm điểm vào tài khoản, liên hệ với chúng tôi hoặc điền vào form sau để nạp thẻ cào.</span>
+                        <span class="titleItem">{% trans "Để nạp thêm điểm vào tài khoản, liên hệ với chúng tôi hoặc điền vào form sau để nạp thẻ cào." %}</span>
                         <ul class="pageacc formDialog">
-                            <li class="smallfield"> <span class="name">Thư điện tử:</span>
+                            <li class="smallfield"> <span class="name">{% trans "Thư điện tử:" %}</span>
                                 <input name="emailap" type="text" value="" />
                             </li>
 
-                            <li class="smallfield"> <span class="name">Mã số thẻ cào:</span>
+                            <li class="smallfield"> <span class="name">{% trans "Mã số thẻ cào:" %}</span>
                                 <input name="maso" type="text" value="" />
                             </li>  
                             <li class="smallfield">     
@@ -23,11 +23,11 @@
                             </li>
                         </ul>
                     </div>
-                    <p style="display:none" class="error" id="add-point-error">Phải điền tất cả các trường.</p>
-                    <p style="display:none" class="success" id="add-point-success">PDApp9 sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!</p>
+                    <p style="display:none" class="error" id="add-point-error">{% trans "Phải điền tất cả các trường." %}</p>
+                    <p style="display:none" class="success" id="add-point-success">{% trans "PDApp9 sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!" %}</p>
                     <div class="buttonAddPoint"> 
-                        <a href="javascript:void(0);" onclick="submitAddPoint();" class="primary w100" id="home-ap">Gửi</a> 
-                        <a href="javascript:void(0);" onclick="return;" class="primary w100" id="home-ap-tmp" style="display:none;">Đang gửi...</a> 
+                        <a href="javascript:void(0);" onclick="submitAddPoint();" class="primary w100" id="home-ap">{% trans "Gửi" %}</a> 
+                        <a href="javascript:void(0);" onclick="return;" class="primary w100" id="home-ap-tmp" style="display:none;">{% trans "Đang gửi..." %}</a> 
                     </div>
                 </div>
             </div>

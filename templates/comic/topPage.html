@@ -77,12 +77,12 @@
 								<input type="password" autocomplete="off" id="login_pass" name="login_password">
 							</li>
 							<li>
-								<p style="margin-top:10px;"><a class="forgot-pwd" href="/account/password_reset/">Quên mật khẩu</a></p>
+								<p style="margin-top:10px;"><a class="forgot-pwd" href="/account/password_reset/">{% trans "Quên mật khẩu" %}</a></p>
 							</li>
 						</ul>
 						
 						<p style="display:none;" id="login-error" class="error"></p>
-						<p style="display:none" id="login-success" class="success">Đăng nhập thành công...</p>
+						<p style="display:none" id="login-success" class="success">{% trans "Đăng nhập thành công..." %}</p>
 						<input type="submit" value="Đăng nhập" name="submit_login" id="submit_login" onclick="return login();" class="btSubmit">
 					</form>
 

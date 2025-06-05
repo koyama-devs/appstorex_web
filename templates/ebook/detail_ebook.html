@@ -35,7 +35,7 @@
 			</span>
 			<a class="link-download_detail" href="javascript:void(0);" onclick="openLinkDowload('{{ ebook.link }}', {{ ebook.id }});">
 			{% if ebook.point == 0 %}
-				<span class="price-btn">Miễn phí - Tải</span>
+				<span class="price-btn">{% trans "Miễn phí - Tải" %}</span>
 			{% else %}
 				<span class="price-btn">{{ ebook.point }} Điểm - Tải</span>
 			{% endif %}
@@ -45,16 +45,16 @@
 			<div id="item_meta_info">
 				<ul>
 					{% if ebook.publish_date %}
-						<li><span>Ngày phát hành: </span>{{ ebook.publish_date }}</li>
+						<li><span>{% trans "Ngày phát hành:" %}</span>{{ ebook.publish_date }}</li>
 					{% endif %}
-					<li><span>Tập: </span>{{ ebook.newest_episode }}</li>
+					<li><span>{% trans "Tập:" %}</span>{{ ebook.newest_episode }}</li>
 	
-					<li><span>Thể loại: </span>{{ ebook.category }}</li>
-					<li><span>Dung lượng: </span>{{ ebook.capicity }}</li>
+					<li><span>{% trans "Thể loại:" %}</span>{{ ebook.category }}</li>
+					<li><span>{% trans "Dung lượng:" %}</span>{{ ebook.capicity }}</li>
 				</ul>
 			</div>
 			<div id="item_rate">
-				<span>Điểm đánh giá</span>
+				<span>{% trans "Điểm đánh giá" %}</span>
 				<div id="average-rating-value">
 					<div id="score">
 						{% include "ebook/average_rating.html" %}

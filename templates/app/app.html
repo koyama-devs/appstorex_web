@@ -14,7 +14,7 @@
 		</div>
 		<a class="link-download" href="/detail_app/?app_id={{ app.id }}&m_id=m-apps">
 			{% if app.point == 0 %}
-				<span class="price-btn">Miễn phí</span>
+				<span class="price-btn">{% trans "Miễn phí" %}</span>
 			{% else %}
 				<span class="price-btn">{{ app.point }} Điểm</span>
 			{% endif %}
@@ -45,7 +45,7 @@
 		</div>
 		<a class="link-download" href="/detail_app/?app_id={{ app.id }}&m_id=m-apps">
 			{% if app.point == 0 %}
-				<span class="price-btn">Miễn phí</span>
+				<span class="price-btn">{% trans "Miễn phí" %}</span>
 			{% else %}
 				<span class="price-btn">{{ app.point }} Điểm</span>
 			{% endif %}

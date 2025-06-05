@@ -2,7 +2,6 @@
 {% block title %} Registration Successful {% endblock %}
 {% block head %} Registration Completed Successfully {% endblock %}
 {% block content %}
-    Thank you for registering. Your information has been saved in the database. Now you can either
-    <a href="/login/">login</a> or go back to the 
-    <a href="/">home page</a>.
+    {% trans "Thank you for registering. Your information has been saved in the database." %}
+    <a href="/login/">{% trans "Now you can either login" %}</a>{% trans "or" %}<a href="/">{% trans " go back to the home page" %}</a>.
 {% endblock %}

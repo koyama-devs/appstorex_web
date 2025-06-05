@@ -23,12 +23,12 @@
 	<script src="/site_media/js/submit/submit.js" type="text/javascript"></script>
 {% endblock %}
 {% block content %}
-	<div id="guide">(Mỗi lần đăng một ứng dụng được duyệt, số lần tải ứng dụng miễn phí của bạn sẽ tăng thêm 1 ^.*)</div>
+	<div id="guide">{% trans "(Mỗi lần đăng một ứng dụng được duyệt, số lần tải ứng dụng miễn phí của bạn sẽ tăng thêm 1 ^.*)" %}</div>
 	<div id="tab-container" class="tab-container">
 	  <ul class='etabs'>
-	    <li class='tab' ><a href="#tab-submit-apps">Ứng dụng</a></li>
-	    <li class='tab' ><a href="#tab-submit-ebooks">Sách điện tử</a></li>
-	    <li class='tab' ><a href="#tab-submit-comics">Truyện tranh</a></li>
+	    <li class='tab' ><a href="#tab-submit-apps">{% trans "Ứng dụng" %}</a></li>
+	    <li class='tab' ><a href="#tab-submit-ebooks">{% trans "Sách điện tử" %}</a></li>
+	    <li class='tab' ><a href="#tab-submit-comics">{% trans "Truyện tranh" %}</a></li>
 	  </ul>
 	  <div id="tabContent">
 	  	<div id="tab-submit-apps" class="tabItem">

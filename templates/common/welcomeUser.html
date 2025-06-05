@@ -1,4 +1,4 @@
-<div class="itemUser">Chào <b>{{ user.username }}</b><span></span>
+<div class="itemUser">{% trans "Chào" %}<b>{{ user.username }}</b><span></span>
 	<input type="hidden" id="username" value="{{ user.username }}" />
 	<div id="user-point">{% include "common/user/user_point.html" %}</div>
 </div>
@@ -10,11 +10,11 @@
 	<div class="infoMember">
 		<div class="infoForm">
 			<ul>
-				<li><a href="/account/"><span>Thông tin tài khoản</span></a></li>
-				<li><a href="javascript:openAddUserPointBox();"><span>Nạp điểm</span></a></li>
-				<li><a href="/get_rating_store_by_user/"><span>Ứng dụng đã đánh giá</span></a></li>
-				<li><a href="/get_favorite_store_by_user/"><span>Ứng dụng yêu thích</span></a></li>
-				<li><a href="javascript:logout();"><span>Đăng xuất</span></a></li>
+				<li><a href="/account/"><span>{% trans "Thông tin tài khoản" %}</span></a></li>
+				<li><a href="javascript:openAddUserPointBox();"><span>{% trans "Nạp điểm" %}</span></a></li>
+				<li><a href="/get_rating_store_by_user/"><span>{% trans "Ứng dụng đã đánh giá" %}</span></a></li>
+				<li><a href="/get_favorite_store_by_user/"><span>{% trans "Ứng dụng yêu thích" %}</span></a></li>
+				<li><a href="javascript:logout();"><span>{% trans "Đăng xuất" %}</span></a></li>
 			</ul>
 		</div>
 	</div>

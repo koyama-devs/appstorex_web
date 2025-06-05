@@ -12,13 +12,13 @@
 {% block head %} Đăng truyện tranh{% endblock %}
 {% block content %}	
 	{% if comic %}
-		<div id="iform">Cảm ơn bạn đã đóng góp, PDAapp9 sẽ duyệt sớm nhất có thể.</div>
+		<div id="iform">{% trans "Cảm ơn bạn đã đóng góp, PDAapp9 sẽ duyệt sớm nhất có thể." %}</div>
 		<input type="hidden" id="comic_id" value="{{ comic.id }}" />
 		<div id="comic-review">
 			{% include "comic/comic_review.html" %}
 		</div>
 	{% else  %}
-		<p>Không tìm truyện tranh nào!</p>
+		<p>{% trans "Không tìm truyện tranh nào!" %}</p>
 	{% endif %}
 {% endblock %}
 

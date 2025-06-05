@@ -25,7 +25,7 @@
 						       {% if ebooks.has_next %}
 		           			   		<a class="page-{{ ebooks.next_page_number }} next" href="?page={{ ebooks.next_page_number }}">&gt;&gt;</a>
 		           			   {% endif %}
-						       <a class="page-{{ ebooks.paginator.num_pages }} last" href="?page={{ ebooks.paginator.num_pages }}" >Trang cuối</a>	
+						       <a class="page-{{ ebooks.paginator.num_pages }} last" href="?page={{ ebooks.paginator.num_pages }}" >{% trans "Trang cuối" %}</a>	
 							   <input type="hidden" name="last" value="{{ ebooks.paginator.num_pages }}" />
 							 {% else %}
 								 <span class="change-paging">
@@ -41,6 +41,6 @@
 						</div>
 		{% endif %}
 {% else  %}
-	<p>Không tìm thấy ứng dụng nào!</p>
+	<p>{% trans "Không tìm thấy ứng dụng nào!" %}</p>
 {% endif %}
 

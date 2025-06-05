@@ -1,14 +1,14 @@
 <div id="tab-container" class="tab-container">
   <ul class='etabs'>
-    <li class='tab' id="eb-des"><a href="#tab-description">Nội dung</a></li>
-    <li class='tab' id="eb-cmt"><a href="#tab-comment">Bình luận</a></li>
-    <li class='tab' id="eb-fb"><a href="#tab-feedback">Thắc mắc</a></li>
+    <li class='tab' id="eb-des"><a href="#tab-description">{% trans "Nội dung" %}</a></li>
+    <li class='tab' id="eb-cmt"><a href="#tab-comment">{% trans "Bình luận" %}</a></li>
+    <li class='tab' id="eb-fb"><a href="#tab-feedback">{% trans "Thắc mắc" %}</a></li>
   </ul>
   <div id="tabContent">
   	<div id="decoration"></div>
   	<div id="tab-description" class="tabItem">
   		{% if comic.screen_images.all %}
-   		<h1>Ảnh màn hình</h1>
+   		<h1>{% trans "Ảnh màn hình" %}</h1>
    		<div id="screen-img">
    			<div id="bxslider">
 				<ul class="bxslider">

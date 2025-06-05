@@ -32,7 +32,7 @@
 			</span>
 			<a class="link-download_detail" href="javascript:void(0);" onclick="openLinkDowload('{{ app.link }}', {{ app.id }});">
 			{% if app.point == 0 %}
-				<span class="price-btn">Miễn phí - Tải</span>
+				<span class="price-btn">{% trans "Miễn phí - Tải" %}</span>
 			{% else %}
 				<span class="price-btn">{{ app.point }} Điểm - Tải</span>
 			{% endif %}
@@ -42,28 +42,28 @@
 			<div id="item_meta_info">
 				<ul>
 					{% if app.publish_date %}
-						<li><span>Ngày phát hành: </span>{{ app.publish_date }}</li>
+						<li><span>{% trans "Ngày phát hành:" %}</span>{{ app.publish_date }}</li>
 					{% endif %}
-						<li><span>Phiên bản: </span>{{ app.newest_version }}</li>
+						<li><span>{% trans "Phiên bản:" %}</span>{{ app.newest_version }}</li>
 					{% if app.osVersion.all %}
-						<li><span>Hệ điều hành: </span>
+						<li><span>{% trans "Hệ điều hành:" %}</span>
 							{% for osVersion in app.osVersion.all %}
 								{{ osVersion }}
 							{% endfor %}
 						</li>
 					{% else %}
-						<li><span>Hệ điều hành: </span>
+						<li><span>{% trans "Hệ điều hành:" %}</span>
 							{% for os in app.os.all %}
 								{{ os }}
 							{% endfor %}
 						</li>
 					{% endif %}
-					<li><span>Thể loại: </span>{{ app.category }}</li>
-					<li><span>Dung lượng: </span>{{ app.capicity }}</li>
+					<li><span>{% trans "Thể loại:" %}</span>{{ app.category }}</li>
+					<li><span>{% trans "Dung lượng:" %}</span>{{ app.capicity }}</li>
 				</ul>
 			</div>
 			<div id="item_rate">
-				<span>Điểm đánh giá</span>
+				<span>{% trans "Điểm đánh giá" %}</span>
 				<div id="average-rating-value">
 					<div id="score">
 						{% include "app/average_rating.html" %}

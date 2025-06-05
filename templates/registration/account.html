@@ -6,7 +6,7 @@
     <form method="post" action=".">
     {% csrf_token %}
     	{{ form.as_p }}
-    	<p class="align-left"><a href="/account/password_change">Đổi mật khẩu</a></p>
+    	<p class="align-left"><a href="/account/password_change">{% trans "Đổi mật khẩu" %}</a></p>
     	<input class="align-left" type="submit" value="Cập nhật"/>
     </form>
 {% endblock %}

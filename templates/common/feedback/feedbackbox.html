@@ -5,22 +5,22 @@
         <div class="dialog">
         	
             <div class="title-bx">
-                <h1>Thắc mắc - Hỗ trợ</h1>
-                <div id="cboxClose" style="float: left;">close</div>
+                <h1>{% trans "Thắc mắc - Hỗ trợ" %}</h1>
+                <div id="cboxClose" style="float: left;">{% trans "close" %}</div>
             </div>
             <div class="content-bx">
                 <div class="bxFB">
-                    <span class="titleItem">Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của PDApp9</span>
+                    <span class="titleItem">{% trans "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của PDApp9" %}</span>
                     <ul class="pageacc formDialog">
 
-                        <li class="smallfield"> <span class="name">Tên:</span>
+                        <li class="smallfield"> <span class="name">{% trans "Tên:" %}</span>
                             <input name="namefb" type="text" value="" />
                         </li>
-                        <li class="smallfield"> <span class="name">Thư điện tử:</span>
+                        <li class="smallfield"> <span class="name">{% trans "Thư điện tử:" %}</span>
                             <input name="emailfb" type="text" value="" />
                         </li>
 
-                        <li class="smallfield"> <span class="name">Nội dung:</span>
+                        <li class="smallfield"> <span class="name">{% trans "Nội dung:" %}</span>
                             <textarea id="requiredfb" name="textarea" ></textarea>
                         </li>  
                         <li class="smallfield">     
@@ -29,11 +29,11 @@
                         </li>
                     </ul>
                 </div>
-                <p style="display:none" class="error" id="fb-error">Phải điền tất cả các trường.</p>
-                <p style="display:none" class="success" id="fb-success">Cảm ơn đã đóng góp ý kiến, PDApp9 sẽ trả lời bạn sớm nhất!</p>
+                <p style="display:none" class="error" id="fb-error">{% trans "Phải điền tất cả các trường." %}</p>
+                <p style="display:none" class="success" id="fb-success">{% trans "Cảm ơn đã đóng góp ý kiến, PDApp9 sẽ trả lời bạn sớm nhất!" %}</p>
                 <div class="buttonPanel panelBox"> 
-                    <a href="javascript:void(0);" onclick="submitFB();" class="primary w100" id="home-fb">Gửi</a> 
-                    <a href="javascript:void(0);" onclick="return;" class="primary w100" id="home-fb-tmp" style="display:none;">Đang gửi...</a> 
+                    <a href="javascript:void(0);" onclick="submitFB();" class="primary w100" id="home-fb">{% trans "Gửi" %}</a> 
+                    <a href="javascript:void(0);" onclick="return;" class="primary w100" id="home-fb-tmp" style="display:none;">{% trans "Đang gửi..." %}</a> 
                 </div>
             </div>
             
