@@ -106,7 +106,9 @@ USE_L10N = True
 USE_TZ = True
 
 LANGUAGES = [
-    ("vi", _("Vietnamese")),
+    ('ja', 'Japanese'),
+    ('en', 'English'),
+    ('vi', 'Vietnamese'),
 ]
 
 LANGUAGE_COOKIE_NAME = "django_language"
