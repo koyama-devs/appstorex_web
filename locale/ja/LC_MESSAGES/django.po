@@ -1,0 +1,72 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-06-05 14:15+0900\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: .\appstorex\form.py:248
+msgid "Tên"
+msgstr "名前"
+
+#: .\appstorex\form.py:249
+msgid "Thư điện tử"
+msgstr "メールアドレス"
+
+#: .\config\settings.py:109
+msgid "Japanese"
+msgstr "日本語"
+
+#: .\config\settings.py:110
+msgid "Vietnamese"
+msgstr "ベトナム語"
+
+#: .\config\settings.py:111
+msgid "English"
+msgstr "英語"
+
+#: .\templates\admin\base_site.html:4
+msgid "PDApp9 site admin"
+msgstr "PDApp9 サイト管理"
+
+#: .\templates\admin\base_site.html:7
+msgid "PDApp9 Administration"
+msgstr "PDApp9 管理画面"
+
+#: .\templates\registration\password_reset_email.html:3
+#, python-format
+msgid ""
+"You're receiving this e-mail because you requested a password reset for your "
+"user account at %(site_name)s."
+msgstr ""
+"%(site_name)s のユーザーアカウントのパスワードリセットをリクエストしたため、このメールをお送りしています。"
+
+#: .\templates\registration\password_reset_email.html:5
+msgid "Please go to the following page and choose a new password:"
+msgstr "以下のページにアクセスして、新しいパスワードを設定してください。"
+
+#: .\templates\registration\password_reset_email.html:9
+msgid "Your username, in case you've forgotten:"
+msgstr "ユーザー名（お忘れの場合）:"
+
+#: .\templates\registration\password_reset_email.html:11
+msgid "Thanks for using our site!"
+msgstr "当サイトをご利用いただきありがとうございます！"
+
+#: .\templates\registration\password_reset_email.html:13
+#, python-format
+msgid "The %(site_name)s team"
+msgstr "%(site_name)s チーム"

@@ -1,0 +1,3595 @@
+Folder PATH listing
+Volume serial number is 4442-4D24
+C:.
+├─.settings
+├─appstorex
+│  ├─templatetags
+│  │  └─__pycache__
+│  └─__pycache__
+├─config
+│  ├─site_media
+│  │  ├─css
+│  │  │  ├─addUserPointBox
+│  │  │  ├─app
+│  │  │  │  ├─app_list
+│  │  │  │  ├─category
+│  │  │  │  └─tab
+│  │  │  ├─bxslider
+│  │  │  ├─comic
+│  │  │  │  ├─category
+│  │  │  │  ├─comic_list
+│  │  │  │  └─tab
+│  │  │  ├─ebook
+│  │  │  │  ├─category
+│  │  │  │  ├─ebook_list
+│  │  │  │  └─tab
+│  │  │  ├─feedbackbox
+│  │  │  ├─home
+│  │  │  ├─menu
+│  │  │  ├─os
+│  │  │  └─search
+│  │  ├─images
+│  │  │  ├─bg
+│  │  │  ├─button
+│  │  │  ├─bxslider
+│  │  │  ├─comic
+│  │  │  │  ├─bg
+│  │  │  │  ├─button
+│  │  │  │  └─bxslider
+│  │  │  ├─ebook
+│  │  │  │  ├─bg
+│  │  │  │  ├─bxslider
+│  │  │  │  └─tab
+│  │  │  ├─footer
+│  │  │  ├─home
+│  │  │  ├─icon
+│  │  │  │  └─statistic
+│  │  │  ├─jraty
+│  │  │  ├─logo
+│  │  │  ├─menu
+│  │  │  └─tab
+│  │  ├─js
+│  │  │  ├─ajaxForm
+│  │  │  ├─app
+│  │  │  │  ├─app_list
+│  │  │  │  ├─category
+│  │  │  │  ├─comment
+│  │  │  │  ├─detail_app
+│  │  │  │  ├─feedback
+│  │  │  │  ├─os
+│  │  │  │  └─ratingApp
+│  │  │  ├─bxslider
+│  │  │  ├─comic
+│  │  │  │  ├─category
+│  │  │  │  ├─comic_list
+│  │  │  │  ├─comment
+│  │  │  │  ├─detail_comic
+│  │  │  │  ├─feedback
+│  │  │  │  ├─os
+│  │  │  │  └─ratingComic
+│  │  │  ├─common
+│  │  │  ├─ebook
+│  │  │  │  ├─category
+│  │  │  │  ├─comment
+│  │  │  │  ├─detail_ebook
+│  │  │  │  ├─ebook_list
+│  │  │  │  ├─feedback
+│  │  │  │  ├─os
+│  │  │  │  └─ratingEbook
+│  │  │  ├─login
+│  │  │  ├─menu
+│  │  │  ├─submit
+│  │  │  └─tab
+│  │  └─upload_images
+│  └─__pycache__
+├─locale
+│  └─ja
+│      └─LC_MESSAGES
+├─static
+├─templates
+│  ├─admin
+│  ├─app
+│  │  ├─category
+│  │  ├─comment
+│  │  ├─same_apps
+│  │  ├─tab
+│  │  └─user
+│  ├─comic
+│  │  ├─category
+│  │  ├─comment
+│  │  ├─same_author_comics
+│  │  ├─same_comics
+│  │  ├─tab
+│  │  └─user
+│  ├─common
+│  │  ├─feedback
+│  │  ├─menu
+│  │  ├─search
+│  │  └─user
+│  ├─ebook
+│  │  ├─category
+│  │  ├─comment
+│  │  ├─same_author_ebooks
+│  │  ├─same_ebooks
+│  │  ├─tab
+│  │  └─user
+│  ├─feeds
+│  └─registration
+└─venv
+    ├─Include
+    ├─Lib
+    │  └─site-packages
+    │      ├─asgiref
+    │      │  └─__pycache__
+    │      ├─asgiref-3.8.1.dist-info
+    │      ├─asttokens
+    │      │  └─__pycache__
+    │      ├─asttokens-3.0.0.dist-info
+    │      ├─captcha
+    │      │  ├─conf
+    │      │  │  └─__pycache__
+    │      │  ├─fonts
+    │      │  ├─jinja2
+    │      │  │  └─captcha
+    │      │  │      └─widgets
+    │      │  ├─locale
+    │      │  │  ├─bg
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─cs
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─de
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─en
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─es
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─fa
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─fr
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─it
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─ja
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─nl
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─pl
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─pt_BR
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─ru
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─sk
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─sv
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─tr
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─uk
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─zh_CN
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  └─zh_Hans
+    │      │  │      └─LC_MESSAGES
+    │      │  ├─management
+    │      │  │  ├─commands
+    │      │  │  │  └─__pycache__
+    │      │  │  └─__pycache__
+    │      │  ├─migrations
+    │      │  │  └─__pycache__
+    │      │  ├─templates
+    │      │  │  └─captcha
+    │      │  │      └─widgets
+    │      │  ├─tests
+    │      │  │  └─__pycache__
+    │      │  └─__pycache__
+    │      ├─certifi
+    │      │  └─__pycache__
+    │      ├─certifi-2025.4.26.dist-info
+    │      │  └─licenses
+    │      ├─colorama
+    │      │  ├─tests
+    │      │  │  └─__pycache__
+    │      │  └─__pycache__
+    │      ├─colorama-0.4.6.dist-info
+    │      │  └─licenses
+    │      ├─decorator-5.2.1.dist-info
+    │      ├─django
+    │      │  ├─apps
+    │      │  │  └─__pycache__
+    │      │  ├─conf
+    │      │  │  ├─app_template
+    │      │  │  │  └─migrations
+    │      │  │  ├─locale
+    │      │  │  │  ├─af
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─ar
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─ar_DZ
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─ast
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─az
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─be
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─bg
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─bn
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─br
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─bs
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─ca
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─ckb
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─cs
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─cy
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─da
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─de
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─de_CH
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─dsb
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─el
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─en
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─en_AU
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─en_CA
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─en_GB
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─en_IE
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─eo
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─es
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─es_AR
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─es_CO
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─es_MX
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─es_NI
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─es_PR
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─es_VE
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─et
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─eu
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─fa
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─fi
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─fr
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─fr_BE
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─fr_CA
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─fr_CH
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─fy
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─ga
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─gd
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─gl
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─he
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─hi
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─hr
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─hsb
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─hu
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─hy
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─ia
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─id
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─ig
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─io
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─is
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─it
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─ja
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─ka
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─kab
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─kk
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─km
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─kn
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─ko
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─ky
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─lb
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─lt
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─lv
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─mk
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─ml
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─mn
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─mr
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─ms
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─my
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─nb
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─ne
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─nl
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─nn
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─os
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─pa
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─pl
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─pt
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─pt_BR
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─ro
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─ru
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─sk
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─sl
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─sq
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─sr
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─sr_Latn
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─sv
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─sw
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─ta
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─te
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─tg
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─th
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─tk
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─tr
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─tt
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─udm
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─ug
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─uk
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─ur
+    │      │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  ├─uz
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─vi
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─zh_Hans
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─zh_Hant
+    │      │  │  │  │  ├─LC_MESSAGES
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─project_template
+    │      │  │  │  └─project_name
+    │      │  │  ├─urls
+    │      │  │  │  └─__pycache__
+    │      │  │  └─__pycache__
+    │      │  ├─contrib
+    │      │  │  ├─admin
+    │      │  │  │  ├─locale
+    │      │  │  │  │  ├─af
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─am
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar_DZ
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ast
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─az
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─be
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─br
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ca
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ckb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─da
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─de
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─dsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─el
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_AU
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_GB
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eo
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_AR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_CO
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_MX
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_VE
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─et
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ga
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gd
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─he
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ia
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─id
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─io
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─is
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─it
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ja
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ka
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kab
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─km
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ko
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ky
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ml
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ms
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─my
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ne
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─os
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt_BR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ro
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ru
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sq
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr_Latn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sw
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ta
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─te
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─th
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─udm
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ug
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─uk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ur
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─uz
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─vi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─zh_Hans
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  └─zh_Hant
+    │      │  │  │  │      └─LC_MESSAGES
+    │      │  │  │  ├─migrations
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─static
+    │      │  │  │  │  └─admin
+    │      │  │  │  │      ├─css
+    │      │  │  │  │      │  └─vendor
+    │      │  │  │  │      │      └─select2
+    │      │  │  │  │      ├─img
+    │      │  │  │  │      │  └─gis
+    │      │  │  │  │      └─js
+    │      │  │  │  │          ├─admin
+    │      │  │  │  │          └─vendor
+    │      │  │  │  │              ├─jquery
+    │      │  │  │  │              ├─select2
+    │      │  │  │  │              │  └─i18n
+    │      │  │  │  │              └─xregexp
+    │      │  │  │  ├─templates
+    │      │  │  │  │  ├─admin
+    │      │  │  │  │  │  ├─auth
+    │      │  │  │  │  │  │  └─user
+    │      │  │  │  │  │  ├─edit_inline
+    │      │  │  │  │  │  ├─includes
+    │      │  │  │  │  │  └─widgets
+    │      │  │  │  │  └─registration
+    │      │  │  │  ├─templatetags
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─views
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─admindocs
+    │      │  │  │  ├─locale
+    │      │  │  │  │  ├─af
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar_DZ
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ast
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─az
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─be
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─br
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ca
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ckb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─da
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─de
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─dsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─el
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_AU
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_GB
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eo
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_AR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_CO
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_MX
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_VE
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─et
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ga
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gd
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─he
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ia
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─id
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─io
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─is
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─it
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ja
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ka
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kab
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─km
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ko
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ky
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ml
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ms
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─my
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ne
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─os
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt_BR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ro
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ru
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sq
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr_Latn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sw
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ta
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─te
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─th
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─udm
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ug
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─uk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ur
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─vi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─zh_Hans
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  └─zh_Hant
+    │      │  │  │  │      └─LC_MESSAGES
+    │      │  │  │  ├─templates
+    │      │  │  │  │  └─admin_doc
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─auth
+    │      │  │  │  ├─handlers
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─locale
+    │      │  │  │  │  ├─af
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar_DZ
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ast
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─az
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─be
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─br
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ca
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ckb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─da
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─de
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─dsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─el
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_AU
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_GB
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eo
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_AR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_CO
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_MX
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_VE
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─et
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ga
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gd
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─he
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ia
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─id
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─io
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─is
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─it
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ja
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ka
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kab
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─km
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ko
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ky
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ml
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ms
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─my
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ne
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─os
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt_BR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ro
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ru
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sq
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr_Latn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sw
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ta
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─te
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─th
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─udm
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ug
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─uk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ur
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─uz
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─vi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─zh_Hans
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  └─zh_Hant
+    │      │  │  │  │      └─LC_MESSAGES
+    │      │  │  │  ├─management
+    │      │  │  │  │  ├─commands
+    │      │  │  │  │  │  └─__pycache__
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─migrations
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─templates
+    │      │  │  │  │  ├─auth
+    │      │  │  │  │  │  └─widgets
+    │      │  │  │  │  └─registration
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─contenttypes
+    │      │  │  │  ├─locale
+    │      │  │  │  │  ├─af
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar_DZ
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ast
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─az
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─be
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─br
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ca
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ckb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─da
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─de
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─dsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─el
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_AU
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_GB
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eo
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_AR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_CO
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_MX
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_VE
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─et
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ga
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gd
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─he
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ia
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─id
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─io
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─is
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─it
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ja
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ka
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─km
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ko
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ky
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ml
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ms
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─my
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ne
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─os
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt_BR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ro
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ru
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sq
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr_Latn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sw
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ta
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─te
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─th
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─udm
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ug
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─uk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ur
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─vi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─zh_Hans
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  └─zh_Hant
+    │      │  │  │  │      └─LC_MESSAGES
+    │      │  │  │  ├─management
+    │      │  │  │  │  ├─commands
+    │      │  │  │  │  │  └─__pycache__
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─migrations
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─flatpages
+    │      │  │  │  ├─locale
+    │      │  │  │  │  ├─af
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar_DZ
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ast
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─az
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─be
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─br
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ca
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ckb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─da
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─de
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─dsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─el
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_AU
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_GB
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eo
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_AR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_CO
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_MX
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_VE
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─et
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ga
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gd
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─he
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ia
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─id
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─io
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─is
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─it
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ja
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ka
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─km
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ko
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ky
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ml
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ms
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─my
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ne
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─os
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt_BR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ro
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ru
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sq
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr_Latn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sw
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ta
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─te
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─th
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─udm
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ug
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─uk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ur
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─vi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─zh_Hans
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  └─zh_Hant
+    │      │  │  │  │      └─LC_MESSAGES
+    │      │  │  │  ├─migrations
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─templatetags
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─gis
+    │      │  │  │  ├─admin
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─db
+    │      │  │  │  │  ├─backends
+    │      │  │  │  │  │  ├─base
+    │      │  │  │  │  │  │  └─__pycache__
+    │      │  │  │  │  │  ├─mysql
+    │      │  │  │  │  │  │  └─__pycache__
+    │      │  │  │  │  │  ├─oracle
+    │      │  │  │  │  │  │  └─__pycache__
+    │      │  │  │  │  │  ├─postgis
+    │      │  │  │  │  │  │  └─__pycache__
+    │      │  │  │  │  │  ├─spatialite
+    │      │  │  │  │  │  │  └─__pycache__
+    │      │  │  │  │  │  └─__pycache__
+    │      │  │  │  │  ├─models
+    │      │  │  │  │  │  ├─sql
+    │      │  │  │  │  │  │  └─__pycache__
+    │      │  │  │  │  │  └─__pycache__
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─forms
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─gdal
+    │      │  │  │  │  ├─prototypes
+    │      │  │  │  │  │  └─__pycache__
+    │      │  │  │  │  ├─raster
+    │      │  │  │  │  │  └─__pycache__
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─geos
+    │      │  │  │  │  ├─prototypes
+    │      │  │  │  │  │  └─__pycache__
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─locale
+    │      │  │  │  │  ├─af
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar_DZ
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ast
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─az
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─be
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─br
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ca
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ckb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─da
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─de
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─dsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─el
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_AU
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_GB
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eo
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_AR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_CO
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_MX
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_VE
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─et
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ga
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gd
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─he
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ia
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─id
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─io
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─is
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─it
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ja
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ka
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─km
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ko
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ky
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ml
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ms
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─my
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ne
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─os
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt_BR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ro
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ru
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sq
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr_Latn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sw
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ta
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─te
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─th
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─udm
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ug
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─uk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ur
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─vi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─zh_Hans
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  └─zh_Hant
+    │      │  │  │  │      └─LC_MESSAGES
+    │      │  │  │  ├─management
+    │      │  │  │  │  ├─commands
+    │      │  │  │  │  │  └─__pycache__
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─serializers
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─sitemaps
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─static
+    │      │  │  │  │  └─gis
+    │      │  │  │  │      ├─css
+    │      │  │  │  │      ├─img
+    │      │  │  │  │      └─js
+    │      │  │  │  ├─templates
+    │      │  │  │  │  └─gis
+    │      │  │  │  │      └─kml
+    │      │  │  │  ├─utils
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─humanize
+    │      │  │  │  ├─locale
+    │      │  │  │  │  ├─af
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar_DZ
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ast
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─az
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─be
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─br
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ca
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ckb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─da
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─de
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─dsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─el
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_AU
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_GB
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eo
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_AR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_CO
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_MX
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_VE
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─et
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ga
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gd
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─he
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ia
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─id
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─io
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─is
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─it
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ja
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ka
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─km
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ko
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ky
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ml
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ms
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─my
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ne
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─os
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt_BR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ro
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ru
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sq
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr_Latn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sw
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ta
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─te
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─th
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─udm
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ug
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─uk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ur
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─uz
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─vi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─zh_Hans
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  └─zh_Hant
+    │      │  │  │  │      └─LC_MESSAGES
+    │      │  │  │  ├─templatetags
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─messages
+    │      │  │  │  ├─storage
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─postgres
+    │      │  │  │  ├─aggregates
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─fields
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─forms
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─jinja2
+    │      │  │  │  │  └─postgres
+    │      │  │  │  │      └─widgets
+    │      │  │  │  ├─locale
+    │      │  │  │  │  ├─af
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar_DZ
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─az
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─be
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ca
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ckb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─da
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─de
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─dsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─el
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_AU
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eo
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_AR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_CO
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_MX
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─et
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ga
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gd
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─he
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ia
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─id
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─is
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─it
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ja
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ka
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ko
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ky
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ml
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ms
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ne
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt_BR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ro
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ru
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sq
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr_Latn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ug
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─uk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─uz
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─zh_Hans
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  └─zh_Hant
+    │      │  │  │  │      └─LC_MESSAGES
+    │      │  │  │  ├─templates
+    │      │  │  │  │  └─postgres
+    │      │  │  │  │      └─widgets
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─redirects
+    │      │  │  │  ├─locale
+    │      │  │  │  │  ├─af
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar_DZ
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ast
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─az
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─be
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─br
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ca
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ckb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─da
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─de
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─dsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─el
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_AU
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_GB
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eo
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_AR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_CO
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_MX
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_VE
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─et
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ga
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gd
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─he
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ia
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─id
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─io
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─is
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─it
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ja
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ka
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kab
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─km
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ko
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ky
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ml
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ms
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─my
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ne
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─os
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt_BR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ro
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ru
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sq
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr_Latn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sw
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ta
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─te
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─th
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─udm
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ug
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─uk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ur
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─uz
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─vi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─zh_Hans
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  └─zh_Hant
+    │      │  │  │  │      └─LC_MESSAGES
+    │      │  │  │  ├─migrations
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─sessions
+    │      │  │  │  ├─backends
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─locale
+    │      │  │  │  │  ├─af
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar_DZ
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ast
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─az
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─be
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─br
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ca
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ckb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─da
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─de
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─dsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─el
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_AU
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_GB
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eo
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_AR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_CO
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_MX
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_VE
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─et
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ga
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gd
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─he
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ia
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─id
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─io
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─is
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─it
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ja
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ka
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kab
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─km
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ko
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ky
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ml
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ms
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─my
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ne
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─os
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt_BR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ro
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ru
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sq
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr_Latn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sw
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ta
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─te
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─th
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─udm
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ug
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─uk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ur
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─uz
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─vi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─zh_Hans
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  └─zh_Hant
+    │      │  │  │  │      └─LC_MESSAGES
+    │      │  │  │  ├─management
+    │      │  │  │  │  ├─commands
+    │      │  │  │  │  │  └─__pycache__
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─migrations
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─sitemaps
+    │      │  │  │  ├─templates
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─sites
+    │      │  │  │  ├─locale
+    │      │  │  │  │  ├─af
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ar_DZ
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ast
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─az
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─be
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─br
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─bs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ca
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ckb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cs
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─cy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─da
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─de
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─dsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─el
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_AU
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─en_GB
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eo
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_AR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_CO
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_MX
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─es_VE
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─et
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─eu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─fy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ga
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gd
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─gl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─he
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hsb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hu
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─hy
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ia
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─id
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─io
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─is
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─it
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ja
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ka
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kab
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─km
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─kn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ko
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ky
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─lv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ml
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─mr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ms
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─my
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nb
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ne
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─nn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─os
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pa
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─pt_BR
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ro
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ru
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sl
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sq
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sr_Latn
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sv
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─sw
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ta
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─te
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tg
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─th
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tr
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─tt
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─udm
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ug
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─uk
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─ur
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─uz
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─vi
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  ├─zh_Hans
+    │      │  │  │  │  │  └─LC_MESSAGES
+    │      │  │  │  │  └─zh_Hant
+    │      │  │  │  │      └─LC_MESSAGES
+    │      │  │  │  ├─migrations
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─staticfiles
+    │      │  │  │  ├─management
+    │      │  │  │  │  ├─commands
+    │      │  │  │  │  │  └─__pycache__
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─syndication
+    │      │  │  │  └─__pycache__
+    │      │  │  └─__pycache__
+    │      │  ├─core
+    │      │  │  ├─cache
+    │      │  │  │  ├─backends
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─checks
+    │      │  │  │  ├─compatibility
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─security
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─files
+    │      │  │  │  ├─storage
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─handlers
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─mail
+    │      │  │  │  ├─backends
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─management
+    │      │  │  │  ├─commands
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─serializers
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─servers
+    │      │  │  │  └─__pycache__
+    │      │  │  └─__pycache__
+    │      │  ├─db
+    │      │  │  ├─backends
+    │      │  │  │  ├─base
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─dummy
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─mysql
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─oracle
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─postgresql
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─sqlite3
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─migrations
+    │      │  │  │  ├─operations
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─models
+    │      │  │  │  ├─fields
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─functions
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─sql
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  └─__pycache__
+    │      │  ├─dispatch
+    │      │  │  └─__pycache__
+    │      │  ├─forms
+    │      │  │  ├─jinja2
+    │      │  │  │  └─django
+    │      │  │  │      └─forms
+    │      │  │  │          ├─errors
+    │      │  │  │          │  ├─dict
+    │      │  │  │          │  └─list
+    │      │  │  │          ├─formsets
+    │      │  │  │          └─widgets
+    │      │  │  ├─templates
+    │      │  │  │  └─django
+    │      │  │  │      └─forms
+    │      │  │  │          ├─errors
+    │      │  │  │          │  ├─dict
+    │      │  │  │          │  └─list
+    │      │  │  │          ├─formsets
+    │      │  │  │          └─widgets
+    │      │  │  └─__pycache__
+    │      │  ├─http
+    │      │  │  └─__pycache__
+    │      │  ├─middleware
+    │      │  │  └─__pycache__
+    │      │  ├─template
+    │      │  │  ├─backends
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─loaders
+    │      │  │  │  └─__pycache__
+    │      │  │  └─__pycache__
+    │      │  ├─templatetags
+    │      │  │  └─__pycache__
+    │      │  ├─test
+    │      │  │  └─__pycache__
+    │      │  ├─urls
+    │      │  │  └─__pycache__
+    │      │  ├─utils
+    │      │  │  ├─translation
+    │      │  │  │  └─__pycache__
+    │      │  │  └─__pycache__
+    │      │  ├─views
+    │      │  │  ├─decorators
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─generic
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─templates
+    │      │  │  └─__pycache__
+    │      │  └─__pycache__
+    │      ├─django-5.2.1.dist-info
+    │      │  └─licenses
+    │      ├─django_comments
+    │      │  ├─locale
+    │      │  │  ├─af
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─ar
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─az
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─be
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─bg
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─bn
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─br
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─bs
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─ca
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─cs
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─cy
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─da
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─de
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─el
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─en
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─en_GB
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─eo
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─es
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─es_AR
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─es_MX
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─et
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─eu
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─fa
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─fi
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─fr
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─fy_NL
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─ga
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─gd
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─gl
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─he
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─hi
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─hr
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─hu
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─ia
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─id
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─is
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─it
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─ja
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─ka
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─kk
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─km
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─kn
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─ko
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─lt
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─lv
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─mk
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─ml
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─mn
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─nb
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─ne
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─nl
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─nn
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─pa
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─pl
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─pt
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─pt_BR
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─ro
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─ru
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─sk
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─sl
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─sq
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─sr
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─sr_Latn
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─sv
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─sw
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─ta
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─te
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─th
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─tr
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─tt
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─uk
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─ur
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─vi
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─zh_CN
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─zh_Hans
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  ├─zh_Hant
+    │      │  │  │  └─LC_MESSAGES
+    │      │  │  └─zh_TW
+    │      │  │      └─LC_MESSAGES
+    │      │  ├─management
+    │      │  │  ├─commands
+    │      │  │  │  └─__pycache__
+    │      │  │  └─__pycache__
+    │      │  ├─migrations
+    │      │  │  └─__pycache__
+    │      │  ├─templates
+    │      │  │  └─comments
+    │      │  ├─templatetags
+    │      │  │  └─__pycache__
+    │      │  ├─views
+    │      │  │  └─__pycache__
+    │      │  └─__pycache__
+    │      ├─django_contrib_comments-2.2.0.dist-info
+    │      ├─django_ranged_response-0.2.0.dist-info
+    │      ├─django_simple_captcha-0.6.2.dist-info
+    │      ├─dotenv
+    │      │  └─__pycache__
+    │      ├─executing
+    │      │  └─__pycache__
+    │      ├─executing-2.2.0.dist-info
+    │      ├─IPython
+    │      │  ├─core
+    │      │  │  ├─magics
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─profile
+    │      │  │  └─__pycache__
+    │      │  ├─extensions
+    │      │  │  ├─deduperreload
+    │      │  │  │  └─__pycache__
+    │      │  │  └─__pycache__
+    │      │  ├─external
+    │      │  │  └─__pycache__
+    │      │  ├─lib
+    │      │  │  └─__pycache__
+    │      │  ├─sphinxext
+    │      │  │  └─__pycache__
+    │      │  ├─terminal
+    │      │  │  ├─pt_inputhooks
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─shortcuts
+    │      │  │  │  └─__pycache__
+    │      │  │  └─__pycache__
+    │      │  ├─testing
+    │      │  │  ├─plugin
+    │      │  │  │  └─__pycache__
+    │      │  │  └─__pycache__
+    │      │  ├─utils
+    │      │  │  └─__pycache__
+    │      │  └─__pycache__
+    │      ├─ipython-9.3.0.dist-info
+    │      │  └─licenses
+    │      ├─ipython_pygments_lexers-1.1.1.dist-info
+    │      ├─jedi
+    │      │  ├─api
+    │      │  │  ├─refactoring
+    │      │  │  │  └─__pycache__
+    │      │  │  └─__pycache__
+    │      │  ├─inference
+    │      │  │  ├─compiled
+    │      │  │  │  ├─subprocess
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─gradual
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─value
+    │      │  │  │  └─__pycache__
+    │      │  │  └─__pycache__
+    │      │  ├─plugins
+    │      │  │  └─__pycache__
+    │      │  ├─third_party
+    │      │  │  ├─django-stubs
+    │      │  │  │  └─django-stubs
+    │      │  │  │      ├─apps
+    │      │  │  │      ├─conf
+    │      │  │  │      │  ├─locale
+    │      │  │  │      │  └─urls
+    │      │  │  │      ├─contrib
+    │      │  │  │      │  ├─admin
+    │      │  │  │      │  │  ├─templatetags
+    │      │  │  │      │  │  └─views
+    │      │  │  │      │  ├─admindocs
+    │      │  │  │      │  ├─auth
+    │      │  │  │      │  │  ├─handlers
+    │      │  │  │      │  │  └─management
+    │      │  │  │      │  │      └─commands
+    │      │  │  │      │  ├─contenttypes
+    │      │  │  │      │  │  └─management
+    │      │  │  │      │  │      └─commands
+    │      │  │  │      │  ├─flatpages
+    │      │  │  │      │  │  └─templatetags
+    │      │  │  │      │  ├─gis
+    │      │  │  │      │  │  └─db
+    │      │  │  │      │  │      └─models
+    │      │  │  │      │  ├─humanize
+    │      │  │  │      │  │  └─templatetags
+    │      │  │  │      │  ├─messages
+    │      │  │  │      │  │  └─storage
+    │      │  │  │      │  ├─postgres
+    │      │  │  │      │  │  ├─aggregates
+    │      │  │  │      │  │  └─fields
+    │      │  │  │      │  ├─redirects
+    │      │  │  │      │  ├─sessions
+    │      │  │  │      │  │  ├─backends
+    │      │  │  │      │  │  └─management
+    │      │  │  │      │  │      └─commands
+    │      │  │  │      │  ├─sitemaps
+    │      │  │  │      │  │  └─management
+    │      │  │  │      │  │      └─commands
+    │      │  │  │      │  ├─sites
+    │      │  │  │      │  ├─staticfiles
+    │      │  │  │      │  │  ├─management
+    │      │  │  │      │  │  │  └─commands
+    │      │  │  │      │  │  └─templatetags
+    │      │  │  │      │  └─syndication
+    │      │  │  │      ├─core
+    │      │  │  │      │  ├─cache
+    │      │  │  │      │  │  └─backends
+    │      │  │  │      │  ├─checks
+    │      │  │  │      │  │  └─security
+    │      │  │  │      │  ├─files
+    │      │  │  │      │  ├─handlers
+    │      │  │  │      │  ├─mail
+    │      │  │  │      │  │  └─backends
+    │      │  │  │      │  ├─management
+    │      │  │  │      │  │  └─commands
+    │      │  │  │      │  ├─serializers
+    │      │  │  │      │  └─servers
+    │      │  │  │      ├─db
+    │      │  │  │      │  ├─backends
+    │      │  │  │      │  │  ├─base
+    │      │  │  │      │  │  ├─dummy
+    │      │  │  │      │  │  ├─mysql
+    │      │  │  │      │  │  ├─postgresql
+    │      │  │  │      │  │  └─sqlite3
+    │      │  │  │      │  ├─migrations
+    │      │  │  │      │  │  └─operations
+    │      │  │  │      │  └─models
+    │      │  │  │      │      ├─fields
+    │      │  │  │      │      ├─functions
+    │      │  │  │      │      └─sql
+    │      │  │  │      ├─dispatch
+    │      │  │  │      ├─forms
+    │      │  │  │      ├─http
+    │      │  │  │      ├─middleware
+    │      │  │  │      ├─template
+    │      │  │  │      │  ├─backends
+    │      │  │  │      │  └─loaders
+    │      │  │  │      ├─templatetags
+    │      │  │  │      ├─test
+    │      │  │  │      ├─urls
+    │      │  │  │      ├─utils
+    │      │  │  │      │  └─translation
+    │      │  │  │      └─views
+    │      │  │  │          ├─decorators
+    │      │  │  │          └─generic
+    │      │  │  └─typeshed
+    │      │  │      ├─stdlib
+    │      │  │      │  ├─2
+    │      │  │      │  │  ├─distutils
+    │      │  │      │  │  │  └─command
+    │      │  │      │  │  ├─email
+    │      │  │      │  │  │  └─mime
+    │      │  │      │  │  ├─encodings
+    │      │  │      │  │  ├─multiprocessing
+    │      │  │      │  │  │  └─dummy
+    │      │  │      │  │  └─os
+    │      │  │      │  ├─2and3
+    │      │  │      │  │  ├─ctypes
+    │      │  │      │  │  ├─curses
+    │      │  │      │  │  ├─ensurepip
+    │      │  │      │  │  ├─lib2to3
+    │      │  │      │  │  │  └─pgen2
+    │      │  │      │  │  ├─logging
+    │      │  │      │  │  ├─msilib
+    │      │  │      │  │  ├─pydoc_data
+    │      │  │      │  │  ├─pyexpat
+    │      │  │      │  │  ├─sqlite3
+    │      │  │      │  │  ├─wsgiref
+    │      │  │      │  │  ├─xml
+    │      │  │      │  │  │  ├─dom
+    │      │  │      │  │  │  ├─etree
+    │      │  │      │  │  │  ├─parsers
+    │      │  │      │  │  │  │  └─expat
+    │      │  │      │  │  │  └─sax
+    │      │  │      │  │  └─_typeshed
+    │      │  │      │  ├─3
+    │      │  │      │  │  ├─asyncio
+    │      │  │      │  │  ├─collections
+    │      │  │      │  │  ├─concurrent
+    │      │  │      │  │  │  └─futures
+    │      │  │      │  │  ├─dbm
+    │      │  │      │  │  ├─distutils
+    │      │  │      │  │  │  └─command
+    │      │  │      │  │  ├─email
+    │      │  │      │  │  │  └─mime
+    │      │  │      │  │  ├─encodings
+    │      │  │      │  │  ├─html
+    │      │  │      │  │  ├─http
+    │      │  │      │  │  ├─importlib
+    │      │  │      │  │  ├─json
+    │      │  │      │  │  ├─multiprocessing
+    │      │  │      │  │  │  └─dummy
+    │      │  │      │  │  ├─os
+    │      │  │      │  │  ├─tkinter
+    │      │  │      │  │  ├─unittest
+    │      │  │      │  │  ├─urllib
+    │      │  │      │  │  ├─venv
+    │      │  │      │  │  └─xmlrpc
+    │      │  │      │  ├─3.7
+    │      │  │      │  └─3.9
+    │      │  │      │      └─zoneinfo
+    │      │  │      └─third_party
+    │      │  │          ├─2
+    │      │  │          │  ├─concurrent
+    │      │  │          │  │  └─futures
+    │      │  │          │  ├─fb303
+    │      │  │          │  ├─kazoo
+    │      │  │          │  │  └─recipe
+    │      │  │          │  ├─OpenSSL
+    │      │  │          │  ├─routes
+    │      │  │          │  ├─scribe
+    │      │  │          │  ├─six
+    │      │  │          │  │  └─moves
+    │      │  │          │  │      └─urllib
+    │      │  │          │  └─tornado
+    │      │  │          ├─2and3
+    │      │  │          │  ├─atomicwrites
+    │      │  │          │  ├─attr
+    │      │  │          │  ├─backports
+    │      │  │          │  ├─bleach
+    │      │  │          │  ├─boto
+    │      │  │          │  │  ├─ec2
+    │      │  │          │  │  ├─elb
+    │      │  │          │  │  ├─kms
+    │      │  │          │  │  └─s3
+    │      │  │          │  ├─cachetools
+    │      │  │          │  ├─characteristic
+    │      │  │          │  ├─chardet
+    │      │  │          │  ├─click
+    │      │  │          │  ├─cryptography
+    │      │  │          │  │  ├─hazmat
+    │      │  │          │  │  │  ├─backends
+    │      │  │          │  │  │  ├─bindings
+    │      │  │          │  │  │  │  └─openssl
+    │      │  │          │  │  │  └─primitives
+    │      │  │          │  │  │      ├─asymmetric
+    │      │  │          │  │  │      ├─ciphers
+    │      │  │          │  │  │      ├─kdf
+    │      │  │          │  │  │      ├─serialization
+    │      │  │          │  │  │      └─twofactor
+    │      │  │          │  │  └─x509
+    │      │  │          │  ├─datetimerange
+    │      │  │          │  ├─dateutil
+    │      │  │          │  │  └─tz
+    │      │  │          │  ├─deprecated
+    │      │  │          │  ├─emoji
+    │      │  │          │  ├─flask
+    │      │  │          │  │  └─json
+    │      │  │          │  ├─geoip2
+    │      │  │          │  ├─google
+    │      │  │          │  │  └─protobuf
+    │      │  │          │  │      ├─compiler
+    │      │  │          │  │      ├─internal
+    │      │  │          │  │      └─util
+    │      │  │          │  ├─jinja2
+    │      │  │          │  ├─markdown
+    │      │  │          │  │  └─extensions
+    │      │  │          │  ├─markupsafe
+    │      │  │          │  ├─maxminddb
+    │      │  │          │  ├─nmap
+    │      │  │          │  ├─paramiko
+    │      │  │          │  ├─pymysql
+    │      │  │          │  │  └─constants
+    │      │  │          │  ├─pynamodb
+    │      │  │          │  │  └─connection
+    │      │  │          │  ├─pytz
+    │      │  │          │  ├─pyVmomi
+    │      │  │          │  │  ├─vim
+    │      │  │          │  │  └─vmodl
+    │      │  │          │  ├─redis
+    │      │  │          │  ├─requests
+    │      │  │          │  │  └─packages
+    │      │  │          │  │      └─urllib3
+    │      │  │          │  │          ├─contrib
+    │      │  │          │  │          ├─packages
+    │      │  │          │  │          │  └─ssl_match_hostname
+    │      │  │          │  │          └─util
+    │      │  │          │  ├─retry
+    │      │  │          │  ├─simplejson
+    │      │  │          │  ├─slugify
+    │      │  │          │  ├─tzlocal
+    │      │  │          │  ├─werkzeug
+    │      │  │          │  │  ├─contrib
+    │      │  │          │  │  ├─debug
+    │      │  │          │  │  └─middleware
+    │      │  │          │  └─yaml
+    │      │  │          └─3
+    │      │  │              ├─aiofiles
+    │      │  │              │  └─threadpool
+    │      │  │              ├─docutils
+    │      │  │              │  └─parsers
+    │      │  │              │      └─rst
+    │      │  │              ├─filelock
+    │      │  │              ├─freezegun
+    │      │  │              ├─jwt
+    │      │  │              │  └─contrib
+    │      │  │              │      └─algorithms
+    │      │  │              ├─pkg_resources
+    │      │  │              ├─pyrfc3339
+    │      │  │              ├─six
+    │      │  │              │  └─moves
+    │      │  │              │      └─urllib
+    │      │  │              ├─typed_ast
+    │      │  │              └─waitress
+    │      │  └─__pycache__
+    │      ├─jedi-0.19.2.dist-info
+    │      ├─matplotlib_inline
+    │      │  └─__pycache__
+    │      ├─matplotlib_inline-0.1.7.dist-info
+    │      ├─parso
+    │      │  ├─pgen2
+    │      │  │  └─__pycache__
+    │      │  ├─python
+    │      │  │  └─__pycache__
+    │      │  └─__pycache__
+    │      ├─parso-0.8.4.dist-info
+    │      ├─PIL
+    │      │  └─__pycache__
+    │      ├─pillow-11.2.1.dist-info
+    │      │  └─licenses
+    │      ├─pip
+    │      │  ├─_internal
+    │      │  │  ├─cli
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─commands
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─distributions
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─index
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─locations
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─metadata
+    │      │  │  │  ├─importlib
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─models
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─network
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─operations
+    │      │  │  │  ├─build
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─install
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─req
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─resolution
+    │      │  │  │  ├─legacy
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─resolvelib
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─utils
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─vcs
+    │      │  │  │  └─__pycache__
+    │      │  │  └─__pycache__
+    │      │  ├─_vendor
+    │      │  │  ├─cachecontrol
+    │      │  │  │  ├─caches
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─certifi
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─chardet
+    │      │  │  │  ├─cli
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─metadata
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─colorama
+    │      │  │  │  ├─tests
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─distlib
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─distro
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─idna
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─msgpack
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─packaging
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─pkg_resources
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─platformdirs
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─pygments
+    │      │  │  │  ├─filters
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─formatters
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─lexers
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─styles
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─pyparsing
+    │      │  │  │  ├─diagram
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─pyproject_hooks
+    │      │  │  │  ├─_in_process
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─requests
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─resolvelib
+    │      │  │  │  ├─compat
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─rich
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─tenacity
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─tomli
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─truststore
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─urllib3
+    │      │  │  │  ├─contrib
+    │      │  │  │  │  ├─_securetransport
+    │      │  │  │  │  │  └─__pycache__
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─packages
+    │      │  │  │  │  ├─backports
+    │      │  │  │  │  │  └─__pycache__
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─util
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─webencodings
+    │      │  │  │  └─__pycache__
+    │      │  │  └─__pycache__
+    │      │  └─__pycache__
+    │      ├─pip-24.0.dist-info
+    │      ├─prompt_toolkit
+    │      │  ├─application
+    │      │  │  └─__pycache__
+    │      │  ├─clipboard
+    │      │  │  └─__pycache__
+    │      │  ├─completion
+    │      │  │  └─__pycache__
+    │      │  ├─contrib
+    │      │  │  ├─completers
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─regular_languages
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─ssh
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─telnet
+    │      │  │  │  └─__pycache__
+    │      │  │  └─__pycache__
+    │      │  ├─eventloop
+    │      │  │  └─__pycache__
+    │      │  ├─filters
+    │      │  │  └─__pycache__
+    │      │  ├─formatted_text
+    │      │  │  └─__pycache__
+    │      │  ├─input
+    │      │  │  └─__pycache__
+    │      │  ├─key_binding
+    │      │  │  ├─bindings
+    │      │  │  │  └─__pycache__
+    │      │  │  └─__pycache__
+    │      │  ├─layout
+    │      │  │  └─__pycache__
+    │      │  ├─lexers
+    │      │  │  └─__pycache__
+    │      │  ├─output
+    │      │  │  └─__pycache__
+    │      │  ├─shortcuts
+    │      │  │  ├─progress_bar
+    │      │  │  │  └─__pycache__
+    │      │  │  └─__pycache__
+    │      │  ├─styles
+    │      │  │  └─__pycache__
+    │      │  ├─widgets
+    │      │  │  └─__pycache__
+    │      │  └─__pycache__
+    │      ├─prompt_toolkit-3.0.51.dist-info
+    │      │  └─licenses
+    │      ├─pure_eval
+    │      │  └─__pycache__
+    │      ├─pure_eval-0.2.3.dist-info
+    │      ├─pygments
+    │      │  ├─filters
+    │      │  │  └─__pycache__
+    │      │  ├─formatters
+    │      │  │  └─__pycache__
+    │      │  ├─lexers
+    │      │  │  └─__pycache__
+    │      │  ├─styles
+    │      │  │  └─__pycache__
+    │      │  └─__pycache__
+    │      ├─pygments-2.19.1.dist-info
+    │      │  └─licenses
+    │      ├─python_decouple-3.8.dist-info
+    │      ├─python_dotenv-1.1.0.dist-info
+    │      │  └─licenses
+    │      ├─ranged_response
+    │      │  └─__pycache__
+    │      ├─sqlparse
+    │      │  ├─engine
+    │      │  │  └─__pycache__
+    │      │  ├─filters
+    │      │  │  └─__pycache__
+    │      │  └─__pycache__
+    │      ├─sqlparse-0.5.3.dist-info
+    │      │  └─licenses
+    │      ├─stack_data
+    │      │  └─__pycache__
+    │      ├─stack_data-0.6.3.dist-info
+    │      ├─traitlets
+    │      │  ├─config
+    │      │  │  └─__pycache__
+    │      │  ├─tests
+    │      │  │  └─__pycache__
+    │      │  ├─utils
+    │      │  │  └─__pycache__
+    │      │  └─__pycache__
+    │      ├─traitlets-5.14.3.dist-info
+    │      │  └─licenses
+    │      ├─tzdata
+    │      │  ├─zoneinfo
+    │      │  │  ├─Africa
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─America
+    │      │  │  │  ├─Argentina
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─Indiana
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─Kentucky
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  ├─North_Dakota
+    │      │  │  │  │  └─__pycache__
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─Antarctica
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─Arctic
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─Asia
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─Atlantic
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─Australia
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─Brazil
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─Canada
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─Chile
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─Etc
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─Europe
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─Indian
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─Mexico
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─Pacific
+    │      │  │  │  └─__pycache__
+    │      │  │  ├─US
+    │      │  │  │  └─__pycache__
+    │      │  │  └─__pycache__
+    │      │  └─__pycache__
+    │      ├─tzdata-2025.2.dist-info
+    │      │  └─licenses
+    │      │      └─licenses
+    │      ├─wcwidth
+    │      │  └─__pycache__
+    │      ├─wcwidth-0.2.13.dist-info
+    │      └─__pycache__
+    ├─Scripts
+    └─share
+        └─man
+            └─man1
