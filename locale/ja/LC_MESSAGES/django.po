@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-06 11:48+0900\n"
+"POT-Creation-Date: 2025-06-06 10:57+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,6 +17,124 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+
+#: .\appstorex\form.py:17 .\appstorex\form.py:23
+msgid "Tên đăng nhập"
+msgstr "ユーザー名"
+
+#: .\appstorex\form.py:18 .\appstorex\form.py:24 .\appstorex\form.py:249
+msgid "Thư điện tử"
+msgstr "メールアドレス"
+
+#: .\appstorex\form.py:19 .\appstorex\form.py:25
+msgid "Mật khẩu"
+msgstr "パスワード"
+
+#: .\appstorex\form.py:26
+msgid "Mật khẩu xác nhận"
+msgstr "パスワードの確認"
+
+#: .\appstorex\form.py:34
+msgid "Mật khẩu không đúng."
+msgstr "パスワードが正しくありません"
+
+#: .\appstorex\form.py:40
+msgid "Tên đăng nhập chỉ chứa ký tự chữ cái hoặc dấu gạch dưới."
+msgstr "ユーザー名は英字またはアンダースコアのみを含めることができます。"
+
+#: .\appstorex\form.py:46
+msgid "Tên đăng nhập đã tồn tại"
+msgstr "ユーザー名はすでに存在します。"
+
+#: .\appstorex\form.py:50
+msgid "Tên (*)"
+msgstr "名前（＊）"
+
+#: .\appstorex\form.py:53 .\appstorex\form.py:135 .\appstorex\form.py:193
+msgid "Link tải (*)"
+msgstr "ダウンロードリンク（＊）"
+
+#: .\appstorex\form.py:57 .\appstorex\form.py:139 .\appstorex\form.py:197
+msgid "Thẻ"
+msgstr "タグ"
+
+#: .\appstorex\form.py:61
+msgid "Ngày phát hành (dd/mm/yyyy)"
+msgstr "リリース日"
+
+#: .\appstorex\form.py:67
+msgid "Phiên bản (*)"
+msgstr "バージョン(*)"
+
+#: .\appstorex\form.py:73 .\appstorex\form.py:151 .\appstorex\form.py:209
+msgid "Dung lượng (*)"
+msgstr "容量 (*)"
+
+#: .\appstorex\form.py:79 .\templates\app\tab\tab_detail_app.html:4
+#: .\templates\app\tab\tab_detail_app.html:24
+msgid "Mô tả"
+msgstr "説明"
+
+#: .\appstorex\form.py:85 .\templates\app\tab\tab_detail_app.html:30
+msgid "Tính năng mới"
+msgstr "新機能"
+
+#: .\appstorex\form.py:88 .\appstorex\form.py:162 .\appstorex\form.py:220
+#: .\templates\common\user\user_point.html:4
+msgid "Điểm"
+msgstr "ポイント"
+
+#: .\appstorex\form.py:91
+msgid "Hệ điều hành (*)"
+msgstr "オペレーティングシステム"
+
+#: .\appstorex\form.py:96
+msgid "Phiên bản hệ điều hành"
+msgstr "オペレーティングシステムのバージョン"
+
+#: .\appstorex\form.py:102 .\appstorex\form.py:166 .\appstorex\form.py:224
+msgid "Thể loại (*)"
+msgstr "カテゴリー"
+
+#: .\appstorex\form.py:106 .\appstorex\form.py:168 .\appstorex\form.py:226
+msgid "Hình ảnh"
+msgstr "画像"
+
+#: .\appstorex\form.py:128 .\appstorex\form.py:186
+msgid "Tựa đề (*)"
+msgstr "タイトル (*)"
+
+#: .\appstorex\form.py:131 .\appstorex\form.py:189
+msgid "Tác giả (*)"
+msgstr "作者 (*)"
+
+#: .\appstorex\form.py:142 .\appstorex\form.py:200
+msgid "Ngày xuất bản (dd/mm/yyyy)"
+msgstr "発売日"
+
+#: .\appstorex\form.py:147 .\appstorex\form.py:205
+msgid "Tập (*)"
+msgstr "巻（*）"
+
+#: .\appstorex\form.py:156 .\appstorex\form.py:214
+msgid "Tóm tắt"
+msgstr "概要"
+
+#: .\appstorex\form.py:242
+msgid "Enter a keyword to search for"
+msgstr "検索キーワードを入力してください"
+
+#: .\appstorex\form.py:248
+msgid "Tên"
+msgstr "名前"
+
+#: .\appstorex\form.py:251 .\templates\comic\tab\tab_detail_comic.html:4
+msgid "Nội dung"
+msgstr "内容"
+
+#: .\appstorex\form.py:257
+msgid "Ngôn ngữ"
+msgstr ""
 
 #: .\templates\admin\base_site.html:4
 msgid "PDApp9 site admin"
@@ -49,12 +167,6 @@ msgstr "人気アプリ"
 #: .\templates\ebook\tag_ebook.html:45
 msgid "Không tìm thấy ứng dụng nào!"
 msgstr "アプリが見つかりませんでした！"
-
-#: .\templates\app\app_save_form.html:5
-#, fuzzy
-#| msgid "Đăng ký"
-msgid "Đăng"
-msgstr "登録"
 
 #: .\templates\app\category\category_list.html:2
 #: .\templates\comic\category\category_list.html:2
@@ -164,11 +276,6 @@ msgid ""
 "the site."
 msgstr "アプリのご提出ありがとうございます！公開までしばらくお待ちください。"
 
-#: .\templates\app\tab\tab_detail_app.html:4
-#: .\templates\app\tab\tab_detail_app.html:24
-msgid "Mô tả"
-msgstr "説明"
-
 #: .\templates\app\tab\tab_detail_app.html:5
 #: .\templates\app\tab\tab_detail_app.html:37
 #: .\templates\comic\tab\tab_detail_comic.html:5
@@ -187,27 +294,19 @@ msgstr "質問・サポート"
 msgid "Ảnh màn hình"
 msgstr "スクリーンショット"
 
-#: .\templates\app\tab\tab_detail_app.html:30
-msgid "Tính năng mới"
-msgstr "新機能"
-
 #: .\templates\app\tab\tab_home.html:4 .\templates\comic\tab\tab_home.html:4
-#: .\templates\ebook\tab\tab_home.html:6
 msgid "Mới Nhất"
 msgstr "最新"
 
 #: .\templates\app\tab\tab_home.html:5 .\templates\comic\tab\tab_home.html:5
-#: .\templates\ebook\tab\tab_home.html:9
 msgid "Tải Nhiều"
 msgstr "人気"
 
 #: .\templates\app\tab\tab_home.html:6 .\templates\comic\tab\tab_home.html:6
-#: .\templates\ebook\tab\tab_home.html:10
 msgid "Nổi Bật"
 msgstr "注目"
 
 #: .\templates\app\tab\tab_home.html:7 .\templates\comic\tab\tab_home.html:7
-#: .\templates\ebook\tab\tab_home.html:11
 msgid "Tất cả"
 msgstr "すべて"
 
@@ -275,10 +374,6 @@ msgstr "同じ作者の作品"
 msgid "Cảm ơn bạn đã đóng góp, PDAapp9 sẽ duyệt sớm nhất có thể."
 msgstr "ご投稿ありがとうございます。PDAapp9はできるだけ早く審査します。"
 
-#: .\templates\comic\tab\tab_detail_comic.html:4
-msgid "Nội dung"
-msgstr "内容"
-
 #: .\templates\comic\tab\tab_detail_comic.html:6
 msgid "Thắc mắc"
 msgstr "質問"
@@ -331,10 +426,6 @@ msgstr "PDapp9 | スマートフォン用アプリ、ゲーム、電子書籍、
 #: .\templates\common\home.html:44
 msgid "ỨNG DỤNG"
 msgstr "アプリ"
-
-#: .\templates\common\home.html:45 .\templates\common\home.html:47
-msgid "&nbsp&nbsp"
-msgstr ""
 
 #: .\templates\common\home.html:46
 msgid "SÁCH ĐIỆN TỬ"
@@ -394,10 +485,6 @@ msgstr "プリペイドカード番号："
 #: .\templates\common\user\add_user_point_box.html:28
 msgid "PDApp9 sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
 msgstr "PDApp9はできるだけ早くポイントを更新します。ありがとうございます！"
-
-#: .\templates\common\user\user_point.html:4
-msgid "Điểm"
-msgstr "ポイント"
 
 #: .\templates\common\user\user_point.html:5
 msgid "Tải miễn phí"
@@ -548,83 +635,6 @@ msgstr "現在、ログインするか"
 #: .\templates\registration\register_success.html:7
 msgid " go back to the home page"
 msgstr "ホームページに戻ることができます。"
-
-#, fuzzy
-#~| msgid "Nổi Bật"
-#~ msgid "Nổi Bậtt"
-#~ msgstr "注目"
-
-#~ msgid "Tên đăng nhập"
-#~ msgstr "ユーザー名"
-
-#~ msgid "Thư điện tử"
-#~ msgstr "メールアドレス"
-
-#~ msgid "Mật khẩu"
-#~ msgstr "パスワード"
-
-#~ msgid "Mật khẩu xác nhận"
-#~ msgstr "パスワードの確認"
-
-#~ msgid "Mật khẩu không đúng."
-#~ msgstr "パスワードが正しくありません"
-
-#~ msgid "Tên đăng nhập chỉ chứa ký tự chữ cái hoặc dấu gạch dưới."
-#~ msgstr "ユーザー名は英字またはアンダースコアのみを含めることができます。"
-
-#~ msgid "Tên đăng nhập đã tồn tại"
-#~ msgstr "ユーザー名はすでに存在します。"
-
-#~ msgid "Tên (*)"
-#~ msgstr "名前（＊）"
-
-#~ msgid "Link tải (*)"
-#~ msgstr "ダウンロードリンク（＊）"
-
-#~ msgid "Thẻ"
-#~ msgstr "タグ"
-
-#~ msgid "Ngày phát hành (dd/mm/yyyy)"
-#~ msgstr "リリース日"
-
-#~ msgid "Phiên bản (*)"
-#~ msgstr "バージョン(*)"
-
-#~ msgid "Dung lượng (*)"
-#~ msgstr "容量 (*)"
-
-#~ msgid "Hệ điều hành (*)"
-#~ msgstr "オペレーティングシステム"
-
-#~ msgid "Phiên bản hệ điều hành"
-#~ msgstr "オペレーティングシステムのバージョン"
-
-#~ msgid "Thể loại (*)"
-#~ msgstr "カテゴリー"
-
-#~ msgid "Hình ảnh"
-#~ msgstr "画像"
-
-#~ msgid "Tựa đề (*)"
-#~ msgstr "タイトル (*)"
-
-#~ msgid "Tác giả (*)"
-#~ msgstr "作者 (*)"
-
-#~ msgid "Ngày xuất bản (dd/mm/yyyy)"
-#~ msgstr "発売日"
-
-#~ msgid "Tập (*)"
-#~ msgstr "巻（*）"
-
-#~ msgid "Tóm tắt"
-#~ msgstr "概要"
-
-#~ msgid "Enter a keyword to search for"
-#~ msgstr "検索キーワードを入力してください"
-
-#~ msgid "Tên"
-#~ msgstr "名前"
 
 #~ msgid "Japanese"
 #~ msgstr "日本語"
