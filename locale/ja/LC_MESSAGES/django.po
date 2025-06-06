@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-05 14:15+0900\n"
+"POT-Creation-Date: 2025-06-06 10:48+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,26 +18,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: .\appstorex\form.py:248
-msgid "Tên"
-msgstr "名前"
-
-#: .\appstorex\form.py:249
-msgid "Thư điện tử"
-msgstr "メールアドレス"
-
-#: .\config\settings.py:109
-msgid "Japanese"
-msgstr "日本語"
-
-#: .\config\settings.py:110
-msgid "Vietnamese"
-msgstr "ベトナム語"
-
-#: .\config\settings.py:111
-msgid "English"
-msgstr "英語"
-
 #: .\templates\admin\base_site.html:4
 msgid "PDApp9 site admin"
 msgstr "PDApp9 サイト管理"
@@ -46,13 +26,496 @@ msgstr "PDApp9 サイト管理"
 msgid "PDApp9 Administration"
 msgstr "PDApp9 管理画面"
 
+#: .\templates\app\app.html:18 .\templates\app\app.html:49
+#: .\templates\comic\comic.html:19 .\templates\comic\comic.html:52
+#: .\templates\ebook\ebook.html:19 .\templates\ebook\ebook.html:52
+msgid "Miễn phí"
+msgstr "無料"
+
+#: .\templates\app\app_base.html:70
+msgid "Ứng dụng mới nhất"
+msgstr "最新アプリ"
+
+#: .\templates\app\app_base.html:71
+msgid "Ứng dụng nổi bật"
+msgstr "注目アプリ"
+
+#: .\templates\app\app_base.html:72
+msgid "Ứng dụng tải nhiều"
+msgstr "人気アプリ"
+
+#: .\templates\app\app_list.html:11 .\templates\app\submit_app_done.html:22
+#: .\templates\app\tag_app.html:45 .\templates\comic\tag_comic.html:45
+#: .\templates\ebook\tag_ebook.html:45
+msgid "Không tìm thấy ứng dụng nào!"
+msgstr "アプリが見つかりませんでした！"
+
+#: .\templates\app\category\category_list.html:2
+#: .\templates\comic\category\category_list.html:2
+msgid "Thể loại"
+msgstr "カテゴリー"
+
+#: .\templates\app\comment\comment_list.html:22
+#: .\templates\app\comment\comment_list.html:74
+#: .\templates\app\tab\tab_all_app.html:33
+#: .\templates\app\tab\tab_download_app.html:33
+#: .\templates\app\tab\tab_home.html:40 .\templates\app\tab\tab_home.html:85
+#: .\templates\app\tab\tab_home.html:130 .\templates\app\tab\tab_home.html:176
+#: .\templates\app\tab\tab_hot_app.html:33
+#: .\templates\app\tab\tab_new_app.html:33
+#: .\templates\app\tab\tab_search.html:38
+#: .\templates\app\tab\tab_search.html:85
+#: .\templates\app\tab\tab_search.html:132 .\templates\app\tag_app.html:29
+#: .\templates\comic\comic_list.html:29
+#: .\templates\comic\comment\comment_list.html:23
+#: .\templates\comic\comment\comment_list.html:75
+#: .\templates\comic\tab\tab_all_comic.html:33
+#: .\templates\comic\tab\tab_download_comic.html:33
+#: .\templates\comic\tab\tab_home.html:40
+#: .\templates\comic\tab\tab_home.html:85
+#: .\templates\comic\tab\tab_home.html:130
+#: .\templates\comic\tab\tab_home.html:176
+#: .\templates\comic\tab\tab_hot_comic.html:32
+#: .\templates\comic\tab\tab_new_comic.html:33
+#: .\templates\comic\tag_comic.html:29
+#: .\templates\common\search\tab_search_app.html:30
+#: .\templates\common\search\tab_search_comic.html:30
+#: .\templates\common\search\tab_search_ebook.html:30
+#: .\templates\common\user\app_favorite_store.html:32
+#: .\templates\common\user\app_rating_store.html:32
+#: .\templates\common\user\comic_favorite_store.html:32
+#: .\templates\common\user\comic_rating_store.html:32
+#: .\templates\common\user\ebook_favorite_store.html:32
+#: .\templates\common\user\ebook_rating_store.html:32
+#: .\templates\common\user\favorite_store.html:54
+#: .\templates\common\user\favorite_store.html:101
+#: .\templates\common\user\favorite_store.html:148
+#: .\templates\common\user\rating_store.html:54
+#: .\templates\common\user\rating_store.html:101
+#: .\templates\common\user\rating_store.html:148
+#: .\templates\ebook\comment\comment_list.html:23
+#: .\templates\ebook\comment\comment_list.html:75
+#: .\templates\ebook\ebook_list.html:31
+#: .\templates\ebook\tab\tab_all_ebook.html:33
+#: .\templates\ebook\tab\tab_download_ebook.html:33
+#: .\templates\ebook\tab\tab_home.html:44
+#: .\templates\ebook\tab\tab_home.html:89
+#: .\templates\ebook\tab\tab_home.html:134
+#: .\templates\ebook\tab\tab_home.html:180
+#: .\templates\ebook\tab\tab_hot_ebook.html:33
+#: .\templates\ebook\tab\tab_new_ebook.html:33
+#: .\templates\ebook\tag_ebook.html:29
+msgid "Trang cuối"
+msgstr "最後のページ"
+
+#: .\templates\app\comment\comment_list.html:42
+#: .\templates\comic\comment\comment_list.html:43
+#: .\templates\ebook\comment\comment_list.html:43
+msgid "by"
+msgstr "投稿者"
+
+#: .\templates\app\detail_app.html:35 .\templates\ebook\detail_ebook.html:38
+msgid "Miễn phí - Tải"
+msgstr "無料 - ダウンロード"
+
+#: .\templates\app\detail_app.html:45 .\templates\comic\detail_comic.html:49
+#: .\templates\ebook\detail_ebook.html:48
+msgid "Ngày phát hành:"
+msgstr "リリース日："
+
+#: .\templates\app\detail_app.html:47
+msgid "Phiên bản:"
+msgstr "バージョン："
+
+#: .\templates\app\detail_app.html:49 .\templates\app\detail_app.html:55
+msgid "Hệ điều hành:"
+msgstr "オペレーティングシステム："
+
+#: .\templates\app\detail_app.html:61 .\templates\comic\detail_comic.html:53
+#: .\templates\ebook\detail_ebook.html:52
+msgid "Thể loại:"
+msgstr "カテゴリー："
+
+#: .\templates\app\detail_app.html:62 .\templates\comic\detail_comic.html:54
+#: .\templates\ebook\detail_ebook.html:53
+msgid "Dung lượng:"
+msgstr "容量："
+
+#: .\templates\app\detail_app.html:66 .\templates\comic\detail_comic.html:58
+#: .\templates\ebook\detail_ebook.html:57
+msgid "Điểm đánh giá"
+msgstr "評価ポイント"
+
+#: .\templates\app\same_apps\same_apps.html:2
+#: .\templates\comic\same_comics\same_comics.html:2
+#: .\templates\ebook\same_ebooks\same_ebooks.html:2
+msgid "Tương tự"
+msgstr "類似"
+
+#: .\templates\app\submit_app_done.html:16
+msgid ""
+"Thanks for submitting your app! Please wait for processing before display in "
+"the site."
+msgstr "アプリのご提出ありがとうございます！公開までしばらくお待ちください。"
+
+#: .\templates\app\tab\tab_detail_app.html:4
+#: .\templates\app\tab\tab_detail_app.html:24
+msgid "Mô tả"
+msgstr "説明"
+
+#: .\templates\app\tab\tab_detail_app.html:5
+#: .\templates\app\tab\tab_detail_app.html:37
+#: .\templates\comic\tab\tab_detail_comic.html:5
+msgid "Bình luận"
+msgstr "コメント"
+
+#: .\templates\app\tab\tab_detail_app.html:6
+#: .\templates\app\tab\tab_detail_app.html:53
+#: .\templates\common\feedback\feedbackbox.html:9
+msgid "Thắc mắc - Hỗ trợ"
+msgstr "質問・サポート"
+
+#: .\templates\app\tab\tab_detail_app.html:12
+#: .\templates\comic\tab\tab_detail_comic.html:12
+#: .\templates\ebook\tab\tab_detail_ebook.html:11
+msgid "Ảnh màn hình"
+msgstr "スクリーンショット"
+
+#: .\templates\app\tab\tab_detail_app.html:30
+msgid "Tính năng mới"
+msgstr "新機能"
+
+#: .\templates\app\tab\tab_home.html:4 .\templates\comic\tab\tab_home.html:4
+msgid "Mới Nhất"
+msgstr "最新"
+
+#: .\templates\app\tab\tab_home.html:5 .\templates\comic\tab\tab_home.html:5
+msgid "Tải Nhiều"
+msgstr "人気"
+
+#: .\templates\app\tab\tab_home.html:6 .\templates\comic\tab\tab_home.html:6
+msgid "Nổi Bật"
+msgstr "注目"
+
+#: .\templates\app\tab\tab_home.html:7 .\templates\comic\tab\tab_home.html:7
+msgid "Tất cả"
+msgstr "すべて"
+
+#: .\templates\app\tab\tab_search.html:4 .\templates\common\menu\menu.html:6
+#: .\templates\common\submit.html:30
+msgid "Ứng dụng"
+msgstr "アプリ"
+
+#: .\templates\app\tab\tab_search.html:5 .\templates\common\menu\menu.html:12
+#: .\templates\common\submit.html:31
+#, fuzzy
+#| msgid "Thư điện tử"
+msgid "Sách điện tử"
+msgstr "電子書籍"
+
+#: .\templates\app\tab\tab_search.html:6 .\templates\common\menu\menu.html:18
+#: .\templates\common\submit.html:32
+msgid "Truyện tranh"
+msgstr "漫画"
+
+#: .\templates\app\topPage.html:81 .\templates\comic\topPage.html:80
+#: .\templates\ebook\topPage.html:80 .\templates\registration\login.html:20
+msgid "Quên mật khẩu"
+msgstr "パスワードをお忘れですか"
+
+#: .\templates\app\topPage.html:86 .\templates\comic\topPage.html:85
+#: .\templates\ebook\topPage.html:85
+msgid "Đăng nhập thành công..."
+msgstr "ログインに成功しました..."
+
+#: .\templates\comic\comic_base.html:67
+msgid "Truyện tranh mới nhất"
+msgstr "最新の漫画"
+
+#: .\templates\comic\comic_base.html:68
+msgid "Truyện tranh nổi bật"
+msgstr "注目の漫画"
+
+#: .\templates\comic\comic_base.html:69
+msgid "Truyện tranh tải nhiều"
+msgstr "よくダウンロードされている漫画"
+
+#: .\templates\comic\comic_list.html:45
+#: .\templates\comic\submit_comic_done.html:22
+msgid "Không tìm truyện tranh nào!"
+msgstr "漫画が見つかりませんでした！"
+
+#: .\templates\comic\detail_comic.html:16
+msgid "Chi Tiết"
+msgstr "詳細"
+
+#: .\templates\comic\detail_comic.html:43
+msgid "Tải về"
+msgstr "ダウンロード"
+
+#: .\templates\comic\detail_comic.html:51
+#: .\templates\ebook\detail_ebook.html:50
+msgid "Tập:"
+msgstr "巻："
+
+#: .\templates\comic\same_author_comics\same_author_comics.html:2
+#: .\templates\ebook\same_author_ebooks\same_author_ebooks.html:2
+msgid "Cùng tác giả"
+msgstr "同じ作者の作品"
+
+#: .\templates\comic\submit_comic_done.html:16
+msgid "Cảm ơn bạn đã đóng góp, PDAapp9 sẽ duyệt sớm nhất có thể."
+msgstr "ご投稿ありがとうございます。PDAapp9はできるだけ早く審査します。"
+
+#: .\templates\comic\tab\tab_detail_comic.html:4
+msgid "Nội dung"
+msgstr "内容"
+
+#: .\templates\comic\tab\tab_detail_comic.html:6
+msgid "Thắc mắc"
+msgstr "質問"
+
+#: .\templates\common\feedback\feedbackbox.html:10
+#: .\templates\common\user\add_user_point_box.html:8
+msgid "close"
+msgstr "閉じる"
+
+#: .\templates\common\feedback\feedbackbox.html:14
+msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của PDApp9"
+msgstr "あなたの意見はPDApp9のメールボックスに送信されます"
+
+#: .\templates\common\feedback\feedbackbox.html:17
+msgid "Tên:"
+msgstr "名前："
+
+#: .\templates\common\feedback\feedbackbox.html:20
+#: .\templates\common\user\add_user_point_box.html:14
+#, fuzzy
+#| msgid "Thư điện tử"
+msgid "Thư điện tử:"
+msgstr "メールアドレス："
+
+#: .\templates\common\feedback\feedbackbox.html:24
+msgid "Nội dung:"
+msgstr "内容："
+
+#: .\templates\common\feedback\feedbackbox.html:33
+#: .\templates\common\user\add_user_point_box.html:27
+msgid "Phải điền tất cả các trường."
+msgstr "すべての項目を入力してください。"
+
+#: .\templates\common\feedback\feedbackbox.html:34
+msgid "Cảm ơn đã đóng góp ý kiến, PDApp9 sẽ trả lời bạn sớm nhất!"
+msgstr "ご意見ありがとうございます。PDApp9はできるだけ早く返信します！"
+
+#: .\templates\common\feedback\feedbackbox.html:36
+#: .\templates\common\user\add_user_point_box.html:30
+msgid "Gửi"
+msgstr "送信"
+
+#: .\templates\common\feedback\feedbackbox.html:37
+#: .\templates\common\user\add_user_point_box.html:31
+msgid "Đang gửi..."
+msgstr "送信中..."
+
+#: .\templates\common\home.html:11
+msgid "PDapp9 | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
+msgstr "PDapp9 | スマートフォン用アプリ、ゲーム、電子書籍、漫画のストア"
+
+#: .\templates\common\home.html:44
+msgid "ỨNG DỤNG"
+msgstr "アプリ"
+
+#: .\templates\common\home.html:45 .\templates\common\home.html:47
+msgid "&nbsp&nbsp"
+msgstr ""
+
+#: .\templates\common\home.html:46
+msgid "SÁCH ĐIỆN TỬ"
+msgstr "電子書籍"
+
+#: .\templates\common\home.html:48
+msgid "TRUYỆN TRANH"
+msgstr "漫画"
+
+#: .\templates\common\login_form.html:3
+msgid "Your usename and password didn't match. Please try again."
+msgstr "ユーザー名またはパスワードが間違っています。もう一度お試しください。"
+
+#: .\templates\common\login_form.html:8
+msgid "Username:"
+msgstr "ユーザー名："
+
+#: .\templates\common\login_form.html:12
+msgid "Password:"
+msgstr "パスワード："
+
+#: .\templates\common\login_form.html:15
+msgid "Forgot password"
+msgstr "パスワードをお忘れですか"
+
+#: .\templates\common\menu\menu.html:26 .\templates\common\submit.html:3
+#: .\templates\common\submit.html:4
+msgid "Đăng lên"
+msgstr "アップロード"
+
+#: .\templates\common\registry_login.html:2
+msgid "Đăng ký"
+msgstr "登録"
+
+#: .\templates\common\registry_login.html:3
+msgid "Đăng nhập"
+msgstr "ログイン"
+
+#: .\templates\common\submit.html:27
+msgid ""
+"(Mỗi lần đăng một ứng dụng được duyệt, số lần tải ứng dụng miễn phí của bạn "
+"sẽ tăng thêm 1 ^.*)"
+msgstr "（アプリが承認されるごとに、無料ダウンロード回数が1回増加します ^.*）"
+
+#: .\templates\common\user\add_user_point_box.html:12
+msgid ""
+"Để nạp thêm điểm vào tài khoản, liên hệ với chúng tôi hoặc điền vào form sau "
+"để nạp thẻ cào."
+msgstr ""
+"アカウントにポイントをチャージするには、お問い合わせいただくか、以下のフォー"
+"ムに入力してプリペイドカードをチャージしてください。"
+
+#: .\templates\common\user\add_user_point_box.html:18
+msgid "Mã số thẻ cào:"
+msgstr "プリペイドカード番号："
+
+#: .\templates\common\user\add_user_point_box.html:28
+msgid "PDApp9 sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
+msgstr "PDApp9はできるだけ早くポイントを更新します。ありがとうございます！"
+
+#: .\templates\common\user\user_point.html:4
+msgid "Điểm"
+msgstr "ポイント"
+
+#: .\templates\common\user\user_point.html:5
+msgid "Tải miễn phí"
+msgstr "無料ダウンロード"
+
+#: .\templates\common\welcomeUser.html:2
+msgid "Chào"
+msgstr "こんにちは"
+
+#: .\templates\common\welcomeUser.html:14
+msgid "Thông tin tài khoản"
+msgstr "アカウント情報"
+
+#: .\templates\common\welcomeUser.html:15
+msgid "Nạp điểm"
+msgstr "ポイントチャージ"
+
+#: .\templates\common\welcomeUser.html:16
+msgid "Ứng dụng đã đánh giá"
+msgstr "評価済みアプリ"
+
+#: .\templates\common\welcomeUser.html:17
+msgid "Ứng dụng yêu thích"
+msgstr "お気に入りアプリ"
+
+#: .\templates\common\welcomeUser.html:18
+msgid "Đăng xuất"
+msgstr "ログアウト"
+
+#: .\templates\ebook\ebook_base.html:67
+msgid "Sách mới nhất"
+msgstr "最新の電子書籍"
+
+#: .\templates\ebook\ebook_base.html:68
+msgid "Sách nổi bật"
+msgstr "注目の電子書籍"
+
+#: .\templates\ebook\ebook_base.html:69
+msgid "Sách tải nhiều"
+msgstr "よくダウンロードされている電子書籍"
+
+#: .\templates\ebook\ebook_list.html:47
+msgid "Không tìm thấy sách điện tử nào!"
+msgstr "電子書籍が見つかりませんでした！"
+
+#: .\templates\ebook\submit_ebook_done.html:16
+msgid ""
+"Thanks for submitting your ebook! Please wait for processing before display "
+"in the site."
+msgstr "電子書籍の投稿ありがとうございます！掲載までお待ちください。"
+
+#: .\templates\ebook\submit_ebook_done.html:22
+msgid "No ebooks found."
+msgstr "電子書籍が見つかりません。"
+
+#: .\templates\ebook\topPage.html:35
+msgid "Windows Phone"
+msgstr "ウィンドウズフォン"
+
+#: .\templates\registration\account.html:10
+msgid "Đổi mật khẩu"
+msgstr "パスワード変更"
+
+#: .\templates\registration\account_update_success.html:6
+msgid "Thông tin tài khoản đã được cập nhật."
+msgstr "アカウント情報が更新されました。"
+
+#: .\templates\registration\account_update_success.html:6
+msgid "Trở lại trang thông tin tài khoản"
+msgstr "アカウント情報ページに戻る"
+
+#: .\templates\registration\account_update_success.html:6
+msgid "hoặc"
+msgstr "または"
+
+#: .\templates\registration\account_update_success.html:6
+msgid "trang chủ."
+msgstr "ホームページ。"
+
+#: .\templates\registration\login.html:8
+msgid "Tên đăng nhập hoặc mật khẩu sai."
+msgstr "ユーザー名またはパスワードが間違っています。"
+
+#: .\templates\registration\login.html:13
+msgid "Tên đăng nhập:"
+msgstr "ユーザー名："
+
+#: .\templates\registration\login.html:17
+msgid "Mật khẩu:"
+msgstr "パスワード："
+
+#: .\templates\registration\password_change_done.html:6
+msgid "Your password is changed successfully."
+msgstr "パスワードが正常に変更されました。"
+
+#: .\templates\registration\password_change_done.html:6
+msgid "Now, you can go back account page"
+msgstr "現在、アカウントページに戻ることができます。"
+
+#: .\templates\registration\password_change_done.html:6
+#: .\templates\registration\register_success.html:7
+msgid "or"
+msgstr "または"
+
+#: .\templates\registration\password_change_done.html:6
+msgid "home page."
+msgstr "ホームページ。"
+
+#: .\templates\registration\password_reset_done.html:6
+msgid "Please check your email to complete reseting your password."
+msgstr "パスワードリセットを完了するために、メールを確認してください。"
+
+#: .\templates\registration\password_reset_done.html:6
+msgid "Now, you can go back to login."
+msgstr "現在、ログインページに戻ることができます。"
+
 #: .\templates\registration\password_reset_email.html:3
 #, python-format
 msgid ""
 "You're receiving this e-mail because you requested a password reset for your "
 "user account at %(site_name)s."
 msgstr ""
-"%(site_name)s のユーザーアカウントのパスワードリセットをリクエストしたため、このメールをお送りしています。"
+"%(site_name)s のユーザーアカウントのパスワードリセットをリクエストしたため、"
+"このメールをお送りしています。"
 
 #: .\templates\registration\password_reset_email.html:5
 msgid "Please go to the following page and choose a new password:"
@@ -70,3 +533,28 @@ msgstr "当サイトをご利用いただきありがとうございます！"
 #, python-format
 msgid "The %(site_name)s team"
 msgstr "%(site_name)s チーム"
+
+#: .\templates\registration\register_success.html:6
+msgid ""
+"Thank you for registering. Your information has been saved in the database."
+msgstr "ご登録ありがとうございます。情報はデータベースに保存されました。"
+
+#: .\templates\registration\register_success.html:7
+msgid "Now you can either login"
+msgstr "現在、ログインするか"
+
+#: .\templates\registration\register_success.html:7
+msgid " go back to the home page"
+msgstr "ホームページに戻ることができます。"
+
+#~ msgid "Tên"
+#~ msgstr "名前"
+
+#~ msgid "Japanese"
+#~ msgstr "日本語"
+
+#~ msgid "Vietnamese"
+#~ msgstr "ベトナム語"
+
+#~ msgid "English"
+#~ msgstr "英語"

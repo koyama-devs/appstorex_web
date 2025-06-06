@@ -14,16 +14,16 @@ from config.settings import MEDIA_ROOT
 
 
 class AccountForm(forms.Form):
-    username = forms.CharField(label="Tên đăng nhập", max_length=30)
-    email = forms.EmailField(label="Thư điện tử", required=False)
-    password = forms.CharField(label="Mật khẩu", widget=forms.PasswordInput())
+    username = forms.CharField(label=_("Tên đăng nhập"), max_length=30)
+    email = forms.EmailField(label=_("Thư điện tử"), required=False)
+    password = forms.CharField(label=_("Mật khẩu"), widget=forms.PasswordInput())
 
 
 class RegistrationForm(forms.Form):
-    username = forms.CharField(label="Tên đăng nhập", max_length=30)
-    email = forms.EmailField(label="Thư điện tử")
-    password1 = forms.CharField(label="Mật khẩu", widget=forms.PasswordInput())
-    password2 = forms.CharField(label="Mật khẩu xác nhận", widget=forms.PasswordInput())
+    username = forms.CharField(label=_("Tên đăng nhập"), max_length=30)
+    email = forms.EmailField(label=_("Thư điện tử"))
+    password1 = forms.CharField(label=_("Mật khẩu"), widget=forms.PasswordInput())
+    password2 = forms.CharField(label=_("Mật khẩu xác nhận"), widget=forms.PasswordInput())
 
     def clean_password2(self):
         if "password1" in self.cleaned_data:
@@ -31,79 +31,79 @@ class RegistrationForm(forms.Form):
             password2 = self.cleaned_data["password2"]
             if password1 == password2:
                 return password2
-        raise forms.ValidationError("Mật khẩu không đúng.")
+        raise forms.ValidationError(_("Mật khẩu không đúng."))
 
     def clean_username(self):
         username = self.cleaned_data["username"]
         if not re.search(r"^\w+$", username):
             raise forms.ValidationError(
-                "Tên đăng nhập chỉ chứa ký tự chữ cái hoặc dấu gạch dưới."
+                _("Tên đăng nhập chỉ chứa ký tự chữ cái hoặc dấu gạch dưới.")
             )
         try:
             User.objects.get(username=username)
         except ObjectDoesNotExist:
             return username
-        raise forms.ValidationError("Tên đăng nhập đã tồn tại")
+        raise forms.ValidationError(_("Tên đăng nhập đã tồn tại"))
 
 
 class AppSaveForm(forms.Form):
-    name = forms.CharField(label="Tên (*)", widget=forms.TextInput(attrs={"size": 45}))
+    name = forms.CharField(label=_("Tên (*)"), widget=forms.TextInput(attrs={"size": 45}))
 
     link = forms.URLField(
-        label="Link tải (*)", widget=forms.TextInput(attrs={"size": 45})
+        label=_("Link tải (*)"), widget=forms.TextInput(attrs={"size": 45})
     )
 
     tags = forms.CharField(
-        label="Thẻ", required=False, widget=forms.TextInput(attrs={"size": 45})
+        label=_("Thẻ"), required=False, widget=forms.TextInput(attrs={"size": 45})
     )
 
     publish_date = forms.DateField(
-        label="Ngày phát hành (dd/mm/yyyy)",
+        label=_("Ngày phát hành (dd/mm/yyyy)"),
         required=False,
         widget=forms.DateInput(attrs={"size": 45}),
     )
 
     newest_version = forms.CharField(
-        label="Phiên bản (*)",
+        label=_("Phiên bản (*)"),
         required=False,
         widget=forms.TextInput(attrs={"size": 45}),
     )
 
     capicity = forms.CharField(
-        label="Dung lượng (*)",
+        label=_("Dung lượng (*)"),
         required=False,
         widget=forms.TextInput(attrs={"size": 45}),
     )
 
     description = forms.CharField(
-        label="Mô tả",
+        label=_("Mô tả"),
         required=False,
         widget=forms.Textarea(attrs={"cols": 40, "rows": 10}),
     )
 
     new_function = forms.CharField(
-        label="Tính năng mới", required=False, widget=forms.Textarea()
+        label=_("Tính năng mới"), required=False, widget=forms.Textarea()
     )
 
-    point = forms.IntegerField(label="Điểm", required=False)
+    point = forms.IntegerField(label=_("Điểm"), required=False)
 
     os = forms.MultipleChoiceField(
-        label="Hệ điều hành (*)",
+        label=_("Hệ điều hành (*)"),
         choices=[],  # sẽ gán trong __init__
     )
 
     osVersion = forms.MultipleChoiceField(
-        label="Phiên bản hệ điều hành",
+        label=_("Phiên bản hệ điều hành"),
         choices=[],  # sẽ gán trong __init__
         required=False,
     )
 
     category = forms.ChoiceField(
-        label="Thể loại (*)",
+        label=_("Thể loại (*)"),
         choices=[],  # sẽ gán trong __init__
     )
 
-    image = forms.ImageField(label="Hình ảnh", required=False)
+    image = forms.ImageField(label=_("Hình ảnh"), required=False)
 
     def __init__(self, *args, **kwargs):
         super(AppSaveForm, self).__init__(*args, **kwargs)
@@ -125,47 +125,47 @@ class EbookSaveForm(forms.Form):
     cate = CategoryEbook()
 
     name = forms.CharField(
-        label="Tựa đề (*)", widget=forms.TextInput(attrs={"size": 45})
+        label=_("Tựa đề (*)"), widget=forms.TextInput(attrs={"size": 45})
     )
     author = forms.CharField(
-        label="Tác giả (*)", widget=forms.TextInput(attrs={"size": 45})
+        label=_("Tác giả (*)"), widget=forms.TextInput(attrs={"size": 45})
     )
 
     link = forms.URLField(
-        label="Link tải (*)", widget=forms.TextInput(attrs={"size": 45})
+        label=_("Link tải (*)"), widget=forms.TextInput(attrs={"size": 45})
     )
 
     tags = forms.CharField(
-        label="Thẻ", required=False, widget=forms.TextInput(attrs={"size": 45})
+        label=_("Thẻ"), required=False, widget=forms.TextInput(attrs={"size": 45})
     )
     publish_date = forms.DateField(
-        label="Ngày xuất bản (dd/mm/yyyy)",
+        label=_("Ngày xuất bản (dd/mm/yyyy)"),
         required=False,
         widget=forms.DateTimeInput(attrs={"size": 45}),
     )
     newest_episode = forms.CharField(
-        label="Tập (*)", required=False, widget=forms.TextInput(attrs={"size": 45})
+        label=_("Tập (*)"), required=False, widget=forms.TextInput(attrs={"size": 45})
     )
 
     capicity = forms.CharField(
-        label="Dung lượng (*)",
+        label=_("Dung lượng (*)"),
         required=False,
         widget=forms.TextInput(attrs={"size": 45}),
     )
     description = forms.CharField(
-        label="Tóm tắt",
+        label=_("Tóm tắt"),
         required=False,
         widget=forms.Textarea(attrs={"cols": 40, "rows": 10}),
     )
 
     point = forms.IntegerField(
-        label="Điểm",
+        label=_("Điểm"),
         required=False,
     )
 
-    category = forms.ChoiceField(label="Thể loại (*)", choices=cate.choice())
+    category = forms.ChoiceField(label=_("Thể loại (*)"), choices=cate.choice())
 
-    image = forms.ImageField(label="Hình ảnh", required=False)
+    image = forms.ImageField(label=_("Hình ảnh"), required=False)
 
     def clean_category(self):
         pass
@@ -183,47 +183,47 @@ class ComicSaveForm(forms.Form):
     cate = CategoryComic()
 
     name = forms.CharField(
-        label="Tựa đề (*)", widget=forms.TextInput(attrs={"size": 45})
+        label=_("Tựa đề (*)"), widget=forms.TextInput(attrs={"size": 45})
     )
     author = forms.CharField(
-        label="Tác giả (*)", widget=forms.TextInput(attrs={"size": 45})
+        label=_("Tác giả (*)"), widget=forms.TextInput(attrs={"size": 45})
     )
 
     link = forms.URLField(
-        label="Link tải (*)", widget=forms.TextInput(attrs={"size": 45})
+        label=_("Link tải (*)"), widget=forms.TextInput(attrs={"size": 45})
     )
 
     tags = forms.CharField(
-        label="Thẻ", required=False, widget=forms.TextInput(attrs={"size": 45})
+        label=_("Thẻ"), required=False, widget=forms.TextInput(attrs={"size": 45})
     )
     publish_date = forms.DateField(
-        label="Ngày xuất bản (dd/mm/yyyy)",
+        label=_("Ngày xuất bản (dd/mm/yyyy)"),
         required=False,
         widget=forms.DateTimeInput(attrs={"size": 45}),
     )
     newest_episode = forms.CharField(
-        label="Tập (*)", required=False, widget=forms.TextInput(attrs={"size": 45})
+        label=_("Tập (*)"), required=False, widget=forms.TextInput(attrs={"size": 45})
     )
 
     capicity = forms.CharField(
-        label="Dung lượng (*)",
+        label=_("Dung lượng (*)"),
         required=False,
         widget=forms.TextInput(attrs={"size": 45}),
     )
     description = forms.CharField(
-        label="Tóm tắt",
+        label=_("Tóm tắt"),
         required=False,
         widget=forms.Textarea(attrs={"cols": 40, "rows": 10}),
     )
 
     point = forms.IntegerField(
-        label="Điểm",
+        label=_("Điểm"),
         required=False,
     )
 
-    category = forms.ChoiceField(label="Thể loại (*)", choices=cate.choice())
+    category = forms.ChoiceField(label=_("Thể loại (*)"), choices=cate.choice())
 
-    image = forms.ImageField(label="Hình ảnh", required=False)
+    image = forms.ImageField(label=_("Hình ảnh"), required=False)
 
     def clean_category(self):
         pass
@@ -239,7 +239,7 @@ class ComicSaveForm(forms.Form):
 
 class SearchForm(forms.Form):
     query = forms.CharField(
-        label="Enter a keyword to search for",
+        label=_("Enter a keyword to search for"),
         widget=forms.TextInput(attrs={"size": 32}),
     )
 
@@ -248,13 +248,13 @@ class FeedbackForm(forms.Form):
     name = forms.CharField(label=_("Tên"), required=False)
     email = forms.EmailField(label=_("Thư điện tử"), required=True)
     content = forms.CharField(
-        label="Nội dung", widget=forms.Textarea(attrs={"row": 48})
+        label=_("Nội dung"), widget=forms.Textarea(attrs={"row": 48})
     )
     captcha = CaptchaField()
 
 
 class LangugeForm(forms.Form):
-    language = forms.CharField(label="Ngôn ngữa", max_length=30)
+    language = forms.CharField(label=_("Ngôn ngữ"), max_length=30)
 
 
 class CaptchaForm(forms.Form):
