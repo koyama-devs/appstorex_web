@@ -1,5 +1,5 @@
 {% load i18n %}
-<div class="itemUser">{% trans "Chào" %}<b>{{ user.username }}</b><span></span>
+<div class="itemUser">{% trans "Chào " %}<b>{{ user.username }}</b><span></span>
 	<input type="hidden" id="username" value="{{ user.username }}" />
 	<div id="user-point">{% include "common/user/user_point.html" %}</div>
 </div>

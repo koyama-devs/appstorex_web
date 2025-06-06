@@ -1,8 +1,9 @@
+{% load i18n %}
 <form id="app-save-form" method="post" action="/save_app/" enctype="multipart/form-data">
-	{% csrf_token %}
-	{{ formSaveApp.as_p }}
-	<input id="submit-app" type="submit" value="Đăng" />
-	{% if app_id %}
-	<input type="hidden" id="app_id" value="{{ app_id }}" />
-	{% endif %}
+    {% csrf_token %}
+    {{ formSaveApp.as_p }}
+    <input id="submit-app" type="submit" value="{% trans 'Đăng' %}" />
+    {% if app_id %}
+    <input type="hidden" id="app_id" value="{{ app_id }}" />
+    {% endif %}
 </form>

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-06 10:48+0900\n"
+"POT-Creation-Date: 2025-06-06 11:48+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -49,6 +49,12 @@ msgstr "人気アプリ"
 #: .\templates\ebook\tag_ebook.html:45
 msgid "Không tìm thấy ứng dụng nào!"
 msgstr "アプリが見つかりませんでした！"
+
+#: .\templates\app\app_save_form.html:5
+#, fuzzy
+#| msgid "Đăng ký"
+msgid "Đăng"
+msgstr "登録"
 
 #: .\templates\app\category\category_list.html:2
 #: .\templates\comic\category\category_list.html:2
@@ -186,18 +192,22 @@ msgid "Tính năng mới"
 msgstr "新機能"
 
 #: .\templates\app\tab\tab_home.html:4 .\templates\comic\tab\tab_home.html:4
+#: .\templates\ebook\tab\tab_home.html:6
 msgid "Mới Nhất"
 msgstr "最新"
 
 #: .\templates\app\tab\tab_home.html:5 .\templates\comic\tab\tab_home.html:5
+#: .\templates\ebook\tab\tab_home.html:9
 msgid "Tải Nhiều"
 msgstr "人気"
 
 #: .\templates\app\tab\tab_home.html:6 .\templates\comic\tab\tab_home.html:6
+#: .\templates\ebook\tab\tab_home.html:10
 msgid "Nổi Bật"
 msgstr "注目"
 
 #: .\templates\app\tab\tab_home.html:7 .\templates\comic\tab\tab_home.html:7
+#: .\templates\ebook\tab\tab_home.html:11
 msgid "Tất cả"
 msgstr "すべて"
 
@@ -208,8 +218,6 @@ msgstr "アプリ"
 
 #: .\templates\app\tab\tab_search.html:5 .\templates\common\menu\menu.html:12
 #: .\templates\common\submit.html:31
-#, fuzzy
-#| msgid "Thư điện tử"
 msgid "Sách điện tử"
 msgstr "電子書籍"
 
@@ -290,8 +298,6 @@ msgstr "名前："
 
 #: .\templates\common\feedback\feedbackbox.html:20
 #: .\templates\common\user\add_user_point_box.html:14
-#, fuzzy
-#| msgid "Thư điện tử"
 msgid "Thư điện tử:"
 msgstr "メールアドレス："
 
@@ -398,8 +404,8 @@ msgid "Tải miễn phí"
 msgstr "無料ダウンロード"
 
 #: .\templates\common\welcomeUser.html:2
-msgid "Chào"
-msgstr "こんにちは"
+msgid "Chào "
+msgstr "こんにちは "
 
 #: .\templates\common\welcomeUser.html:14
 msgid "Thông tin tài khoản"
@@ -446,10 +452,6 @@ msgstr "電子書籍の投稿ありがとうございます！掲載までお待
 #: .\templates\ebook\submit_ebook_done.html:22
 msgid "No ebooks found."
 msgstr "電子書籍が見つかりません。"
-
-#: .\templates\ebook\topPage.html:35
-msgid "Windows Phone"
-msgstr "ウィンドウズフォン"
 
 #: .\templates\registration\account.html:10
 msgid "Đổi mật khẩu"
@@ -546,6 +548,80 @@ msgstr "現在、ログインするか"
 #: .\templates\registration\register_success.html:7
 msgid " go back to the home page"
 msgstr "ホームページに戻ることができます。"
+
+#, fuzzy
+#~| msgid "Nổi Bật"
+#~ msgid "Nổi Bậtt"
+#~ msgstr "注目"
+
+#~ msgid "Tên đăng nhập"
+#~ msgstr "ユーザー名"
+
+#~ msgid "Thư điện tử"
+#~ msgstr "メールアドレス"
+
+#~ msgid "Mật khẩu"
+#~ msgstr "パスワード"
+
+#~ msgid "Mật khẩu xác nhận"
+#~ msgstr "パスワードの確認"
+
+#~ msgid "Mật khẩu không đúng."
+#~ msgstr "パスワードが正しくありません"
+
+#~ msgid "Tên đăng nhập chỉ chứa ký tự chữ cái hoặc dấu gạch dưới."
+#~ msgstr "ユーザー名は英字またはアンダースコアのみを含めることができます。"
+
+#~ msgid "Tên đăng nhập đã tồn tại"
+#~ msgstr "ユーザー名はすでに存在します。"
+
+#~ msgid "Tên (*)"
+#~ msgstr "名前（＊）"
+
+#~ msgid "Link tải (*)"
+#~ msgstr "ダウンロードリンク（＊）"
+
+#~ msgid "Thẻ"
+#~ msgstr "タグ"
+
+#~ msgid "Ngày phát hành (dd/mm/yyyy)"
+#~ msgstr "リリース日"
+
+#~ msgid "Phiên bản (*)"
+#~ msgstr "バージョン(*)"
+
+#~ msgid "Dung lượng (*)"
+#~ msgstr "容量 (*)"
+
+#~ msgid "Hệ điều hành (*)"
+#~ msgstr "オペレーティングシステム"
+
+#~ msgid "Phiên bản hệ điều hành"
+#~ msgstr "オペレーティングシステムのバージョン"
+
+#~ msgid "Thể loại (*)"
+#~ msgstr "カテゴリー"
+
+#~ msgid "Hình ảnh"
+#~ msgstr "画像"
+
+#~ msgid "Tựa đề (*)"
+#~ msgstr "タイトル (*)"
+
+#~ msgid "Tác giả (*)"
+#~ msgstr "作者 (*)"
+
+#~ msgid "Ngày xuất bản (dd/mm/yyyy)"
+#~ msgstr "発売日"
+
+#~ msgid "Tập (*)"
+#~ msgstr "巻（*）"
+
+#~ msgid "Tóm tắt"
+#~ msgstr "概要"
+
+#~ msgid "Enter a keyword to search for"
+#~ msgstr "検索キーワードを入力してください"
 
 #~ msgid "Tên"
 #~ msgstr "名前"
