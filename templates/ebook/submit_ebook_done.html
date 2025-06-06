@@ -1,4 +1,5 @@
 {% extends "ebook/ebook_base.html" %}
+{% load i18n %}
 {% block external %}
 	<script type="text/javascript" src="/site_media/js/ajaxForm/jquery.form.js"> </script>
 	<script type="text/javascript" src="/site_media/js/ebook/ebook_edit.js"></script>
@@ -21,7 +22,6 @@
 		<p>{% trans "No ebooks found." %}</p>
 	{% endif %}
 {% endblock %}
-
 
 
 
