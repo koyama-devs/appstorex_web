@@ -1,4 +1,5 @@
 {% extends "comic/comic_base.html" %}
+{% load i18n %}
 {% block external %}
 	<link rel="stylesheet" href="/site_media/css/comic/tab/tab.css" type="text/css"/>
 	<script type="text/javascript" src="/site_media/js/comic/comment/comment.js"></script>
@@ -12,11 +13,10 @@
 	
 {% endblock %}
 {% block link_rss %}{% endblock %}
-{% block title %}Chi Tiết {% endblock %}
+{% block title %}{% trans "Chi Tiết" %}{% endblock %}
 {% block head %} <span id="title-detail-comic">{% trans "Chi Tiết" %}</span> {% endblock %}
 {% load comments %}
 {% block content %}	
-{% load i18n %}
 <div id="detail_comic">
 	<div id="item_header">
 		<p id="rating-error" class="error" style="width: 96%; display: none;"></p>

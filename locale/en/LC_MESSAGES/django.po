@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PDApp9 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-09 10:40+0900\n"
+"POT-Creation-Date: 2025-06-09 11:04+0900\n"
 "PO-Revision-Date: 2025-06-06 12:00+0900\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: English <en@li.org>\n"
@@ -265,6 +265,13 @@ msgstr "Last page"
 msgid "by"
 msgstr "by"
 
+#: .\templates\app\detail_app.html:17 .\templates\comic\detail_comic.html:16
+#: .\templates\comic\detail_comic.html:17
+#: .\templates\ebook\detail_ebook.html:16
+#: .\templates\ebook\detail_ebook.html:17
+msgid "Chi Tiết"
+msgstr "Details"
+
 #: .\templates\app\detail_app.html:35 .\templates\ebook\detail_ebook.html:38
 msgid "Miễn phí - Tải"
 msgstr "Free - Download"
@@ -308,7 +315,8 @@ msgid ""
 "Thanks for submitting your app! Please wait for processing before display in "
 "the site."
 msgstr ""
-"Thanks for submitting your app! Please wait for processing before it appears on the site."
+"Thanks for submitting your app! Please wait for processing before it appears "
+"on the site."
 
 #: .\templates\app\tab\tab_detail_app.html:5
 #: .\templates\app\tab\tab_detail_app.html:37
@@ -389,10 +397,6 @@ msgstr "Most downloaded comics"
 #: .\templates\comic\submit_comic_done.html:22
 msgid "Không tìm truyện tranh nào!"
 msgstr "No comics found!"
-
-#: .\templates\comic\detail_comic.html:16
-msgid "Chi Tiết"
-msgstr "Details"
 
 #: .\templates\comic\detail_comic.html:43
 msgid "Tải về"
