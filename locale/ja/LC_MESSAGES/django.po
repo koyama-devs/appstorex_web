@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-06 10:57+0900\n"
+"POT-Creation-Date: 2025-06-09 10:40+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -168,6 +168,12 @@ msgstr "人気アプリ"
 msgid "Không tìm thấy ứng dụng nào!"
 msgstr "アプリが見つかりませんでした！"
 
+#: .\templates\app\app_save_form.html:5
+#, fuzzy
+#| msgid "Đăng ký"
+msgid "Đăng"
+msgstr "登録"
+
 #: .\templates\app\category\category_list.html:2
 #: .\templates\comic\category\category_list.html:2
 msgid "Thể loại"
@@ -295,18 +301,22 @@ msgid "Ảnh màn hình"
 msgstr "スクリーンショット"
 
 #: .\templates\app\tab\tab_home.html:4 .\templates\comic\tab\tab_home.html:4
+#: .\templates\ebook\tab\tab_home.html:6
 msgid "Mới Nhất"
 msgstr "最新"
 
 #: .\templates\app\tab\tab_home.html:5 .\templates\comic\tab\tab_home.html:5
+#: .\templates\ebook\tab\tab_home.html:9
 msgid "Tải Nhiều"
 msgstr "人気"
 
 #: .\templates\app\tab\tab_home.html:6 .\templates\comic\tab\tab_home.html:6
+#: .\templates\ebook\tab\tab_home.html:10
 msgid "Nổi Bật"
 msgstr "注目"
 
 #: .\templates\app\tab\tab_home.html:7 .\templates\comic\tab\tab_home.html:7
+#: .\templates\ebook\tab\tab_home.html:11
 msgid "Tất cả"
 msgstr "すべて"
 
@@ -423,15 +433,15 @@ msgstr "送信中..."
 msgid "PDapp9 | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
 msgstr "PDapp9 | スマートフォン用アプリ、ゲーム、電子書籍、漫画のストア"
 
-#: .\templates\common\home.html:44
+#: .\templates\common\home.html:52
 msgid "ỨNG DỤNG"
 msgstr "アプリ"
 
-#: .\templates\common\home.html:46
+#: .\templates\common\home.html:53
 msgid "SÁCH ĐIỆN TỬ"
 msgstr "電子書籍"
 
-#: .\templates\common\home.html:48
+#: .\templates\common\home.html:54
 msgid "TRUYỆN TRANH"
 msgstr "漫画"
 
@@ -495,6 +505,8 @@ msgid "Chào "
 msgstr "こんにちは "
 
 #: .\templates\common\welcomeUser.html:14
+#: .\templates\registration\account.html:4
+#: .\templates\registration\account.html:5
 msgid "Thông tin tài khoản"
 msgstr "アカウント情報"
 
@@ -543,6 +555,16 @@ msgstr "電子書籍が見つかりません。"
 #: .\templates\registration\account.html:10
 msgid "Đổi mật khẩu"
 msgstr "パスワード変更"
+
+#: .\templates\registration\account.html:11
+msgid "Cập nhật"
+msgstr "変更"
+
+#: .\templates\registration\account_update_success.html:3
+#, fuzzy
+#| msgid "Trở lại trang thông tin tài khoản"
+msgid "Cập nhật thông tin tài khoản thành công"
+msgstr "アカウント情報ページに戻る"
 
 #: .\templates\registration\account_update_success.html:6
 msgid "Thông tin tài khoản đã được cập nhật."
@@ -636,11 +658,4 @@ msgstr "現在、ログインするか"
 msgid " go back to the home page"
 msgstr "ホームページに戻ることができます。"
 
-#~ msgid "Japanese"
-#~ msgstr "日本語"
 
-#~ msgid "Vietnamese"
-#~ msgstr "ベトナム語"
-
-#~ msgid "English"
-#~ msgstr "英語"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PDApp9 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-06 11:48+0900\n"
+"POT-Creation-Date: 2025-06-09 10:40+0900\n"
 "PO-Revision-Date: 2025-06-06 12:00+0900\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: English <en@li.org>\n"
@@ -16,6 +16,154 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: .\appstorex\form.py:17 .\appstorex\form.py:23
+#, fuzzy
+#| msgid "Tên đăng nhập:"
+msgid "Tên đăng nhập"
+msgstr "Username:"
+
+#: .\appstorex\form.py:18 .\appstorex\form.py:24 .\appstorex\form.py:249
+#, fuzzy
+#| msgid "Thư điện tử:"
+msgid "Thư điện tử"
+msgstr "Email:"
+
+#: .\appstorex\form.py:19 .\appstorex\form.py:25
+#, fuzzy
+#| msgid "Mật khẩu:"
+msgid "Mật khẩu"
+msgstr "Password:"
+
+#: .\appstorex\form.py:26
+#, fuzzy
+#| msgid "Mật khẩu:"
+msgid "Mật khẩu xác nhận"
+msgstr "Password:"
+
+#: .\appstorex\form.py:34
+#, fuzzy
+#| msgid "Mật khẩu:"
+msgid "Mật khẩu không đúng."
+msgstr "Password:"
+
+#: .\appstorex\form.py:40
+msgid "Tên đăng nhập chỉ chứa ký tự chữ cái hoặc dấu gạch dưới."
+msgstr ""
+
+#: .\appstorex\form.py:46
+#, fuzzy
+#| msgid "Tên đăng nhập:"
+msgid "Tên đăng nhập đã tồn tại"
+msgstr "Username:"
+
+#: .\appstorex\form.py:50
+msgid "Tên (*)"
+msgstr ""
+
+#: .\appstorex\form.py:53 .\appstorex\form.py:135 .\appstorex\form.py:193
+msgid "Link tải (*)"
+msgstr ""
+
+#: .\appstorex\form.py:57 .\appstorex\form.py:139 .\appstorex\form.py:197
+msgid "Thẻ"
+msgstr ""
+
+#: .\appstorex\form.py:61
+#, fuzzy
+#| msgid "Ngày phát hành:"
+msgid "Ngày phát hành (dd/mm/yyyy)"
+msgstr "Release date:"
+
+#: .\appstorex\form.py:67
+#, fuzzy
+#| msgid "Phiên bản:"
+msgid "Phiên bản (*)"
+msgstr "Version:"
+
+#: .\appstorex\form.py:73 .\appstorex\form.py:151 .\appstorex\form.py:209
+#, fuzzy
+#| msgid "Dung lượng:"
+msgid "Dung lượng (*)"
+msgstr "Size:"
+
+#: .\appstorex\form.py:79 .\templates\app\tab\tab_detail_app.html:4
+#: .\templates\app\tab\tab_detail_app.html:24
+msgid "Mô tả"
+msgstr "Description"
+
+#: .\appstorex\form.py:85 .\templates\app\tab\tab_detail_app.html:30
+msgid "Tính năng mới"
+msgstr "What's new"
+
+#: .\appstorex\form.py:88 .\appstorex\form.py:162 .\appstorex\form.py:220
+#: .\templates\common\user\user_point.html:4
+msgid "Điểm"
+msgstr "Points"
+
+#: .\appstorex\form.py:91
+#, fuzzy
+#| msgid "Hệ điều hành:"
+msgid "Hệ điều hành (*)"
+msgstr "Operating system:"
+
+#: .\appstorex\form.py:96
+#, fuzzy
+#| msgid "Hệ điều hành:"
+msgid "Phiên bản hệ điều hành"
+msgstr "Operating system:"
+
+#: .\appstorex\form.py:102 .\appstorex\form.py:166 .\appstorex\form.py:224
+#, fuzzy
+#| msgid "Thể loại"
+msgid "Thể loại (*)"
+msgstr "Category"
+
+#: .\appstorex\form.py:106 .\appstorex\form.py:168 .\appstorex\form.py:226
+#, fuzzy
+#| msgid "Bình luận"
+msgid "Hình ảnh"
+msgstr "Comments"
+
+#: .\appstorex\form.py:128 .\appstorex\form.py:186
+msgid "Tựa đề (*)"
+msgstr ""
+
+#: .\appstorex\form.py:131 .\appstorex\form.py:189
+#, fuzzy
+#| msgid "Cùng tác giả"
+msgid "Tác giả (*)"
+msgstr "By the same author"
+
+#: .\appstorex\form.py:142 .\appstorex\form.py:200
+msgid "Ngày xuất bản (dd/mm/yyyy)"
+msgstr ""
+
+#: .\appstorex\form.py:147 .\appstorex\form.py:205
+msgid "Tập (*)"
+msgstr ""
+
+#: .\appstorex\form.py:156 .\appstorex\form.py:214
+msgid "Tóm tắt"
+msgstr ""
+
+#: .\appstorex\form.py:242
+msgid "Enter a keyword to search for"
+msgstr ""
+
+#: .\appstorex\form.py:248
+#, fuzzy
+#| msgid "Tên:"
+msgid "Tên"
+msgstr "Name:"
+
+#: .\appstorex\form.py:251 .\templates\comic\tab\tab_detail_comic.html:4
+msgid "Nội dung"
+msgstr "Content"
+
+#: .\appstorex\form.py:257
+msgid "Ngôn ngữ"
+msgstr "Language"
 
 #: .\templates\admin\base_site.html:4
 msgid "PDApp9 site admin"
@@ -162,11 +310,6 @@ msgid ""
 msgstr ""
 "Thanks for submitting your app! Please wait for processing before it appears on the site."
 
-#: .\templates\app\tab\tab_detail_app.html:4
-#: .\templates\app\tab\tab_detail_app.html:24
-msgid "Mô tả"
-msgstr "Description"
-
 #: .\templates\app\tab\tab_detail_app.html:5
 #: .\templates\app\tab\tab_detail_app.html:37
 #: .\templates\comic\tab\tab_detail_comic.html:5
@@ -184,10 +327,6 @@ msgstr "Questions - Support"
 #: .\templates\ebook\tab\tab_detail_ebook.html:11
 msgid "Ảnh màn hình"
 msgstr "Screenshots"
-
-#: .\templates\app\tab\tab_detail_app.html:30
-msgid "Tính năng mới"
-msgstr "What's new"
 
 #: .\templates\app\tab\tab_home.html:4 .\templates\comic\tab\tab_home.html:4
 #: .\templates\ebook\tab\tab_home.html:6
@@ -271,11 +410,8 @@ msgstr "By the same author"
 
 #: .\templates\comic\submit_comic_done.html:16
 msgid "Cảm ơn bạn đã đóng góp, PDAapp9 sẽ duyệt sớm nhất có thể."
-msgstr "Thank you for your contribution. PDAapp9 will review it as soon as possible."
-
-#: .\templates\comic\tab\tab_detail_comic.html:4
-msgid "Nội dung"
-msgstr "Content"
+msgstr ""
+"Thank you for your contribution. PDAapp9 will review it as soon as possible."
 
 #: .\templates\comic\tab\tab_detail_comic.html:6
 msgid "Thắc mắc"
@@ -326,15 +462,15 @@ msgstr "Sending..."
 msgid "PDapp9 | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
 msgstr "PDapp9 | Store of Apps, Games, E-books, Comics for Smartphone"
 
-#: .\templates\common\home.html:44
+#: .\templates\common\home.html:52
 msgid "ỨNG DỤNG"
 msgstr "APPLICATIONS"
 
-#: .\templates\common\home.html:46
+#: .\templates\common\home.html:53
 msgid "SÁCH ĐIỆN TỬ"
 msgstr "E-BOOKS"
 
-#: .\templates\common\home.html:48
+#: .\templates\common\home.html:54
 msgid "TRUYỆN TRANH"
 msgstr "COMICS"
 
@@ -372,14 +508,16 @@ msgid ""
 "(Mỗi lần đăng một ứng dụng được duyệt, số lần tải ứng dụng miễn phí của bạn "
 "sẽ tăng thêm 1 ^.*)"
 msgstr ""
-"(Each time an approved app is submitted, your free download count will increase by 1 ^.*)"
+"(Each time an approved app is submitted, your free download count will "
+"increase by 1 ^.*)"
 
 #: .\templates\common\user\add_user_point_box.html:12
 msgid ""
 "Để nạp thêm điểm vào tài khoản, liên hệ với chúng tôi hoặc điền vào form sau "
 "để nạp thẻ cào."
 msgstr ""
-"To add more points to your account, contact us or fill out the form below to top up with a scratch card."
+"To add more points to your account, contact us or fill out the form below to "
+"top up with a scratch card."
 
 #: .\templates\common\user\add_user_point_box.html:18
 msgid "Mã số thẻ cào:"
@@ -388,10 +526,6 @@ msgstr "Scratch card code:"
 #: .\templates\common\user\add_user_point_box.html:28
 msgid "PDApp9 sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
 msgstr "PDApp9 will update your points as soon as possible, thank you!"
-
-#: .\templates\common\user\user_point.html:4
-msgid "Điểm"
-msgstr "Points"
 
 #: .\templates\common\user\user_point.html:5
 msgid "Tải miễn phí"
@@ -402,6 +536,8 @@ msgid "Chào "
 msgstr "Hello "
 
 #: .\templates\common\welcomeUser.html:14
+#: .\templates\registration\account.html:4
+#: .\templates\registration\account.html:5
 msgid "Thông tin tài khoản"
 msgstr "Account information"
 
@@ -442,7 +578,8 @@ msgid ""
 "Thanks for submitting your ebook! Please wait for processing before display "
 "in the site."
 msgstr ""
-"Thanks for submitting your ebook! Please wait for processing before it is displayed on the site."
+"Thanks for submitting your ebook! Please wait for processing before it is "
+"displayed on the site."
 
 #: .\templates\ebook\submit_ebook_done.html:22
 msgid "No ebooks found."
@@ -451,6 +588,16 @@ msgstr "No ebooks found."
 #: .\templates\registration\account.html:10
 msgid "Đổi mật khẩu"
 msgstr "Change password"
+
+#: .\templates\registration\account.html:11
+msgid "Cập nhật"
+msgstr "Update"
+
+#: .\templates\registration\account_update_success.html:3
+#, fuzzy
+#| msgid "Trở lại trang thông tin tài khoản"
+msgid "Cập nhật thông tin tài khoản thành công"
+msgstr "Return to account information page"
 
 #: .\templates\registration\account_update_success.html:6
 msgid "Thông tin tài khoản đã được cập nhật."

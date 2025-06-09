@@ -1,13 +1,13 @@
 ﻿
 {% extends "app/app_base.html" %}
 {% load i18n %}
-{% block title %} Thông tin tài khoản{% endblock %}
-{% block head %} Thông tin tài khoản{% endblock %}
+{% block title %}{% trans "Thông tin tài khoản" %}{% endblock %}
+{% block head %}{% trans "Thông tin tài khoản" %}{% endblock %}
 {% block content %}
     <form method="post" action=".">
     {% csrf_token %}
     	{{ form.as_p }}
     	<p class="align-left"><a href="/account/password_change">{% trans "Đổi mật khẩu" %}</a></p>
-    	<input class="align-left" type="submit" value="Cập nhật"/>
+    	<input class="align-left" type="submit" value="{% trans 'Cập nhật' %}"/>
     </form>
 {% endblock %}
