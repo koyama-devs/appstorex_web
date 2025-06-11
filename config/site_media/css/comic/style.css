@@ -368,16 +368,22 @@ ul.messages {
 	margin: 0;
 }
 .link-download_detail{
-	background: url("/site_media/images/comic/button/btn-download.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+    background-clip: padding-box;
+    background-color: #FDFDFD;
+    background-image: linear-gradient(to bottom, #FDFDFD, #EEEEEE);
+    border: 1px solid #DEDEDE;
+    border-radius: 3px 3px 3px 3px;
+    color: #666666;
     cursor: pointer;
     display: block;
     text-decoration: none;
-    width: 40px;
-    height: 24px;
-    padding: 3px 30px 10px 30px;
+    height: 14px;
+    padding: 10px 30px 10px 30px;
+    font-size: 14px;
+    font-weight: bold;
 	position: absolute;
-	left: 250px;
-    top: 165px;
+	left: 600px;
+    top: 578px;
 }
 #item_icon{
 	margin: 5px 0 0 10px;

@@ -35,12 +35,16 @@
 			</span>
 			<div id="comic-point">
 				{% if comic.point == 0 %}
-					Miễn phí
+					{% trans "Miễn phí" %}
 				{% else %}
-					{{ comic.point }} Điểm
+					{{ comic.point }} {% trans "Điểm" %}
 				{% endif %}
 			</div>
-			<a href="javascript:void(0);" onclick="openLinkDowload('{{ comic.link|escapejs }}', '{{ comic.id }}');">{% trans "Tải về" %}</a>
+			<!-- <a href="javascript:void(0);" onclick="openLinkDowload('{{ comic.link|escapejs }}', '{{ comic.id }}');">{% trans "Tải về" %}</a> -->
+			<a class="link-download_detail" href="javascript:void(0);" onclick="openLinkDownload('{{ comic.link|escapejs }}', '{{ comic.id }}');">
+				<span class="price-btn">{% trans "Tải" %}</span>
+			</a>
+			
 		</div>
 		<div id="item_info">
 			<div id="item_meta_info">

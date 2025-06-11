@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PDApp9 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-09 11:04+0900\n"
+"POT-Creation-Date: 2025-06-09 11:55+0900\n"
 "PO-Revision-Date: 2025-06-06 12:00+0900\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: English <en@li.org>\n"
@@ -97,6 +97,7 @@ msgid "Tính năng mới"
 msgstr "What's new"
 
 #: .\appstorex\form.py:88 .\appstorex\form.py:162 .\appstorex\form.py:220
+#: .\templates\comic\detail_comic.html:40
 #: .\templates\common\user\user_point.html:4
 msgid "Điểm"
 msgstr "Points"
@@ -175,7 +176,8 @@ msgstr "PDApp9 Administration"
 
 #: .\templates\app\app.html:18 .\templates\app\app.html:49
 #: .\templates\comic\comic.html:19 .\templates\comic\comic.html:52
-#: .\templates\ebook\ebook.html:19 .\templates\ebook\ebook.html:52
+#: .\templates\comic\detail_comic.html:38 .\templates\ebook\ebook.html:19
+#: .\templates\ebook\ebook.html:52
 msgid "Miễn phí"
 msgstr "Free"
 
@@ -276,7 +278,7 @@ msgstr "Details"
 msgid "Miễn phí - Tải"
 msgstr "Free - Download"
 
-#: .\templates\app\detail_app.html:45 .\templates\comic\detail_comic.html:49
+#: .\templates\app\detail_app.html:45 .\templates\comic\detail_comic.html:57
 #: .\templates\ebook\detail_ebook.html:48
 msgid "Ngày phát hành:"
 msgstr "Release date:"
@@ -289,17 +291,17 @@ msgstr "Version:"
 msgid "Hệ điều hành:"
 msgstr "Operating system:"
 
-#: .\templates\app\detail_app.html:61 .\templates\comic\detail_comic.html:53
+#: .\templates\app\detail_app.html:61 .\templates\comic\detail_comic.html:61
 #: .\templates\ebook\detail_ebook.html:52
 msgid "Thể loại:"
 msgstr "Category:"
 
-#: .\templates\app\detail_app.html:62 .\templates\comic\detail_comic.html:54
+#: .\templates\app\detail_app.html:62 .\templates\comic\detail_comic.html:62
 #: .\templates\ebook\detail_ebook.html:53
 msgid "Dung lượng:"
 msgstr "Size:"
 
-#: .\templates\app\detail_app.html:66 .\templates\comic\detail_comic.html:58
+#: .\templates\app\detail_app.html:66 .\templates\comic\detail_comic.html:66
 #: .\templates\ebook\detail_ebook.html:57
 msgid "Điểm đánh giá"
 msgstr "Rating"
@@ -402,7 +404,14 @@ msgstr "No comics found!"
 msgid "Tải về"
 msgstr "Download"
 
-#: .\templates\comic\detail_comic.html:51
+#: .\templates\comic\detail_comic.html:46
+#: .\templates\comic\detail_comic.html:48
+#, fuzzy
+#| msgid "Tải về"
+msgid "Tải"
+msgstr "Download"
+
+#: .\templates\comic\detail_comic.html:59
 #: .\templates\ebook\detail_ebook.html:50
 msgid "Tập:"
 msgstr "Volume:"

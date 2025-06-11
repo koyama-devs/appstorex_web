@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-09 10:40+0900\n"
+"POT-Creation-Date: 2025-06-09 11:55+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -80,6 +80,7 @@ msgid "Tính năng mới"
 msgstr "新機能"
 
 #: .\appstorex\form.py:88 .\appstorex\form.py:162 .\appstorex\form.py:220
+#: .\templates\comic\detail_comic.html:40
 #: .\templates\common\user\user_point.html:4
 msgid "Điểm"
 msgstr "ポイント"
@@ -146,7 +147,8 @@ msgstr "PDApp9 管理画面"
 
 #: .\templates\app\app.html:18 .\templates\app\app.html:49
 #: .\templates\comic\comic.html:19 .\templates\comic\comic.html:52
-#: .\templates\ebook\ebook.html:19 .\templates\ebook\ebook.html:52
+#: .\templates\comic\detail_comic.html:38 .\templates\ebook\ebook.html:19
+#: .\templates\ebook\ebook.html:52
 msgid "Miễn phí"
 msgstr "無料"
 
@@ -238,11 +240,18 @@ msgstr "最後のページ"
 msgid "by"
 msgstr "投稿者"
 
+#: .\templates\app\detail_app.html:17 .\templates\comic\detail_comic.html:16
+#: .\templates\comic\detail_comic.html:17
+#: .\templates\ebook\detail_ebook.html:16
+#: .\templates\ebook\detail_ebook.html:17
+msgid "Chi Tiết"
+msgstr "詳細"
+
 #: .\templates\app\detail_app.html:35 .\templates\ebook\detail_ebook.html:38
 msgid "Miễn phí - Tải"
 msgstr "無料 - ダウンロード"
 
-#: .\templates\app\detail_app.html:45 .\templates\comic\detail_comic.html:49
+#: .\templates\app\detail_app.html:45 .\templates\comic\detail_comic.html:57
 #: .\templates\ebook\detail_ebook.html:48
 msgid "Ngày phát hành:"
 msgstr "リリース日："
@@ -255,17 +264,17 @@ msgstr "バージョン："
 msgid "Hệ điều hành:"
 msgstr "オペレーティングシステム："
 
-#: .\templates\app\detail_app.html:61 .\templates\comic\detail_comic.html:53
+#: .\templates\app\detail_app.html:61 .\templates\comic\detail_comic.html:61
 #: .\templates\ebook\detail_ebook.html:52
 msgid "Thể loại:"
 msgstr "カテゴリー："
 
-#: .\templates\app\detail_app.html:62 .\templates\comic\detail_comic.html:54
+#: .\templates\app\detail_app.html:62 .\templates\comic\detail_comic.html:62
 #: .\templates\ebook\detail_ebook.html:53
 msgid "Dung lượng:"
 msgstr "容量："
 
-#: .\templates\app\detail_app.html:66 .\templates\comic\detail_comic.html:58
+#: .\templates\app\detail_app.html:66 .\templates\comic\detail_comic.html:66
 #: .\templates\ebook\detail_ebook.html:57
 msgid "Điểm đánh giá"
 msgstr "評価ポイント"
@@ -362,15 +371,18 @@ msgstr "よくダウンロードされている漫画"
 msgid "Không tìm truyện tranh nào!"
 msgstr "漫画が見つかりませんでした！"
 
-#: .\templates\comic\detail_comic.html:16
-msgid "Chi Tiết"
-msgstr "詳細"
-
 #: .\templates\comic\detail_comic.html:43
 msgid "Tải về"
 msgstr "ダウンロード"
 
-#: .\templates\comic\detail_comic.html:51
+#: .\templates\comic\detail_comic.html:46
+#: .\templates\comic\detail_comic.html:48
+#, fuzzy
+#| msgid "Tải về"
+msgid "Tải"
+msgstr "ダウンロード"
+
+#: .\templates\comic\detail_comic.html:59
 #: .\templates\ebook\detail_ebook.html:50
 msgid "Tập:"
 msgstr "巻："
@@ -657,5 +669,3 @@ msgstr "現在、ログインするか"
 #: .\templates\registration\register_success.html:7
 msgid " go back to the home page"
 msgstr "ホームページに戻ることができます。"
-
-

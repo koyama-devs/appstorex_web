@@ -306,14 +306,14 @@ ul.messages {
     cursor: pointer;
     display: block;
     text-decoration: none;
-    width: 110px;
+    min-width: 120px;
     height: 14px;
     padding: 4px 0 10px 5px;
     font-size: 14px;
     font-weight: bold;
 	position: absolute;
-	left: 161px;
-    top: 111px;
+	left: 495px;
+    top: 480px;
 }
 .photo_detail{
     border-radius: 22px 22px 22px 22px;

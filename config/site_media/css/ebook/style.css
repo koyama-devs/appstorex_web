@@ -327,14 +327,13 @@ ul.messages {
     cursor: pointer;
     display: block;
     text-decoration: none;
-    width: 130px;
     height: 14px;
     padding: 10px 30px 10px 30px;
     font-size: 14px;
     font-weight: bold;
 	position: absolute;
-	left: 221px;
-    top: 145px;
+	left: 550px;
+    top: 530px;
 }
 #item_icon{
 	background: url("/site_media/images/ebook/bg/bgBook_detail.png") no-repeat scroll 0 -15px rgba(0, 0, 0, 0);

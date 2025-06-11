@@ -30,7 +30,7 @@
 			<span id="like-user">
 				{% include "app/user/like_user.html" %}
 			</span>
-			<a class="link-download_detail" href="javascript:void(0);" onclick="openLinkDowload('{{ app.link }}', {{ app.id }});">
+			<a class="link-download_detail" href="javascript:void(0);" onclick="openLinkDownload('{{ app.link }}', '{{ app.id }}');">
 			{% if app.point == 0 %}
 				<span class="price-btn">{% trans "Miễn phí - Tải" %}</span>
 			{% else %}

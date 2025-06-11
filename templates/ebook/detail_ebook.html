@@ -33,7 +33,7 @@
 			<span id="like-user">
 				{% include "ebook/user/like_user.html" %}
 			</span>
-			<a class="link-download_detail" href="javascript:void(0);" onclick="openLinkDowload('{{ ebook.link }}', {{ ebook.id }});">
+			<a class="link-download_detail" href="javascript:void(0);" onclick="openLinkDowload('{{ ebook.link }}', '{{ ebook.id }}');">
 			{% if ebook.point == 0 %}
 				<span class="price-btn">{% trans "Miễn phí - Tải" %}</span>
 			{% else %}
