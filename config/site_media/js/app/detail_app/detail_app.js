@@ -69,7 +69,7 @@ function click_like(appId){
 	
 	var csrftoken =  $('input[name=csrfmiddlewaretoken]').val();
 	$.ajax({
-	    url: '/update_like_count_app/' + appId,
+	    url: '/update_like_count_app/' + appId + '/',
 	    type: 'POST', 
 	    data: {csrfmiddlewaretoken:csrftoken, like:"1"}
 	});
@@ -80,7 +80,7 @@ function click_undo_like(appId){
 	
 	var csrftoken =  $('input[name=csrfmiddlewaretoken]').val();
 	$.ajax({
-	    url: '/update_like_count_app/' + appId,
+	    url: '/update_like_count_app/' + appId + '/',
 	    type: 'POST', 
 	    data: {csrfmiddlewaretoken:csrftoken, like:"0"}
 	});

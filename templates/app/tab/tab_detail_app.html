@@ -43,7 +43,7 @@
 			 {{ formCaptcha.as_p }}
 			 <input type="button" id="captcha_refresh" value="" onclick="refreshCaptcha();"/>
             </span>
-            <input type="submit" class="btSendCm" value="Gửi bình luận" id="submit-button" onclick="addComment({{ app.id }});">
+            <input type="submit" class="btSendCm" value="{% trans 'Gửi bình luận' %}" id="submit-button" onclick="addComment('{{ app.id }}');">
             <div id="comment-list">
             	{% include "app/comment/comment_list.html" %}
 			</div>
@@ -57,7 +57,7 @@
 			{% csrf_token %}
 			{{ feedbackForm.as_p }}
 			<input type="button" onclick="refreshCaptchaA();" value="" id="captcha_refresh_a">
-			<input type="submit" class="btSendFeedback" value="Gửi ý kiến" id="btnFeedback" onclick="addFeedbackApp({{ app.id }});">
+			<input type="submit" class="btSendFeedback" value="{% trans 'Gửi ý kiến' %}" id="btnFeedback" onclick="addFeedbackApp('{{ app.id }}');">
 		</div>
   </div>
   </div>

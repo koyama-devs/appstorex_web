@@ -68,7 +68,7 @@ function click_like(ebookId){
 	
 	var csrftoken =  $('input[name=csrfmiddlewaretoken]').val();
 	$.ajax({
-	    url: '/update_like_count_ebook/' + ebookId,
+	    url: '/update_like_count_ebook/' + ebookId + '/',
 	    type: 'POST', 
 	    data: {csrfmiddlewaretoken:csrftoken, like:"1"}
 	});
@@ -79,7 +79,7 @@ function click_undo_like(ebookId){
 	
 	var csrftoken =  $('input[name=csrfmiddlewaretoken]').val();
 	$.ajax({
-	    url: '/update_like_count_ebook/' + ebookId,
+	    url: '/update_like_count_ebook/' + ebookId + '/',
 	    type: 'POST', 
 	    data: {csrfmiddlewaretoken:csrftoken, like:"0"}
 	});

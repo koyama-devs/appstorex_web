@@ -33,7 +33,7 @@
 			 {{ formCaptcha.as_p }}
 			 <input type="button" id="captcha_refresh" value="" onclick="refreshCaptcha();"/>
             </span>
-            <input type="submit" class="btSendCm" value="Gửi bình luận" id="submit-button" onclick="addCommentEbook({{ ebook.id }});">
+            <input type="submit" class="btSendCm" value="{% trans 'Gửi bình luận' %}" id="submit-button" onclick="addCommentEbook('{{ ebook.id }}');">
             <div id="comment-list">
             	{% include "ebook/comment/comment_list.html" %}
 			</div>
@@ -46,7 +46,7 @@
 			{% csrf_token %}
 			{{ feedbackForm.as_p }}
 			<input type="button" onclick="refreshCaptchaE();" value="" id="captcha_refresh_e">
-			<input type="submit" class="btSendFeedback" value="Gửi ý kiến" id="btnFeedback" onclick="addFeedbackEbook({{ ebook.id }});">
+			<input type="submit" class="btSendFeedback" value="{% trans 'Gửi ý kiến' %}" id="btnFeedback" onclick="addFeedbackEbook('{{ ebook.id }}');">
 		</div>
   </div>
   </div>

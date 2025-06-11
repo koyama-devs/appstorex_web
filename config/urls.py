@@ -75,17 +75,17 @@ urlpatterns = [
     path("rating_ebook/", rating_ebook, name="rating_ebook"),
     path("rating_comic/", rating_comic, name="rating_comic"),
     path(
-        "update_like_count_app/<int:id>/",
+        "update_like_count_app/<int:app_id>/",
         update_like_count_app,
         name="update_like_count_app",
     ),
     path(
-        "update_like_count_ebook/<int:id>/",
+        "update_like_count_ebook/<int:ebook_id>/",
         update_like_count_ebook,
         name="update_like_count_ebook",
     ),
     path(
-        "update_like_count_comic/<int:id>/",
+        "update_like_count_comic/<int:comic_id>/",
         update_like_count_comic,
         name="update_like_count_comic",
     ),

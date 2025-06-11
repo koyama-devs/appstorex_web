@@ -1145,7 +1145,7 @@ def addCommentApp(request):
         # check the input
         if form.is_valid():
             user_rating, create = UserRating.objects.get_or_create(app=app, user=request.user)
-            comment_ob = Comment.objects.create(app=app, user=request.user, comment=comment, user_rating=user_rating)
+            comment_ob = Comment.objects.create(app=app, user=request.user, comment=comment, user_rating=user_rating, isApproved=False)
             comment_ob.save()
             comment_list = Comment.objects.filter(app=app).order_by('-date')
             

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PDApp9 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-09 11:55+0900\n"
+"POT-Creation-Date: 2025-06-11 11:58+0900\n"
 "PO-Revision-Date: 2025-06-06 12:00+0900\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Vietnamese <vi@li.org>\n"
@@ -278,7 +278,7 @@ msgstr "Chi Tiết"
 msgid "Miễn phí - Tải"
 msgstr "Miễn phí - Tải"
 
-#: .\templates\app\detail_app.html:45 .\templates\comic\detail_comic.html:57
+#: .\templates\app\detail_app.html:45 .\templates\comic\detail_comic.html:53
 #: .\templates\ebook\detail_ebook.html:48
 msgid "Ngày phát hành:"
 msgstr "Ngày phát hành:"
@@ -291,17 +291,17 @@ msgstr "Phiên bản:"
 msgid "Hệ điều hành:"
 msgstr "Hệ điều hành:"
 
-#: .\templates\app\detail_app.html:61 .\templates\comic\detail_comic.html:61
+#: .\templates\app\detail_app.html:61 .\templates\comic\detail_comic.html:57
 #: .\templates\ebook\detail_ebook.html:52
 msgid "Thể loại:"
 msgstr "Thể loại:"
 
-#: .\templates\app\detail_app.html:62 .\templates\comic\detail_comic.html:62
+#: .\templates\app\detail_app.html:62 .\templates\comic\detail_comic.html:58
 #: .\templates\ebook\detail_ebook.html:53
 msgid "Dung lượng:"
 msgstr "Dung lượng:"
 
-#: .\templates\app\detail_app.html:66 .\templates\comic\detail_comic.html:66
+#: .\templates\app\detail_app.html:66 .\templates\comic\detail_comic.html:62
 #: .\templates\ebook\detail_ebook.html:57
 msgid "Điểm đánh giá"
 msgstr "Điểm đánh giá"
@@ -336,6 +336,20 @@ msgstr "Thắc mắc - Hỗ trợ"
 #: .\templates\ebook\tab\tab_detail_ebook.html:11
 msgid "Ảnh màn hình"
 msgstr "Ảnh màn hình"
+
+#: .\templates\app\tab\tab_detail_app.html:46
+#: .\templates\comic\tab\tab_detail_comic.html:37
+#: .\templates\ebook\tab\tab_detail_ebook.html:36
+#, fuzzy
+#| msgid "Bình luận"
+msgid "Gửi bình luận"
+msgstr "Gửi bình luận"
+
+#: .\templates\app\tab\tab_detail_app.html:60
+#: .\templates\comic\tab\tab_detail_comic.html:50
+#: .\templates\ebook\tab\tab_detail_ebook.html:49
+msgid "Gửi ý kiến"
+msgstr "Gửi ý kiến"
 
 #: .\templates\app\tab\tab_home.html:4 .\templates\comic\tab\tab_home.html:4
 #: .\templates\ebook\tab\tab_home.html:6
@@ -403,14 +417,13 @@ msgstr "Không tìm truyện tranh nào!"
 msgid "Tải về"
 msgstr "Tải về"
 
-#: .\templates\comic\detail_comic.html:46
-#: .\templates\comic\detail_comic.html:48
+#: .\templates\comic\detail_comic.html:45
 #, fuzzy
 #| msgid "Tải về"
 msgid "Tải"
 msgstr "Tải về"
 
-#: .\templates\comic\detail_comic.html:59
+#: .\templates\comic\detail_comic.html:55
 #: .\templates\ebook\detail_ebook.html:50
 msgid "Tập:"
 msgstr "Tập:"
