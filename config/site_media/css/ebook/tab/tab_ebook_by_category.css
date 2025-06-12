@@ -37,19 +37,19 @@
 }
 
 .tab a span#lasted {
-    top: 153px;
+    top: 158px;
     left: 50%;
     color: #444;
     text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
 }
 .tab a span#most-downloaded {
-    top: 95px;
+    top: 100px;
     left: 42%;
     color: #2f4f4f;
     text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
 }
 .tab a span#featured {
-    top: 76px;
+    top: 80px;
     left: 50%;
     color: #5c4033;
     text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
@@ -62,7 +62,6 @@
 }
 
 .tab img{
-	height: 200px;
 	width: 153px;
 }
 .tab a:hover { text-decoration: none;; }
@@ -100,6 +99,7 @@ background: url("/site_media/images/ebook/bg/wallpaper_ebook.png") repeat-y scro
     min-height: 680px;
     padding: 0 10px;
     border-top: none;
+    position: relative;
 }
 #t-content{
 	padding: 0 20px;

@@ -125,11 +125,20 @@
 	text-overflow: ellipsis;
     border-radius: 3px;
 }
-.all-ebook, .all-ebook img{
-	height: 227px !important;
-}
+
 .all-ebook img{
-	margin-top: 18px;
+	margin-top: 32px;
+}
+.hot-ebook img{
+	margin-top: 8px;
+}
+
+.new-ebook img{
+	margin-top: 8px;
+}
+
+.download-ebook img{
+	margin-top: 8px;
 }
 .full-ebook-info a{
 	color: #010 !important;
@@ -181,15 +190,15 @@ ul.ebooks li a{
     width: 70px;
     left: 32px;
     position: absolute;
-    top: 28px;
+    top: 15px;
 }
 
 .wrap-paging{
  	height: 76px;
-    left: 450px;
+    left: 0;
     padding: 10px 0 0 !important;
     position: absolute;
     text-align: center;
-    top: 1620px;
+    top: 680px;
     width: 735px;
 }

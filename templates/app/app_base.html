@@ -30,7 +30,9 @@
 		<div id="wrap">
 			{% include "app/topPage.html" %}
 			<a id="btnfeedback-common" class="feedback cboxElement" href="javascript:;">
-			<img id="feedback-common" width="30" alt="feedback" src="/site_media/images/button/btn_feedback.png" style="background-color: rgb(0, 153, 204); left: 0; top: 400px; position: fixed; z-index: 9999;">
+			<!-- <img id="feedback-common" width="30" alt="feedback" src="/site_media/images/button/btn_feedback.png" style="background-color: rgb(0, 153, 204); left: 0; top: 400px; position: fixed; z-index: 9999;"> -->
+			 <span id="feedback-common" width="30" style="background-color: rgb(0, 153, 204); left: 0; top: 400px; position: fixed; z-index: 9999;">
+			{% trans "Feedback" %}</span>	
 			</a>
 			{% include "common/feedback/feedbackbox.html" %}
 			{% include "common/user/add_user_point_box.html" %}

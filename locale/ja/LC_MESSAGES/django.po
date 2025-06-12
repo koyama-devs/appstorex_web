@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-11 11:58+0900\n"
+"POT-Creation-Date: 2025-06-11 16:23+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -133,9 +133,13 @@ msgstr "名前"
 msgid "Nội dung"
 msgstr "内容"
 
+#: .\appstorex\form.py:253 .\appstorex\form.py:261
+msgid "Captcha"
+msgstr "キャプチャ"
+
 #: .\appstorex\form.py:257
 msgid "Ngôn ngữ"
-msgstr ""
+msgstr "言語"
 
 #: .\templates\admin\base_site.html:4
 msgid "PDApp9 site admin"
@@ -152,15 +156,20 @@ msgstr "PDApp9 管理画面"
 msgid "Miễn phí"
 msgstr "無料"
 
-#: .\templates\app\app_base.html:70
+#: .\templates\app\app_base.html:35 .\templates\comic\comic_base.html:36
+#: .\templates\ebook\ebook_base.html:36
+msgid "Feedback"
+msgstr "ご意見"
+
+#: .\templates\app\app_base.html:72
 msgid "Ứng dụng mới nhất"
 msgstr "最新アプリ"
 
-#: .\templates\app\app_base.html:71
+#: .\templates\app\app_base.html:73
 msgid "Ứng dụng nổi bật"
 msgstr "注目アプリ"
 
-#: .\templates\app\app_base.html:72
+#: .\templates\app\app_base.html:74
 msgid "Ứng dụng tải nhiều"
 msgstr "人気アプリ"
 
@@ -312,8 +321,6 @@ msgstr "スクリーンショット"
 #: .\templates\app\tab\tab_detail_app.html:46
 #: .\templates\comic\tab\tab_detail_comic.html:37
 #: .\templates\ebook\tab\tab_detail_ebook.html:36
-#, fuzzy
-#| msgid "Bình luận"
 msgid "Gửi bình luận"
 msgstr "コメントを送信"
 
@@ -324,24 +331,24 @@ msgid "Gửi ý kiến"
 msgstr "フィードバックを送信"
 
 #: .\templates\app\tab\tab_home.html:4 .\templates\comic\tab\tab_home.html:4
-#: .\templates\ebook\tab\tab_home.html:6
+#: .\templates\ebook\tab\tab_home.html:4
+msgid "Tất cả"
+msgstr "すべて"
+
+#: .\templates\app\tab\tab_home.html:5 .\templates\comic\tab\tab_home.html:5
+#: .\templates\ebook\tab\tab_home.html:7
 msgid "Mới Nhất"
 msgstr "最新"
 
-#: .\templates\app\tab\tab_home.html:5 .\templates\comic\tab\tab_home.html:5
-#: .\templates\ebook\tab\tab_home.html:9
+#: .\templates\app\tab\tab_home.html:6 .\templates\comic\tab\tab_home.html:6
+#: .\templates\ebook\tab\tab_home.html:10
 msgid "Tải Nhiều"
 msgstr "人気"
 
-#: .\templates\app\tab\tab_home.html:6 .\templates\comic\tab\tab_home.html:6
-#: .\templates\ebook\tab\tab_home.html:10
-msgid "Nổi Bật"
-msgstr "注目"
-
 #: .\templates\app\tab\tab_home.html:7 .\templates\comic\tab\tab_home.html:7
 #: .\templates\ebook\tab\tab_home.html:11
-msgid "Tất cả"
-msgstr "すべて"
+msgid "Nổi Bật"
+msgstr "注目"
 
 #: .\templates\app\tab\tab_search.html:4 .\templates\common\menu\menu.html:6
 #: .\templates\common\submit.html:30
@@ -368,15 +375,15 @@ msgstr "パスワードをお忘れですか"
 msgid "Đăng nhập thành công..."
 msgstr "ログインに成功しました..."
 
-#: .\templates\comic\comic_base.html:67
+#: .\templates\comic\comic_base.html:69
 msgid "Truyện tranh mới nhất"
 msgstr "最新の漫画"
 
-#: .\templates\comic\comic_base.html:68
+#: .\templates\comic\comic_base.html:70
 msgid "Truyện tranh nổi bật"
 msgstr "注目の漫画"
 
-#: .\templates\comic\comic_base.html:69
+#: .\templates\comic\comic_base.html:71
 msgid "Truyện tranh tải nhiều"
 msgstr "よくダウンロードされている漫画"
 
@@ -551,15 +558,15 @@ msgstr "お気に入りアプリ"
 msgid "Đăng xuất"
 msgstr "ログアウト"
 
-#: .\templates\ebook\ebook_base.html:67
+#: .\templates\ebook\ebook_base.html:69
 msgid "Sách mới nhất"
 msgstr "最新の電子書籍"
 
-#: .\templates\ebook\ebook_base.html:68
+#: .\templates\ebook\ebook_base.html:70
 msgid "Sách nổi bật"
 msgstr "注目の電子書籍"
 
-#: .\templates\ebook\ebook_base.html:69
+#: .\templates\ebook\ebook_base.html:71
 msgid "Sách tải nhiều"
 msgstr "よくダウンロードされている電子書籍"
 

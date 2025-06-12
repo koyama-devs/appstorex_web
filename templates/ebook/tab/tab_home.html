@@ -1,14 +1,14 @@
 {% load i18n %}
 ﻿<div id="tab-container" class="tab-container">
   <ul class='etabs'>
- <li class='tab'>
+	<li class='tab all-ebook'><a class="all-ebook" href="#tab-all-ebook"><img src="/site_media/images/ebook/tab/allEbook.png" alt=""/><span id="all">{% trans "Tất cả" %}</span></a></li>
+ 	<li class='tab new-ebook'>
     	<a href="#tab-new-ebook">
     		<img src="/site_media/images/ebook/tab/newEbook.png" alt=""/><span id="lasted">{% trans "Mới Nhất" %}</span>
     	</a>
     </li>
-    <li class='tab'><a href="#tab-download-ebook"><img src="/site_media/images/ebook/tab/mostDowloaded.png" alt=""/><span id="most-downloaded">{% trans "Tải Nhiều" %}</span></a></li>
-    <li class='tab'><a href="#tab-hot-ebook"><img src="/site_media/images/ebook/tab/hotEbook.png" alt=""/><span id="featured">{% trans "Nổi Bật" %}</span></a></li>
-    <li class='tab all-ebook'><a class="all-ebook" href="#tab-all-ebook"><img src="/site_media/images/ebook/tab/allEbook.png" alt=""/><span id="all">{% trans "Tất cả" %}</span></a></li>
+    <li class='tab download-ebook'><a href="#tab-download-ebook"><img src="/site_media/images/ebook/tab/mostDowloaded.png" alt=""/><span id="most-downloaded">{% trans "Tải Nhiều" %}</span></a></li>
+    <li class='tab hot-ebook'><a href="#tab-hot-ebook"><img src="/site_media/images/ebook/tab/hotEbook.png" alt=""/><span id="featured">{% trans "Nổi Bật" %}</span></a></li>
   </ul>
   <div id="tab-content-header"></div>
   <div class="tab-content">

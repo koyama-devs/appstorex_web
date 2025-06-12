@@ -194,7 +194,7 @@ input, textarea, select {
 }
 #cboxContent{
 	position: fixed;
-    z-index: var(--z-modal);
+    z-index: 10000;
 }
 #item_name {
 	margin-top: 20px;
@@ -999,12 +999,6 @@ html, body, div, h1, h2, h3, h4, h5, h6, p, img, dl, dt, dd, ol, ul, li, table, 
 }
 
 .num-page-link a{
-	-moz-border-bottom-colors: none;
-    -moz-border-left-colors: none;
-    -moz-border-right-colors: none;
-    -moz-border-top-colors: none;
-     background: -moz-linear-gradient(center top , #FFFFFF, #EFEFEF) repeat scroll 0 0 #F6F6F6;
-   
     border-color: #999999 #AAAAAA #CCCCCC;
     border-image: initial;
     border-left: 1px solid #AAAAAA;
@@ -1021,7 +1015,7 @@ html, body, div, h1, h2, h3, h4, h5, h6, p, img, dl, dt, dd, ol, ul, li, table, 
     text-shadow: 0 0 0 transparent, 0 1px 0 white;
     padding: 1px 15px;
     border-radius: 3px;
-    
+    background: linear-gradient(to bottom, #ffffff, #efefef);
 }
 .num-page-link a:hover{
 	-moz-border-bottom-colors: none;
@@ -1051,6 +1045,26 @@ html, body, div, h1, h2, h3, h4, h5, h6, p, img, dl, dt, dd, ol, ul, li, table, 
 	text-align: center;
 }
 
+#feedback-common {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  background-color: rgb(0, 153, 204);
+  color: white;
+  position: fixed;
+  left: 0;
+  top: 400px;
+  z-index: 9999;
+  padding: 10px;
+  font-weight: bold;
+  font-family: sans-serif;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+
+a#btnfeedback-common span#feedback-common:hover {
+  background-color: #e53935 !important;
+}
+
 #btnfeedback-common img{
 	background-clip: padding-box;
     border-radius: 0 5px 5px 0;
@@ -1063,13 +1077,15 @@ a#btnfeedback-common img:hover{
 	width: 620px;
 	margin-left: 230px !important;
 }
-#footer{
-	background: #19191a;
-	height: 240px;
-	padding: 0 0 0 400px;
-	position: relative;
-	
-	
+
+/* #footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    background: #19191a;
+    height: 240px;
+    position: relative;
 }
 .footer-part{
 	float: left;
@@ -1084,12 +1100,12 @@ a#btnfeedback-common img:hover{
 .footer-part .imgRss{
 	position: absolute;
 	top: -62px;
-	left: 750px;
+	left: 920px;
 }
 .footer-part .imgContact{
 	position: absolute;
 	top: -69px;
-	left: 430px;
+	left: 580px;
 }
 #contact{
 	color: #fff;
@@ -1104,7 +1120,7 @@ a#btnfeedback-common img:hover{
 	margin: 0 5px 0 0;
 }
 #contact-info div{
-	padding: 2px 0 1px 30px;
+	padding: 2px 0 1px 15px;
 }
 #contact-info span{
 	padding: 4px 0 0 20px;
@@ -1117,9 +1133,9 @@ a#btnfeedback-common img:hover{
 	width: 220px;
 	heigt: 26px;
 	text-align: left;
-	padding-left: 30px;
+	padding-left: 10px;
 	color: #fff;
-	font-size: 12px;
+	font-size: 10px;
 	margin: 0 0 5px 0;
 }
 #service a:hover{
@@ -1134,7 +1150,118 @@ a#btnfeedback-common img:hover{
 	display: block;
 	width: 200px;
 	heigt: 26px;
+} */
+
+/* Footer chính */
+#footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    background: #19191a;
+    padding: 100px 0 30px 0; /* Thay height cố định bằng padding cho linh hoạt */
+    position: relative;
+    overflow: hidden; /* Ẩn phần tử tràn ra ngoài */
+    /* Không cần height cố định nữa */
 }
+
+/* Các phần trong footer */
+.footer-part {
+    position: relative; /* để chứa ảnh position absolute bên trong */
+    margin: 30px;
+    width: 220px;
+    height: 180px;
+    background: url('/site_media/images/bg/bgFooterPart.png') no-repeat;
+    background-position: 0 0;
+    transition: background-position 0.3s ease;
+    float: left; /* giữ float như bạn đã dùng */
+}
+
+/* Hover thay đổi background */
+.footer-part:hover {
+    background-position: 0 -180px;
+}
+
+/* Ảnh trong footer - vị trí tuyệt đối, nằm trong footer-part */
+.footer-part .imgRss {
+    position: absolute;
+    top: -92px;
+    left: 20px;
+}
+
+.footer-part .imgContact {
+    position: absolute;
+    top: -99px;
+    left: 0px; /* Căn chỉnh lại vị trí ảnh contact */
+}
+
+/* Căn chỉnh text và icon */
+#contact {
+    color: #fff;
+    font-size: 12px;
+}
+
+/* Khối chứa các thông tin, cách margin để căn chỉnh */
+#service, #contact-info {
+    margin-top: 105px;
+    text-align: left;
+}
+
+/* Icon bên trái text trong contact info */
+#contact-info img {
+    float: left;
+    margin: 0 5px 0 0;
+}
+
+/* Dòng info trong contact */
+#contact-info div {
+    padding: 2px 0 1px 15px;
+}
+
+/* Text bên phải icon */
+#contact-info span {
+    padding: 4px 0 0 20px;
+    display: block;
+    width: 200px;
+}
+
+/* Link RSS service */
+#service a {
+    display: block;
+    width: 220px;
+    text-align: left;
+    padding-left: 10px;
+    color: #fff;
+    font-size: 10px;
+    margin: 0 0 5px 0;
+    text-decoration: none; /* thêm cho gọn */
+    transition: color 0.3s ease;
+}
+
+#service a:hover {
+    color: #ffa347;
+}
+
+/* Icon trong RSS links */
+#service img {
+    float: left;
+    margin: 0 5px 0 0;
+}
+
+/* Text trong RSS links */
+#service a span {
+    padding: 4px 0 0 20px;
+    display: block;
+    width: 200px;
+}
+
+/* Clear float cho footer để footer tính đúng chiều cao */
+#footer::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
 ul.tags{
 	margin: 25px 0 0 0;
 }

@@ -250,7 +250,7 @@ class FeedbackForm(forms.Form):
     content = forms.CharField(
         label=_("Nội dung"), widget=forms.Textarea(attrs={"row": 48})
     )
-    captcha = CaptchaField()
+    captcha = CaptchaField(label=_("Captcha"))
 
 
 class LangugeForm(forms.Form):
@@ -258,4 +258,4 @@ class LangugeForm(forms.Form):
 
 
 class CaptchaForm(forms.Form):
-    captcha = CaptchaField()
+    captcha = CaptchaField(label=_("Captcha"))
