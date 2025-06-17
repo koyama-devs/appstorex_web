@@ -1,7 +1,7 @@
 from django.http import  Http404, HttpResponseRedirect, HttpResponse
 from django.contrib.auth import logout, authenticate, login
 from django.contrib.auth.models import User
-from django.shortcuts import render, get_object_or_404
+from django.shortcuts import render, get_object_or_404, redirect
 from django.template import RequestContext
 from django.template.loader import render_to_string
 from appstorex.form import *
@@ -116,6 +116,7 @@ def register_page(request):
     return render(request, 'registration/register.html', variables)
  
 @never_cache
+@login_required
 def account_page(request):
     formCaptcha = CaptchaForm()
     if request.method == 'POST':
@@ -308,6 +309,7 @@ def _send_add_point_email(request, email, content):
     send_mail(subject, message, PDsettings.DEFAULT_FROM_EMAIL, [PDsettings.ADMIN_EMAIL])
     
 @never_cache
+@login_required
 def get_rating_store_by_user(request):
     
     formCaptcha = CaptchaForm()
@@ -397,7 +399,8 @@ def get_the_same_apps(request, app):
         same_app_list = App.objects.filter(q)[:4]
         return same_app_list
 
-@never_cache   
+@never_cache 
+@login_required  
 def get_favorite_store_by_user(request):
     
     formCaptcha = CaptchaForm()
@@ -2295,3 +2298,12 @@ def get_user_like_comic(request):
             
         variables = {'user_like': user_like, }
         return render(request, 'comic/user/like_user.html', variables)
+
+def get_logout_after_message(request):
+    """
+    This view is used to display a message after the user logs out.
+    It can be used to inform the user that they have successfully logged out.
+    """
+    message = _("Please log in again to continue or <a href='/apps/?m_id=m-apps' style='color: #0D47A1; text-decoration: underline; font-weight: bold;'>return to the application page</a>.")
+
+    return render(request, 'common/logout_after_message.html', {'message': message})

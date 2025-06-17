@@ -160,4 +160,5 @@ urlpatterns = [
         check_to_download_comic,
         name="check_to_download_comic",
     ),
+    path('get_logout_after_message/', get_logout_after_message, name='get_logout_after_message'),
 ]

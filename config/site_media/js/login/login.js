@@ -118,8 +118,7 @@
 					//load lai menu
 					$.ajax({
 						url: '/get_menu/',
-						type: 'post',
-						data: 'csrfmiddlewaretoken=' + $('input[name=csrfmiddlewaretoken]').val(),
+						type: 'get',
 						success: function(data) {
 							$("#nav").html(data);
 						}
@@ -132,35 +131,108 @@
 		return false;
 	}
 	   
-	function logout() {
-		$.ajax({
-			url: '/logout/',
-			success: function(data) {
-				$('.welcomeUser').html(data);
-				$("#like-user").html("");
+	// function logout() {
+	// 	$.ajax({
+	// 		url: '/logout/',
+	// 		success: function(data) {
+	// 			$('.welcomeUser').html(data);
+	// 			$("#like-user").html("");
 				
-				//load lai menu
-					$.ajax({
-						url: '/get_menu/',
-						type: 'post',
-						data: 'csrfmiddlewaretoken=' + $('input[name=csrfmiddlewaretoken]').val(),
-						success: function(data) {
-							$("#nav").html(data);
-						}
-					});
+	// 			//load lai menu
+	// 				$.ajax({
+	// 					url: '/get_menu/',
+	// 					type: 'post',
+	// 					data: 'csrfmiddlewaretoken=' + $('input[name=csrfmiddlewaretoken]').val(),
+	// 					success: function(data) {
+	// 						$("#nav").html(data);
+	// 					}
+	// 				});
 					
-				//load lai point-user neu dang o trang detail
-					$.ajax({
-						url: '/get_user_point/',
-						type: 'post',
-						data: 'csrfmiddlewaretoken=' + $('input[name=csrfmiddlewaretoken]').val(),
-						success: function(data) {
-							$("#user-point").html(data);
-						}
-					});
-			}
-		});
-	}
+	// 			//load lai point-user neu dang o trang detail
+	// 				$.ajax({
+	// 					url: '/get_user_point/',
+	// 					type: 'post',
+	// 					data: 'csrfmiddlewaretoken=' + $('input[name=csrfmiddlewaretoken]').val(),
+	// 					success: function(data) {
+	// 						$("#user-point").html(data);
+	// 					}
+	// 				});
+	// 		}
+	// 	});
+	// }
+function logout() {
+    console.log("Logging out...");
+    $.ajax({
+        url: '/logout/',
+        success: function(data) {
+            console.log("Logged out successfully");
+            $('.welcomeUser').html(data);
+            $("#like-user").html("");
+
+            // menu
+            $.ajax({
+                url: '/get_menu/',
+                type: 'get',
+                cache: false,
+                success: function(data) {
+                    console.log("Menu updated");
+                    $("#nav").html(data);
+                }
+            });
+
+            // point
+            $.ajax({
+                url: '/get_user_point/',
+                type: 'get',
+                cache: false,
+                success: function(data) {
+                    console.log("User point updated");
+                    $("#user-point").html(data);
+                }
+            });
+
+            const loginRequiredPaths = [
+                '/get_rating_store_by_user/',
+                '/get_favorite_store_by_user/',
+                '/account/',
+                '/submit/',
+            ];
+			console.log(window.location.pathname);
+            if (loginRequiredPaths.includes(window.location.pathname)) {
+
+                console.log("Current path requires login, showing notification...");
+
+                // const messageHtml = `
+                //     <div style="padding: 20px; font-size: 18px; border: 1px solid #2196F3; background-color: #E3F2FD; color: #0D47A1;">
+                //         Vui lòng đăng nhập lại để tiếp tục hoặc 
+                //         <a href="/apps/?m_id=m-apps" style="color: #0D47A1; text-decoration: underline; font-weight: bold;">quay về trang app</a>.
+                //     </div>
+                // `;
+                // $('#content').html(messageHtml);
+				$.ajax({
+					url: '/get_logout_after_message/',
+					type: 'get',
+					success: function(data) {
+						$('#content').html(data);
+					},
+					error: function(xhr, status, error) {
+						console.error("Failed to load login message", error);
+					}
+				});
+
+            } else {
+                console.log("Current path does not require login, no update to #content.");
+            }
+        },
+        error: function(xhr, status, error) {
+            console.error("Logout failed", error);
+        }
+    });
+}
+
+
+
+
 	
 	
 	

@@ -7,6 +7,7 @@
 	padding-left: 8px;
 	width: 500px;
 	margin-left: 350px;
+	position: relative;
  }
  #detail_ebook .etabs{
 	border: none;
@@ -38,7 +39,17 @@
 }
 .tab { 
 	width:120px; height: 80px;display: inline-block;*display:inline;margin-left: 0; }
-.tab a {display: block; outline: none; width:120px; height: 80px;}
+.tab a {
+	display: flex;
+    /* outline: none; */
+    width: 120px;
+    /* height: 80px; */
+    color: white;
+    top: 30px;
+    position: absolute;
+    left: auto;
+    justify-content: center;
+}
 .tab a:hover { text-decoration: underline; }
 .tab.app.active, .tab.app.active a:hover{ 
 	background: url('/site_media/images/bg/bgBtnTabStore.png') -8px -173px no-repeat;

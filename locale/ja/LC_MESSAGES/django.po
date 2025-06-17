@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-11 16:23+0900\n"
+"POT-Creation-Date: 2025-06-12 16:53+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -140,6 +140,13 @@ msgstr "キャプチャ"
 #: .\appstorex\form.py:257
 msgid "Ngôn ngữ"
 msgstr "言語"
+
+#: .\appstorex\views.py:2307
+msgid ""
+"Please log in again to continue or <a href='/apps/?m_id=m-apps' "
+"style='color: #0D47A1; text-decoration: underline; font-weight: "
+"bold;'>return to the application page</a>."
+msgstr "続行するには再度ログインしてください、または<a href='/apps/?m_id=m-apps' style='color: #0D47A1; text-decoration: underline; font-weight: bold;'>アプリケーションページに戻ります</a>。"
 
 #: .\templates\admin\base_site.html:4
 msgid "PDApp9 site admin"
@@ -352,16 +359,22 @@ msgstr "注目"
 
 #: .\templates\app\tab\tab_search.html:4 .\templates\common\menu\menu.html:6
 #: .\templates\common\submit.html:30
+#: .\templates\common\user\favorite_store.html:20
+#: .\templates\common\user\rating_store.html:20
 msgid "Ứng dụng"
 msgstr "アプリ"
 
 #: .\templates\app\tab\tab_search.html:5 .\templates\common\menu\menu.html:12
 #: .\templates\common\submit.html:31
+#: .\templates\common\user\favorite_store.html:21
+#: .\templates\common\user\rating_store.html:21
 msgid "Sách điện tử"
 msgstr "電子書籍"
 
 #: .\templates\app\tab\tab_search.html:6 .\templates\common\menu\menu.html:18
 #: .\templates\common\submit.html:32
+#: .\templates\common\user\favorite_store.html:22
+#: .\templates\common\user\rating_store.html:22
 msgid "Truyện tranh"
 msgstr "漫画"
 
@@ -477,22 +490,6 @@ msgstr "電子書籍"
 msgid "TRUYỆN TRANH"
 msgstr "漫画"
 
-#: .\templates\common\login_form.html:3
-msgid "Your usename and password didn't match. Please try again."
-msgstr "ユーザー名またはパスワードが間違っています。もう一度お試しください。"
-
-#: .\templates\common\login_form.html:8
-msgid "Username:"
-msgstr "ユーザー名："
-
-#: .\templates\common\login_form.html:12
-msgid "Password:"
-msgstr "パスワード："
-
-#: .\templates\common\login_form.html:15
-msgid "Forgot password"
-msgstr "パスワードをお忘れですか"
-
 #: .\templates\common\menu\menu.html:26 .\templates\common\submit.html:3
 #: .\templates\common\submit.html:4
 msgid "Đăng lên"
@@ -528,6 +525,18 @@ msgstr "プリペイドカード番号："
 msgid "PDApp9 sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
 msgstr "PDApp9はできるだけ早くポイントを更新します。ありがとうございます！"
 
+#: .\templates\common\user\favorite_store.html:3
+#: .\templates\common\user\favorite_store.html:4
+#: .\templates\common\welcomeUser.html:17
+msgid "Ứng dụng yêu thích"
+msgstr "お気に入りアプリ"
+
+#: .\templates\common\user\rating_store.html:3
+#: .\templates\common\user\rating_store.html:4
+#: .\templates\common\welcomeUser.html:16
+msgid "Ứng dụng đã đánh giá"
+msgstr "評価済みアプリ"
+
 #: .\templates\common\user\user_point.html:5
 msgid "Tải miễn phí"
 msgstr "無料ダウンロード"
@@ -545,14 +554,6 @@ msgstr "アカウント情報"
 #: .\templates\common\welcomeUser.html:15
 msgid "Nạp điểm"
 msgstr "ポイントチャージ"
-
-#: .\templates\common\welcomeUser.html:16
-msgid "Ứng dụng đã đánh giá"
-msgstr "評価済みアプリ"
-
-#: .\templates\common\welcomeUser.html:17
-msgid "Ứng dụng yêu thích"
-msgstr "お気に入りアプリ"
 
 #: .\templates\common\welcomeUser.html:18
 msgid "Đăng xuất"
@@ -689,3 +690,16 @@ msgstr "現在、ログインするか"
 #: .\templates\registration\register_success.html:7
 msgid " go back to the home page"
 msgstr "ホームページに戻ることができます。"
+
+#~ msgid "Your usename and password didn't match. Please try again."
+#~ msgstr ""
+#~ "ユーザー名またはパスワードが間違っています。もう一度お試しください。"
+
+#~ msgid "Username:"
+#~ msgstr "ユーザー名："
+
+#~ msgid "Password:"
+#~ msgstr "パスワード："
+
+#~ msgid "Forgot password"
+#~ msgstr "パスワードをお忘れですか"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PDApp9 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-11 16:23+0900\n"
+"POT-Creation-Date: 2025-06-12 16:54+0900\n"
 "PO-Revision-Date: 2025-06-06 12:00+0900\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Vietnamese <vi@li.org>\n"
@@ -169,6 +169,13 @@ msgstr "Captcha"
 #: .\appstorex\form.py:257
 msgid "Ngôn ngữ"
 msgstr "Ngôn ngữ"
+
+#: .\appstorex\views.py:2307
+msgid ""
+"Please log in again to continue or <a href='/apps/?m_id=m-apps' "
+"style='color: #0D47A1; text-decoration: underline; font-weight: "
+"bold;'>return to the application page</a>."
+msgstr "Vui lòng đăng nhập lại để tiếp tục hoặc <a href='/apps/?m-id=m-apps' style='color: #0D47A1; text-decoration: underline; font-weight: bold;'>quay về trang ứng dụng</a>."
 
 #: .\templates\admin\base_site.html:4
 msgid "PDApp9 site admin"
@@ -380,16 +387,22 @@ msgstr "Nổi Bật"
 
 #: .\templates\app\tab\tab_search.html:4 .\templates\common\menu\menu.html:6
 #: .\templates\common\submit.html:30
+#: .\templates\common\user\favorite_store.html:20
+#: .\templates\common\user\rating_store.html:20
 msgid "Ứng dụng"
 msgstr "Ứng dụng"
 
 #: .\templates\app\tab\tab_search.html:5 .\templates\common\menu\menu.html:12
 #: .\templates\common\submit.html:31
+#: .\templates\common\user\favorite_store.html:21
+#: .\templates\common\user\rating_store.html:21
 msgid "Sách điện tử"
 msgstr "Sách điện tử"
 
 #: .\templates\app\tab\tab_search.html:6 .\templates\common\menu\menu.html:18
 #: .\templates\common\submit.html:32
+#: .\templates\common\user\favorite_store.html:22
+#: .\templates\common\user\rating_store.html:22
 msgid "Truyện tranh"
 msgstr "Truyện tranh"
 
@@ -505,22 +518,6 @@ msgstr "SÁCH ĐIỆN TỬ"
 msgid "TRUYỆN TRANH"
 msgstr "TRUYỆN TRANH"
 
-#: .\templates\common\login_form.html:3
-msgid "Your usename and password didn't match. Please try again."
-msgstr "Tên đăng nhập hoặc mật khẩu không đúng. Vui lòng thử lại."
-
-#: .\templates\common\login_form.html:8
-msgid "Username:"
-msgstr "Tên đăng nhập:"
-
-#: .\templates\common\login_form.html:12
-msgid "Password:"
-msgstr "Mật khẩu:"
-
-#: .\templates\common\login_form.html:15
-msgid "Forgot password"
-msgstr "Quên mật khẩu"
-
 #: .\templates\common\menu\menu.html:26 .\templates\common\submit.html:3
 #: .\templates\common\submit.html:4
 msgid "Đăng lên"
@@ -558,6 +555,18 @@ msgstr "Mã số thẻ cào:"
 msgid "PDApp9 sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
 msgstr "PDApp9 sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
 
+#: .\templates\common\user\favorite_store.html:3
+#: .\templates\common\user\favorite_store.html:4
+#: .\templates\common\welcomeUser.html:17
+msgid "Ứng dụng yêu thích"
+msgstr "Ứng dụng yêu thích"
+
+#: .\templates\common\user\rating_store.html:3
+#: .\templates\common\user\rating_store.html:4
+#: .\templates\common\welcomeUser.html:16
+msgid "Ứng dụng đã đánh giá"
+msgstr "Ứng dụng đã đánh giá"
+
 #: .\templates\common\user\user_point.html:5
 msgid "Tải miễn phí"
 msgstr "Tải miễn phí"
@@ -575,14 +584,6 @@ msgstr "Thông tin tài khoản"
 #: .\templates\common\welcomeUser.html:15
 msgid "Nạp điểm"
 msgstr "Nạp điểm"
-
-#: .\templates\common\welcomeUser.html:16
-msgid "Ứng dụng đã đánh giá"
-msgstr "Ứng dụng đã đánh giá"
-
-#: .\templates\common\welcomeUser.html:17
-msgid "Ứng dụng yêu thích"
-msgstr "Ứng dụng yêu thích"
 
 #: .\templates\common\welcomeUser.html:18
 msgid "Đăng xuất"
@@ -725,5 +726,22 @@ msgstr "quay lại trang chủ"
 
 #, fuzzy
 #~| msgid "or"
+#~ msgid "rb"
+#~ msgstr "hoặc"
+
+#, fuzzy
+#~| msgid "or"
 #~ msgid "r"
 #~ msgstr "hoặc"
+
+#~ msgid "Your usename and password didn't match. Please try again."
+#~ msgstr "Tên đăng nhập hoặc mật khẩu không đúng. Vui lòng thử lại."
+
+#~ msgid "Username:"
+#~ msgstr "Tên đăng nhập:"
+
+#~ msgid "Password:"
+#~ msgstr "Mật khẩu:"
+
+#~ msgid "Forgot password"
+#~ msgstr "Quên mật khẩu"

@@ -1059,6 +1059,7 @@ html, body, div, h1, h2, h3, h4, h5, h6, p, img, dl, dt, dd, ol, ul, li, table, 
   font-family: sans-serif;
   transition: background-color 0.3s ease;
   cursor: pointer;
+  letter-spacing: 5px;
 }
 
 a#btnfeedback-common span#feedback-common:hover {
@@ -1174,7 +1175,7 @@ a#btnfeedback-common img:hover{
     background: url('/site_media/images/bg/bgFooterPart.png') no-repeat;
     background-position: 0 0;
     transition: background-position 0.3s ease;
-    float: left; /* giữ float như bạn đã dùng */
+    float: left; 
 }
 
 /* Hover thay đổi background */

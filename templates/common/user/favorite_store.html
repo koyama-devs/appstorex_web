@@ -1,7 +1,7 @@
 {% extends "ebook/ebook_base.html" %}
 {% load i18n %}
-{% block title %}Ứng dụng yêu thích{% endblock %}
-{% block head %}{% endblock %}
+{% block title %}{% trans "Ứng dụng yêu thích" %}{% endblock %}
+{% block head %}{% trans "Ứng dụng yêu thích" %}{% endblock %}
 {% block external %}
 	<link rel="stylesheet" href="/site_media/css/ebook/tab/tab_store.css" type="text/css"/>
     <link rel="stylesheet" href="/site_media/css/app/app_list/app_list.css" type="text/css"/>
@@ -17,9 +17,9 @@
 {% block content %}
 	<div id="tab-container" class="tab-container">
 	  <ul class='etabs'>
-	    <li class='tab app' ><a href="#tab-favorite-apps"></a></li>
-	    <li class='tab ebook' ><a href="#tab-favorite-ebooks"></a></li>
-	    <li class='tab comic' ><a href="#tab-favorite-comics"></a></li>
+	    <li class='tab app' ><a href="#tab-favorite-apps">{% trans "Ứng dụng" %}</a></li>
+	    <li class='tab ebook' ><a href="#tab-favorite-ebooks">{% trans "Sách điện tử" %}</a></li>
+	    <li class='tab comic' ><a href="#tab-favorite-comics">{% trans "Truyện tranh" %}</a></li>
 	  </ul>
 	  <div id="tabContent">
 	  	<div id="tab-favorite-apps" class="tabItem">
