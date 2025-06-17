@@ -209,16 +209,21 @@ function logout() {
                 //     </div>
                 // `;
                 // $('#content').html(messageHtml);
-				$.ajax({
-					url: '/get_logout_after_message/',
-					type: 'get',
-					success: function(data) {
-						$('#content').html(data);
-					},
-					error: function(xhr, status, error) {
-						console.error("Failed to load login message", error);
-					}
-				});
+				try {
+					$.ajax({
+						url: '/get_logout_after_message/',
+						type: 'get',
+						success: function(data) {
+							$('#content').html(data);
+							console.error("Call get_logout_after_message");
+						},
+						error: function(xhr, status, error) {
+							console.error("Failed to load login message", error);
+						}
+					});
+				} catch (err) {
+					console.error("Exception in AJAX call:", err);
+				}
 
             } else {
                 console.log("Current path does not require login, no update to #content.");

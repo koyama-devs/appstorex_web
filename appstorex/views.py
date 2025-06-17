@@ -2299,11 +2299,12 @@ def get_user_like_comic(request):
         variables = {'user_like': user_like, }
         return render(request, 'comic/user/like_user.html', variables)
 
+@never_cache
 def get_logout_after_message(request):
     """
     This view is used to display a message after the user logs out.
     It can be used to inform the user that they have successfully logged out.
     """
-    message = _("Please log in again to continue or <a href='/apps/?m_id=m-apps' style='color: #0D47A1; text-decoration: underline; font-weight: bold;'>return to the application page</a>.")
+    message = _("Please log in again to continue or <a href='/apps/?m_id=m-apps' style='color: #9ecdf2; text-decoration: underline; font-weight: bold;'>return to the application page</a>.")
 
     return render(request, 'common/logout_after_message.html', {'message': message})
