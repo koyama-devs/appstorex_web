@@ -252,21 +252,23 @@ def search_page(request):
     
     return render(request, 'common/search.html', variables)
     
-@never_cache
 def addFeedbackCommon(request):
     if request.method == 'POST':
-        
         captchaForm = CaptchaForm(request.POST)
 
         if captchaForm.is_valid():
             feedbackForm = FeedbackForm(request.POST)
+            
+            # Kiểm tra user đăng nhập hay không
+            user = request.user if request.user.is_authenticated else None
+            
             feedbackCommon = FeedbackCommon(
-                    user = request.user,
-                    name = feedbackForm.data['name'],
-                    email = feedbackForm.data['email'],
-                    content = feedbackForm.data['content'],
-                    isProccessed = False
-                    )
+                user=user,
+                name=feedbackForm.data.get('name', ''),
+                email=feedbackForm.data.get('email', ''),
+                content=feedbackForm.data.get('content', ''),
+                isProccessed=False
+            )
             
             try:
                 feedbackCommon.send()

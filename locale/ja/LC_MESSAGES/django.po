@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-18 15:01+0900\n"
+"POT-Creation-Date: 2025-06-18 16:13+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -143,7 +143,7 @@ msgstr "キャプチャ"
 msgid "Ngôn ngữ"
 msgstr "言語"
 
-#: .\appstorex\views.py:2308
+#: .\appstorex\views.py:2310
 #, fuzzy
 #| msgid ""
 #| "Please log in again to continue or <a href='/apps/?m_id=m-apps' "
@@ -159,8 +159,8 @@ msgstr ""
 "ケーションページに戻ります</a>。"
 
 #: .\templates\admin\base_site.html:4 .\templates\admin\base_site.html:7
-msgid "App Store X Admin Portal"
-msgstr "App Store X 管理ポータル"
+msgid "AppStoreX Admin Portal"
+msgstr "AppStoreXの管理ポータル"
 
 #: .\templates\app\app.html:18 .\templates\app\app.html:49
 #: .\templates\comic\comic.html:19 .\templates\comic\comic.html:52
@@ -461,8 +461,8 @@ msgstr "閉じる"
 #: .\templates\common\feedback\feedbackbox.html:14
 #, fuzzy
 #| msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của PDApp9"
-msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của App Store X"
-msgstr "あなたの意見はPDApp9のメールボックスに送信されます"
+msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của AppStoreX"
+msgstr "あなたの意見はAppStoreXのメールボックスに送信されます"
 
 #: .\templates\common\feedback\feedbackbox.html:17
 msgid "Tên:"
@@ -485,8 +485,8 @@ msgstr "すべての項目を入力してください。"
 #: .\templates\common\feedback\feedbackbox.html:34
 #, fuzzy
 #| msgid "Cảm ơn đã đóng góp ý kiến, PDApp9 sẽ trả lời bạn sớm nhất!"
-msgid "Cảm ơn đã đóng góp ý kiến, App Store X sẽ trả lời bạn sớm nhất!"
-msgstr "ご意見ありがとうございます。PDApp9はできるだけ早く返信します！"
+msgid "Cảm ơn đã đóng góp ý kiến, AppStoreX sẽ trả lời bạn sớm nhất!"
+msgstr "ご意見ありがとうございます。AppStoreXはできるだけ早く返信します！"
 
 #: .\templates\common\feedback\feedbackbox.html:36
 #: .\templates\common\user\add_user_point_box.html:30
@@ -501,8 +501,8 @@ msgstr "送信中..."
 #: .\templates\common\home.html:11
 #, fuzzy
 #| msgid "PDapp9 | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
-msgid "App Store X | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
-msgstr "PDapp9 | スマートフォン用アプリ、ゲーム、電子書籍、漫画のストア"
+msgid "AppStoreX | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
+msgstr "AppStoreX | スマートフォン用アプリ、ゲーム、電子書籍、漫画のストア"
 
 #: .\templates\common\home.html:52
 msgid "ỨNG DỤNG"
@@ -546,8 +546,8 @@ msgstr "プリペイドカード番号："
 #: .\templates\common\user\add_user_point_box.html:28
 #, fuzzy
 #| msgid "PDApp9 sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
-msgid "App Store X sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
-msgstr "PDApp9はできるだけ早くポイントを更新します。ありがとうございます！"
+msgid "AppStoreX sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
+msgstr "AppStoreXはできるだけ早くポイントを更新します。ありがとうございます！"
 
 #: .\templates\common\user\favorite_store.html:3
 #: .\templates\common\user\favorite_store.html:4

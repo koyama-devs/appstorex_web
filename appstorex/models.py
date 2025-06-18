@@ -273,12 +273,43 @@ class FeedbackApp(models.Model):
         )
 
 
+# class FeedbackCommon(models.Model):
+#     user = models.ForeignKey(User, on_delete=models.CASCADE)
+#     name = models.CharField(max_length=64)
+#     email = models.EmailField(max_length=64)
+#     content = models.TextField()
+#     isProccessed = models.BooleanField()
+
+#     def send(self):
+#         subject = "Thắc mắc - phản hồi chung"
+#         template = get_template("common/feedback/feedback_email_common.txt")
+#         context = {
+#             "name": self.name,
+#             "email": self.email,
+#             "content": self.content,
+#             "sender": self.user.username,
+#         }
+#         message = template.render(context)
+#         try:
+#             send_mail(
+#                 subject,
+#                 message,
+#                 PDsettings.DEFAULT_FROM_EMAIL,
+#                 [PDsettings.ADMIN_EMAIL],
+#                 fail_silently=False,  # QUAN TRỌNG để nhận lỗi
+#             )
+#         except BadHeaderError:
+#             print("⚠️ Header lỗi!")
+#         except SMTPException as e:
+#             print("⚠️ SMTP lỗi:", str(e))
+#         except Exception as e:
+#             print("⚠️ Lỗi khác:", str(e))
 class FeedbackCommon(models.Model):
-    user = models.ForeignKey(User, on_delete=models.CASCADE)
+    user = models.ForeignKey(User, null=True, blank=True, on_delete=models.SET_NULL)
     name = models.CharField(max_length=64)
     email = models.EmailField(max_length=64)
     content = models.TextField()
-    isProccessed = models.BooleanField()
+    isProccessed = models.BooleanField(default=False)
 
     def send(self):
         subject = "Thắc mắc - phản hồi chung"
@@ -287,7 +318,7 @@ class FeedbackCommon(models.Model):
             "name": self.name,
             "email": self.email,
             "content": self.content,
-            "sender": self.user.username,
+            "sender": self.user.username if self.user else "Khách",
         }
         message = template.render(context)
         try:
@@ -304,7 +335,6 @@ class FeedbackCommon(models.Model):
             print("⚠️ SMTP lỗi:", str(e))
         except Exception as e:
             print("⚠️ Lỗi khác:", str(e))
-
 
 class CategoryEbook(models.Model):
     name = models.CharField(max_length=200)

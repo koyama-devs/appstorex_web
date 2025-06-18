@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PDApp9 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-18 15:01+0900\n"
+"POT-Creation-Date: 2025-06-18 16:13+0900\n"
 "PO-Revision-Date: 2025-06-06 12:00+0900\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: English <en@li.org>\n"
@@ -172,7 +172,7 @@ msgstr "Captcha"
 msgid "Ngôn ngữ"
 msgstr "Language"
 
-#: .\appstorex\views.py:2308
+#: .\appstorex\views.py:2310
 #, fuzzy
 #| msgid ""
 #| "Please log in again to continue or <a href='/apps/?m_id=m-apps' "
@@ -188,8 +188,8 @@ msgstr ""
 "bold;'>return to the application page</a>."
 
 #: .\templates\admin\base_site.html:4 .\templates\admin\base_site.html:7
-msgid "App Store X Admin Portal"
-msgstr "App Store X Admin Portal"
+msgid "AppStoreX Admin Portal"
+msgstr "AppStoreX Admin Portal"
 
 #: .\templates\app\app.html:18 .\templates\app\app.html:49
 #: .\templates\comic\comic.html:19 .\templates\comic\comic.html:52
@@ -491,8 +491,8 @@ msgstr "Close"
 #: .\templates\common\feedback\feedbackbox.html:14
 #, fuzzy
 #| msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của PDApp9"
-msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của App Store X"
-msgstr "Your feedback will be sent to PDApp9's mailbox"
+msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của AppStoreX"
+msgstr "Your feedback will be sent to AppStoreX's mailbox"
 
 #: .\templates\common\feedback\feedbackbox.html:17
 msgid "Tên:"
@@ -515,8 +515,9 @@ msgstr "All fields are required."
 #: .\templates\common\feedback\feedbackbox.html:34
 #, fuzzy
 #| msgid "Cảm ơn đã đóng góp ý kiến, PDApp9 sẽ trả lời bạn sớm nhất!"
-msgid "Cảm ơn đã đóng góp ý kiến, App Store X sẽ trả lời bạn sớm nhất!"
-msgstr "Thank you for your feedback. PDApp9 will respond as soon as possible!"
+msgid "Cảm ơn đã đóng góp ý kiến, AppStoreX sẽ trả lời bạn sớm nhất!"
+msgstr ""
+"Thank you for your feedback. AppStoreX will respond as soon as possible!"
 
 #: .\templates\common\feedback\feedbackbox.html:36
 #: .\templates\common\user\add_user_point_box.html:30
@@ -531,8 +532,8 @@ msgstr "Sending..."
 #: .\templates\common\home.html:11
 #, fuzzy
 #| msgid "PDapp9 | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
-msgid "App Store X | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
-msgstr "PDapp9 | Store of Apps, Games, E-books, Comics for Smartphone"
+msgid "AppStoreX | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
+msgstr "AppStoreX | Store of Apps, Games, E-books, Comics for Smartphone"
 
 #: .\templates\common\home.html:52
 msgid "ỨNG DỤNG"
@@ -578,8 +579,8 @@ msgstr "Scratch card code:"
 #: .\templates\common\user\add_user_point_box.html:28
 #, fuzzy
 #| msgid "PDApp9 sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
-msgid "App Store X sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
-msgstr "PDApp9 will update your points as soon as possible, thank you!"
+msgid "AppStoreX sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
+msgstr "AppStoreX will update your points as soon as possible, thank you!"
 
 #: .\templates\common\user\favorite_store.html:3
 #: .\templates\common\user\favorite_store.html:4
