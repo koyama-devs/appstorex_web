@@ -1,4 +1,4 @@
-Chào Admin,
+﻿Chào Admin,
 Một thành viên đã gửi mã số thẻ cào sau để nạp thêm điểm vào tài khoản:
 ***
 {{ content }}
@@ -11,4 +11,4 @@ Vui lòng kiểm tra và cập nhật điểm cho tài khoản này theo thông 
 
 Thân chào!
 
--- Nhóm PDApp9  --
+-- Ban Quản trị AppStoreX --

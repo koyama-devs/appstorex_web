@@ -1,4 +1,4 @@
-Chào Admin,
+﻿Chào Admin,
 Một thành viên đã gửi ý kiến {% if comic %}về truyện tranh {{ comic.name }}{% endif %} với nội dung như sau:
 ***
 {{ content }}
@@ -13,4 +13,4 @@ Vui lòng xử lý và phản hồi sớm cho thành viên này với thông tin
 
 Thân chào!
 
--- Nhóm PDApp9 --
+-- Ban Quản trị AppStoreX --

@@ -1,5 +1,5 @@
-Chào Admin,
-Một người dùng đã gửi ý kiến về PDApp9 với nội dung như sau:
+﻿Chào Admin,
+Một người dùng đã gửi ý kiến về AppStoreX với nội dung như sau:
 ***
 {{ content }}
 ***
@@ -13,4 +13,4 @@ Vui lòng xử lý và phản hồi sớm cho người dùng với thông tin sa
 
 Thân chào!
 
--- Nhóm PDApp9 --
+-- Ban Quản trị AppStoreX --
