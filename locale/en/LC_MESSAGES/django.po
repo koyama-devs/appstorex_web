@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PDApp9 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-17 16:07+0900\n"
+"POT-Creation-Date: 2025-06-18 15:01+0900\n"
 "PO-Revision-Date: 2025-06-06 12:00+0900\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: English <en@li.org>\n"
@@ -51,7 +51,7 @@ msgstr "Password:"
 
 #: .\appstorex\form.py:40
 msgid "Tên đăng nhập chỉ chứa ký tự chữ cái hoặc dấu gạch dưới."
-msgstr ""
+msgstr "The username can only contain alphabetic characters or underscores."
 
 #: .\appstorex\form.py:46
 #, fuzzy
@@ -61,15 +61,15 @@ msgstr "Username:"
 
 #: .\appstorex\form.py:50
 msgid "Tên (*)"
-msgstr ""
+msgstr "Name (*)"
 
 #: .\appstorex\form.py:53 .\appstorex\form.py:135 .\appstorex\form.py:193
 msgid "Link tải (*)"
-msgstr ""
+msgstr "Download Link (*)"
 
 #: .\appstorex\form.py:57 .\appstorex\form.py:139 .\appstorex\form.py:197
 msgid "Thẻ"
-msgstr ""
+msgstr "Tag"
 
 #: .\appstorex\form.py:61
 #, fuzzy
@@ -130,7 +130,7 @@ msgstr "Comments"
 
 #: .\appstorex\form.py:128 .\appstorex\form.py:186
 msgid "Tựa đề (*)"
-msgstr ""
+msgstr "Title (*)"
 
 #: .\appstorex\form.py:131 .\appstorex\form.py:189
 #, fuzzy
@@ -140,19 +140,19 @@ msgstr "By the same author"
 
 #: .\appstorex\form.py:142 .\appstorex\form.py:200
 msgid "Ngày xuất bản (dd/mm/yyyy)"
-msgstr ""
+msgstr "Publication date"
 
 #: .\appstorex\form.py:147 .\appstorex\form.py:205
 msgid "Tập (*)"
-msgstr ""
+msgstr "Episode (*)"
 
 #: .\appstorex\form.py:156 .\appstorex\form.py:214
 msgid "Tóm tắt"
-msgstr ""
+msgstr "Summary"
 
 #: .\appstorex\form.py:242
 msgid "Enter a keyword to search for"
-msgstr ""
+msgstr "Enter a keyword to search for"
 
 #: .\appstorex\form.py:248
 #, fuzzy
@@ -187,13 +187,9 @@ msgstr ""
 "style='color: #0D47A1; text-decoration: underline; font-weight: "
 "bold;'>return to the application page</a>."
 
-#: .\templates\admin\base_site.html:4
-msgid "PDApp9 site admin"
-msgstr "PDApp9 site admin"
-
-#: .\templates\admin\base_site.html:7
-msgid "PDApp9 Administration"
-msgstr "PDApp9 Administration"
+#: .\templates\admin\base_site.html:4 .\templates\admin\base_site.html:7
+msgid "App Store X Admin Portal"
+msgstr "App Store X Admin Portal"
 
 #: .\templates\app\app.html:18 .\templates\app\app.html:49
 #: .\templates\comic\comic.html:19 .\templates\comic\comic.html:52
@@ -202,20 +198,20 @@ msgstr "PDApp9 Administration"
 msgid "Miễn phí"
 msgstr "Free"
 
-#: .\templates\app\app_base.html:35 .\templates\comic\comic_base.html:36
-#: .\templates\ebook\ebook_base.html:36
+#: .\templates\app\app_base.html:39 .\templates\comic\comic_base.html:39
+#: .\templates\ebook\ebook_base.html:39
 msgid "Feedback"
 msgstr "Feedback"
 
-#: .\templates\app\app_base.html:72
+#: .\templates\app\app_base.html:76
 msgid "Ứng dụng mới nhất"
 msgstr "Latest apps"
 
-#: .\templates\app\app_base.html:73
+#: .\templates\app\app_base.html:77
 msgid "Ứng dụng nổi bật"
 msgstr "Featured apps"
 
-#: .\templates\app\app_base.html:74
+#: .\templates\app\app_base.html:78
 msgid "Ứng dụng tải nhiều"
 msgstr "Most downloaded apps"
 
@@ -224,6 +220,13 @@ msgstr "Most downloaded apps"
 #: .\templates\ebook\tag_ebook.html:45
 msgid "Không tìm thấy ứng dụng nào!"
 msgstr "No apps found!"
+
+#: .\templates\app\app_page.html:3 .\templates\app\tab\tab_search.html:4
+#: .\templates\common\menu\menu.html:6 .\templates\common\submit.html:30
+#: .\templates\common\user\favorite_store.html:20
+#: .\templates\common\user\rating_store.html:20
+msgid "Ứng dụng"
+msgstr "Applications"
 
 #: .\templates\app\app_save_form.html:5
 msgid "Đăng"
@@ -396,13 +399,6 @@ msgstr "Most Downloaded"
 msgid "Nổi Bật"
 msgstr "Featured"
 
-#: .\templates\app\tab\tab_search.html:4 .\templates\common\menu\menu.html:6
-#: .\templates\common\submit.html:30
-#: .\templates\common\user\favorite_store.html:20
-#: .\templates\common\user\rating_store.html:20
-msgid "Ứng dụng"
-msgstr "Applications"
-
 #: .\templates\app\tab\tab_search.html:5 .\templates\common\menu\menu.html:12
 #: .\templates\common\submit.html:31
 #: .\templates\common\user\favorite_store.html:21
@@ -416,6 +412,14 @@ msgstr "E-books"
 #: .\templates\common\user\rating_store.html:22
 msgid "Truyện tranh"
 msgstr "Comics"
+
+#: .\templates\app\tag_app_page.html:3
+msgid "Tag: "
+msgstr "Tag: "
+
+#: .\templates\app\tag_app_page.html:4
+msgid "Các ứng dụng cho thẻ: "
+msgstr "Applications for the tag: "
 
 #: .\templates\app\topPage.html:81 .\templates\comic\topPage.html:80
 #: .\templates\ebook\topPage.html:80 .\templates\registration\login.html:20
@@ -433,15 +437,15 @@ msgstr "Login successful..."
 msgid "Đăng nhập"
 msgstr "Login"
 
-#: .\templates\comic\comic_base.html:69
+#: .\templates\comic\comic_base.html:72
 msgid "Truyện tranh mới nhất"
 msgstr "Latest comics"
 
-#: .\templates\comic\comic_base.html:70
+#: .\templates\comic\comic_base.html:73
 msgid "Truyện tranh nổi bật"
 msgstr "Featured comics"
 
-#: .\templates\comic\comic_base.html:71
+#: .\templates\comic\comic_base.html:74
 msgid "Truyện tranh tải nhiều"
 msgstr "Most downloaded comics"
 
@@ -485,7 +489,9 @@ msgid "close"
 msgstr "Close"
 
 #: .\templates\common\feedback\feedbackbox.html:14
-msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của PDApp9"
+#, fuzzy
+#| msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của PDApp9"
+msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của App Store X"
 msgstr "Your feedback will be sent to PDApp9's mailbox"
 
 #: .\templates\common\feedback\feedbackbox.html:17
@@ -507,7 +513,9 @@ msgid "Phải điền tất cả các trường."
 msgstr "All fields are required."
 
 #: .\templates\common\feedback\feedbackbox.html:34
-msgid "Cảm ơn đã đóng góp ý kiến, PDApp9 sẽ trả lời bạn sớm nhất!"
+#, fuzzy
+#| msgid "Cảm ơn đã đóng góp ý kiến, PDApp9 sẽ trả lời bạn sớm nhất!"
+msgid "Cảm ơn đã đóng góp ý kiến, App Store X sẽ trả lời bạn sớm nhất!"
 msgstr "Thank you for your feedback. PDApp9 will respond as soon as possible!"
 
 #: .\templates\common\feedback\feedbackbox.html:36
@@ -521,7 +529,9 @@ msgid "Đang gửi..."
 msgstr "Sending..."
 
 #: .\templates\common\home.html:11
-msgid "PDapp9 | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
+#, fuzzy
+#| msgid "PDapp9 | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
+msgid "App Store X | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
 msgstr "PDapp9 | Store of Apps, Games, E-books, Comics for Smartphone"
 
 #: .\templates\common\home.html:52
@@ -566,7 +576,9 @@ msgid "Mã số thẻ cào:"
 msgstr "Scratch card code:"
 
 #: .\templates\common\user\add_user_point_box.html:28
-msgid "PDApp9 sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
+#, fuzzy
+#| msgid "PDApp9 sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
+msgid "App Store X sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
 msgstr "PDApp9 will update your points as soon as possible, thank you!"
 
 #: .\templates\common\user\favorite_store.html:3
@@ -590,8 +602,8 @@ msgid "Chào "
 msgstr "Hello "
 
 #: .\templates\common\welcomeUser.html:14
+#: .\templates\registration\account.html:3
 #: .\templates\registration\account.html:4
-#: .\templates\registration\account.html:5
 msgid "Thông tin tài khoản"
 msgstr "Account information"
 
@@ -603,15 +615,15 @@ msgstr "Add points"
 msgid "Đăng xuất"
 msgstr "Logout"
 
-#: .\templates\ebook\ebook_base.html:69
+#: .\templates\ebook\ebook_base.html:72
 msgid "Sách mới nhất"
 msgstr "Newest books"
 
-#: .\templates\ebook\ebook_base.html:70
+#: .\templates\ebook\ebook_base.html:73
 msgid "Sách nổi bật"
 msgstr "Featured books"
 
-#: .\templates\ebook\ebook_base.html:71
+#: .\templates\ebook\ebook_base.html:74
 msgid "Sách tải nhiều"
 msgstr "Most downloaded books"
 
@@ -631,11 +643,11 @@ msgstr ""
 msgid "No ebooks found."
 msgstr "No ebooks found."
 
-#: .\templates\registration\account.html:10
+#: .\templates\registration\account.html:9
 msgid "Đổi mật khẩu"
 msgstr "Change password"
 
-#: .\templates\registration\account.html:11
+#: .\templates\registration\account.html:10
 msgid "Cập nhật"
 msgstr "Update"
 
@@ -737,6 +749,12 @@ msgstr "Now you can either login"
 #: .\templates\registration\register_success.html:7
 msgid " go back to the home page"
 msgstr "go back to the home page"
+
+#~ msgid "PDApp9 site admin"
+#~ msgstr "PDApp9 site admin"
+
+#~ msgid "PDApp9 Administration"
+#~ msgstr "PDApp9 Administration"
 
 #~ msgid "Your usename and password didn't match. Please try again."
 #~ msgstr "Your username and password didn't match. Please try again."

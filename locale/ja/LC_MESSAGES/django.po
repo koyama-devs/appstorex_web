@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-17 16:07+0900\n"
+"POT-Creation-Date: 2025-06-18 15:01+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -158,13 +158,9 @@ msgstr ""
 "style='color: #0D47A1; text-decoration: underline; font-weight: bold;'>アプリ"
 "ケーションページに戻ります</a>。"
 
-#: .\templates\admin\base_site.html:4
-msgid "PDApp9 site admin"
-msgstr "PDApp9 サイト管理"
-
-#: .\templates\admin\base_site.html:7
-msgid "PDApp9 Administration"
-msgstr "PDApp9 管理画面"
+#: .\templates\admin\base_site.html:4 .\templates\admin\base_site.html:7
+msgid "App Store X Admin Portal"
+msgstr "App Store X 管理ポータル"
 
 #: .\templates\app\app.html:18 .\templates\app\app.html:49
 #: .\templates\comic\comic.html:19 .\templates\comic\comic.html:52
@@ -173,20 +169,20 @@ msgstr "PDApp9 管理画面"
 msgid "Miễn phí"
 msgstr "無料"
 
-#: .\templates\app\app_base.html:35 .\templates\comic\comic_base.html:36
-#: .\templates\ebook\ebook_base.html:36
+#: .\templates\app\app_base.html:39 .\templates\comic\comic_base.html:39
+#: .\templates\ebook\ebook_base.html:39
 msgid "Feedback"
 msgstr "ご意見"
 
-#: .\templates\app\app_base.html:72
+#: .\templates\app\app_base.html:76
 msgid "Ứng dụng mới nhất"
 msgstr "最新アプリ"
 
-#: .\templates\app\app_base.html:73
+#: .\templates\app\app_base.html:77
 msgid "Ứng dụng nổi bật"
 msgstr "注目アプリ"
 
-#: .\templates\app\app_base.html:74
+#: .\templates\app\app_base.html:78
 msgid "Ứng dụng tải nhiều"
 msgstr "人気アプリ"
 
@@ -195,6 +191,13 @@ msgstr "人気アプリ"
 #: .\templates\ebook\tag_ebook.html:45
 msgid "Không tìm thấy ứng dụng nào!"
 msgstr "アプリが見つかりませんでした！"
+
+#: .\templates\app\app_page.html:3 .\templates\app\tab\tab_search.html:4
+#: .\templates\common\menu\menu.html:6 .\templates\common\submit.html:30
+#: .\templates\common\user\favorite_store.html:20
+#: .\templates\common\user\rating_store.html:20
+msgid "Ứng dụng"
+msgstr "アプリ"
 
 #: .\templates\app\app_save_form.html:5
 #, fuzzy
@@ -367,13 +370,6 @@ msgstr "人気"
 msgid "Nổi Bật"
 msgstr "注目"
 
-#: .\templates\app\tab\tab_search.html:4 .\templates\common\menu\menu.html:6
-#: .\templates\common\submit.html:30
-#: .\templates\common\user\favorite_store.html:20
-#: .\templates\common\user\rating_store.html:20
-msgid "Ứng dụng"
-msgstr "アプリ"
-
 #: .\templates\app\tab\tab_search.html:5 .\templates\common\menu\menu.html:12
 #: .\templates\common\submit.html:31
 #: .\templates\common\user\favorite_store.html:21
@@ -387,6 +383,14 @@ msgstr "電子書籍"
 #: .\templates\common\user\rating_store.html:22
 msgid "Truyện tranh"
 msgstr "漫画"
+
+#: .\templates\app\tag_app_page.html:3
+msgid "Tag: "
+msgstr "タグ："
+
+#: .\templates\app\tag_app_page.html:4
+msgid "Các ứng dụng cho thẻ: "
+msgstr "タグに関連するアプリケーション："
 
 #: .\templates\app\topPage.html:81 .\templates\comic\topPage.html:80
 #: .\templates\ebook\topPage.html:80 .\templates\registration\login.html:20
@@ -404,15 +408,15 @@ msgstr "ログインに成功しました..."
 msgid "Đăng nhập"
 msgstr "ログイン"
 
-#: .\templates\comic\comic_base.html:69
+#: .\templates\comic\comic_base.html:72
 msgid "Truyện tranh mới nhất"
 msgstr "最新の漫画"
 
-#: .\templates\comic\comic_base.html:70
+#: .\templates\comic\comic_base.html:73
 msgid "Truyện tranh nổi bật"
 msgstr "注目の漫画"
 
-#: .\templates\comic\comic_base.html:71
+#: .\templates\comic\comic_base.html:74
 msgid "Truyện tranh tải nhiều"
 msgstr "よくダウンロードされている漫画"
 
@@ -455,7 +459,9 @@ msgid "close"
 msgstr "閉じる"
 
 #: .\templates\common\feedback\feedbackbox.html:14
-msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của PDApp9"
+#, fuzzy
+#| msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của PDApp9"
+msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của App Store X"
 msgstr "あなたの意見はPDApp9のメールボックスに送信されます"
 
 #: .\templates\common\feedback\feedbackbox.html:17
@@ -477,7 +483,9 @@ msgid "Phải điền tất cả các trường."
 msgstr "すべての項目を入力してください。"
 
 #: .\templates\common\feedback\feedbackbox.html:34
-msgid "Cảm ơn đã đóng góp ý kiến, PDApp9 sẽ trả lời bạn sớm nhất!"
+#, fuzzy
+#| msgid "Cảm ơn đã đóng góp ý kiến, PDApp9 sẽ trả lời bạn sớm nhất!"
+msgid "Cảm ơn đã đóng góp ý kiến, App Store X sẽ trả lời bạn sớm nhất!"
 msgstr "ご意見ありがとうございます。PDApp9はできるだけ早く返信します！"
 
 #: .\templates\common\feedback\feedbackbox.html:36
@@ -491,7 +499,9 @@ msgid "Đang gửi..."
 msgstr "送信中..."
 
 #: .\templates\common\home.html:11
-msgid "PDapp9 | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
+#, fuzzy
+#| msgid "PDapp9 | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
+msgid "App Store X | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
 msgstr "PDapp9 | スマートフォン用アプリ、ゲーム、電子書籍、漫画のストア"
 
 #: .\templates\common\home.html:52
@@ -534,7 +544,9 @@ msgid "Mã số thẻ cào:"
 msgstr "プリペイドカード番号："
 
 #: .\templates\common\user\add_user_point_box.html:28
-msgid "PDApp9 sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
+#, fuzzy
+#| msgid "PDApp9 sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
+msgid "App Store X sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
 msgstr "PDApp9はできるだけ早くポイントを更新します。ありがとうございます！"
 
 #: .\templates\common\user\favorite_store.html:3
@@ -558,8 +570,8 @@ msgid "Chào "
 msgstr "こんにちは "
 
 #: .\templates\common\welcomeUser.html:14
+#: .\templates\registration\account.html:3
 #: .\templates\registration\account.html:4
-#: .\templates\registration\account.html:5
 msgid "Thông tin tài khoản"
 msgstr "アカウント情報"
 
@@ -571,15 +583,15 @@ msgstr "ポイントチャージ"
 msgid "Đăng xuất"
 msgstr "ログアウト"
 
-#: .\templates\ebook\ebook_base.html:69
+#: .\templates\ebook\ebook_base.html:72
 msgid "Sách mới nhất"
 msgstr "最新の電子書籍"
 
-#: .\templates\ebook\ebook_base.html:70
+#: .\templates\ebook\ebook_base.html:73
 msgid "Sách nổi bật"
 msgstr "注目の電子書籍"
 
-#: .\templates\ebook\ebook_base.html:71
+#: .\templates\ebook\ebook_base.html:74
 msgid "Sách tải nhiều"
 msgstr "よくダウンロードされている電子書籍"
 
@@ -597,11 +609,11 @@ msgstr "電子書籍の投稿ありがとうございます！掲載までお待
 msgid "No ebooks found."
 msgstr "電子書籍が見つかりません。"
 
-#: .\templates\registration\account.html:10
+#: .\templates\registration\account.html:9
 msgid "Đổi mật khẩu"
 msgstr "パスワード変更"
 
-#: .\templates\registration\account.html:11
+#: .\templates\registration\account.html:10
 msgid "Cập nhật"
 msgstr "変更"
 
@@ -702,6 +714,12 @@ msgstr "現在、ログインするか"
 #: .\templates\registration\register_success.html:7
 msgid " go back to the home page"
 msgstr "ホームページに戻ることができます。"
+
+#~ msgid "PDApp9 site admin"
+#~ msgstr "PDApp9 サイト管理"
+
+#~ msgid "PDApp9 Administration"
+#~ msgstr "PDApp9 管理画面"
 
 #~ msgid "Your usename and password didn't match. Please try again."
 #~ msgstr ""

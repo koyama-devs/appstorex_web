@@ -1,6 +1,7 @@
 {% extends "app/app_base.html" %}
-{% block title %} Tag: {{ tag_name | escape }} {% endblock %}
-{% block head %} Các ứng dụng cho thẻ: {{ tag_name | escape}} 
+{% load i18n %}
+{% block title %} {% trans "Tag: " %}{{ tag_name | escape }} {% endblock %}
+{% block head %} {% trans "Các ứng dụng cho thẻ: " %}{{ tag_name | escape}} 
 		<input type="hidden" name="tag_name" value="{{ tag_name }}">
  {% endblock %}
 {% block external %}

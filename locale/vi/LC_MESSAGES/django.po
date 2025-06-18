@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PDApp9 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-17 16:07+0900\n"
+"POT-Creation-Date: 2025-06-18 15:01+0900\n"
 "PO-Revision-Date: 2025-06-06 12:00+0900\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Vietnamese <vi@li.org>\n"
@@ -187,13 +187,9 @@ msgstr ""
 "style='color: #0D47A1; text-decoration: underline; font-weight: bold;'>quay "
 "về trang ứng dụng</a>."
 
-#: .\templates\admin\base_site.html:4
-msgid "PDApp9 site admin"
-msgstr "Quản trị site PDApp9"
-
-#: .\templates\admin\base_site.html:7
-msgid "PDApp9 Administration"
-msgstr "Quản lý PDApp9"
+#: .\templates\admin\base_site.html:4 .\templates\admin\base_site.html:7
+msgid "App Store X Admin Portal"
+msgstr ""
 
 #: .\templates\app\app.html:18 .\templates\app\app.html:49
 #: .\templates\comic\comic.html:19 .\templates\comic\comic.html:52
@@ -202,20 +198,20 @@ msgstr "Quản lý PDApp9"
 msgid "Miễn phí"
 msgstr "Miễn phí"
 
-#: .\templates\app\app_base.html:35 .\templates\comic\comic_base.html:36
-#: .\templates\ebook\ebook_base.html:36
+#: .\templates\app\app_base.html:39 .\templates\comic\comic_base.html:39
+#: .\templates\ebook\ebook_base.html:39
 msgid "Feedback"
 msgstr "Góp ý"
 
-#: .\templates\app\app_base.html:72
+#: .\templates\app\app_base.html:76
 msgid "Ứng dụng mới nhất"
 msgstr "Ứng dụng mới nhất"
 
-#: .\templates\app\app_base.html:73
+#: .\templates\app\app_base.html:77
 msgid "Ứng dụng nổi bật"
 msgstr "Ứng dụng nổi bật"
 
-#: .\templates\app\app_base.html:74
+#: .\templates\app\app_base.html:78
 msgid "Ứng dụng tải nhiều"
 msgstr "Ứng dụng tải nhiều"
 
@@ -224,6 +220,13 @@ msgstr "Ứng dụng tải nhiều"
 #: .\templates\ebook\tag_ebook.html:45
 msgid "Không tìm thấy ứng dụng nào!"
 msgstr "Không tìm thấy ứng dụng nào!"
+
+#: .\templates\app\app_page.html:3 .\templates\app\tab\tab_search.html:4
+#: .\templates\common\menu\menu.html:6 .\templates\common\submit.html:30
+#: .\templates\common\user\favorite_store.html:20
+#: .\templates\common\user\rating_store.html:20
+msgid "Ứng dụng"
+msgstr "Ứng dụng"
 
 #: .\templates\app\app_save_form.html:5
 msgid "Đăng"
@@ -395,13 +398,6 @@ msgstr "Tải Nhiều"
 msgid "Nổi Bật"
 msgstr "Nổi Bật"
 
-#: .\templates\app\tab\tab_search.html:4 .\templates\common\menu\menu.html:6
-#: .\templates\common\submit.html:30
-#: .\templates\common\user\favorite_store.html:20
-#: .\templates\common\user\rating_store.html:20
-msgid "Ứng dụng"
-msgstr "Ứng dụng"
-
 #: .\templates\app\tab\tab_search.html:5 .\templates\common\menu\menu.html:12
 #: .\templates\common\submit.html:31
 #: .\templates\common\user\favorite_store.html:21
@@ -415,6 +411,14 @@ msgstr "Sách điện tử"
 #: .\templates\common\user\rating_store.html:22
 msgid "Truyện tranh"
 msgstr "Truyện tranh"
+
+#: .\templates\app\tag_app_page.html:3
+msgid "Tag: "
+msgstr "Tag: "
+
+#: .\templates\app\tag_app_page.html:4
+msgid "Các ứng dụng cho thẻ: "
+msgstr "Các ứng dụng cho thẻ: "
 
 #: .\templates\app\topPage.html:81 .\templates\comic\topPage.html:80
 #: .\templates\ebook\topPage.html:80 .\templates\registration\login.html:20
@@ -432,15 +436,15 @@ msgstr "Đăng nhập thành công..."
 msgid "Đăng nhập"
 msgstr "Đăng nhập"
 
-#: .\templates\comic\comic_base.html:69
+#: .\templates\comic\comic_base.html:72
 msgid "Truyện tranh mới nhất"
 msgstr "Truyện tranh mới nhất"
 
-#: .\templates\comic\comic_base.html:70
+#: .\templates\comic\comic_base.html:73
 msgid "Truyện tranh nổi bật"
 msgstr "Truyện tranh nổi bật"
 
-#: .\templates\comic\comic_base.html:71
+#: .\templates\comic\comic_base.html:74
 msgid "Truyện tranh tải nhiều"
 msgstr "Truyện tranh tải nhiều"
 
@@ -483,7 +487,9 @@ msgid "close"
 msgstr "Đóng"
 
 #: .\templates\common\feedback\feedbackbox.html:14
-msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của PDApp9"
+#, fuzzy
+#| msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của PDApp9"
+msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của App Store X"
 msgstr "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của PDApp9"
 
 #: .\templates\common\feedback\feedbackbox.html:17
@@ -505,7 +511,9 @@ msgid "Phải điền tất cả các trường."
 msgstr "Phải điền tất cả các trường."
 
 #: .\templates\common\feedback\feedbackbox.html:34
-msgid "Cảm ơn đã đóng góp ý kiến, PDApp9 sẽ trả lời bạn sớm nhất!"
+#, fuzzy
+#| msgid "Cảm ơn đã đóng góp ý kiến, PDApp9 sẽ trả lời bạn sớm nhất!"
+msgid "Cảm ơn đã đóng góp ý kiến, App Store X sẽ trả lời bạn sớm nhất!"
 msgstr "Cảm ơn đã đóng góp ý kiến, PDApp9 sẽ trả lời bạn sớm nhất!"
 
 #: .\templates\common\feedback\feedbackbox.html:36
@@ -519,7 +527,9 @@ msgid "Đang gửi..."
 msgstr "Đang gửi..."
 
 #: .\templates\common\home.html:11
-msgid "PDapp9 | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
+#, fuzzy
+#| msgid "PDapp9 | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
+msgid "App Store X | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
 msgstr "PDapp9 | Kho Ứng dụng, Game, Ebook, Truyện tranh cho Smartphone"
 
 #: .\templates\common\home.html:52
@@ -564,7 +574,9 @@ msgid "Mã số thẻ cào:"
 msgstr "Mã số thẻ cào:"
 
 #: .\templates\common\user\add_user_point_box.html:28
-msgid "PDApp9 sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
+#, fuzzy
+#| msgid "PDApp9 sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
+msgid "App Store X sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
 msgstr "PDApp9 sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
 
 #: .\templates\common\user\favorite_store.html:3
@@ -588,8 +600,8 @@ msgid "Chào "
 msgstr "Chào "
 
 #: .\templates\common\welcomeUser.html:14
+#: .\templates\registration\account.html:3
 #: .\templates\registration\account.html:4
-#: .\templates\registration\account.html:5
 msgid "Thông tin tài khoản"
 msgstr "Thông tin tài khoản"
 
@@ -601,15 +613,15 @@ msgstr "Nạp điểm"
 msgid "Đăng xuất"
 msgstr "Đăng xuất"
 
-#: .\templates\ebook\ebook_base.html:69
+#: .\templates\ebook\ebook_base.html:72
 msgid "Sách mới nhất"
 msgstr "Sách mới nhất"
 
-#: .\templates\ebook\ebook_base.html:70
+#: .\templates\ebook\ebook_base.html:73
 msgid "Sách nổi bật"
 msgstr "Sách nổi bật"
 
-#: .\templates\ebook\ebook_base.html:71
+#: .\templates\ebook\ebook_base.html:74
 msgid "Sách tải nhiều"
 msgstr "Sách tải nhiều"
 
@@ -629,11 +641,11 @@ msgstr ""
 msgid "No ebooks found."
 msgstr "Không tìm thấy sách điện tử nào."
 
-#: .\templates\registration\account.html:10
+#: .\templates\registration\account.html:9
 msgid "Đổi mật khẩu"
 msgstr "Đổi mật khẩu"
 
-#: .\templates\registration\account.html:11
+#: .\templates\registration\account.html:10
 msgid "Cập nhật"
 msgstr "Cập nhật"
 
@@ -735,6 +747,12 @@ msgstr "Bây giờ bạn có thể đăng nhập"
 #: .\templates\registration\register_success.html:7
 msgid " go back to the home page"
 msgstr "quay lại trang chủ"
+
+#~ msgid "PDApp9 site admin"
+#~ msgstr "Quản trị site PDApp9"
+
+#~ msgid "PDApp9 Administration"
+#~ msgstr "Quản lý PDApp9"
 
 #, fuzzy
 #~| msgid "or"
