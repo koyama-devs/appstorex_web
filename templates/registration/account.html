@@ -1,8 +1,7 @@
-﻿
-{% extends "app/app_base.html" %}
+﻿{% extends "app/app_base.html" %}
 {% load i18n %}
 {% block title %}{% trans "Thông tin tài khoản" %}{% endblock %}
-{% block head %}{% trans "Thông tin tài khoản" %}{% endblock %}
+{% block page_header %}{% trans "Thông tin tài khoản" %}{% endblock %}
 {% block content %}
     <form method="post" action=".">
     {% csrf_token %}

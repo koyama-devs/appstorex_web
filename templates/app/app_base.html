@@ -1,10 +1,9 @@
 ﻿<!DOCTYPE html>
 {% load i18n %}
-
 <html lang="en" xmlns="http://www.w3.org/1999/xhtml">
 <head>
     <meta charset="utf-8" />
-    <title>PDApp9 | {% block title %} {% endblock %}</title>
+    <title>App Store X | {% block title %} {% endblock %}</title>
     
     <link rel="alternate" 	type="application/rss+xml" title="PDApp9| App Mới nhất" href="/feeds/new_apps/" />
     <link rel="alternate" 	type="application/rss+xml" title="PDApp9| Ứng dụng nổi bật" href="/feeds/hot_apps/" />
@@ -16,6 +15,10 @@
     <link rel="stylesheet" href="/site_media/css/app/app_list/app_list.css" type="text/css"/>
     <link rel="stylesheet" href="/site_media/css/os/os.css" type="text/css"/>
     <link rel="stylesheet" href="/site_media/css/menu/menu.css" type="text/css"/>
+	<!-- Favicons -->
+	<link rel="icon" href="/site_media/images/favicon/favicon.ico" type="image/x-icon">
+	<link rel="icon" href="/site_media/images/favicon/favicon.png" type="image/png">
+	
 	<script type="text/javascript" src="/site_media/js/common/jquery.js"></script>
 	<script type="text/javascript" src="/site_media/js/login/login.js"></script>
 	<script type="text/javascript" src="/site_media/js/app/feedback/feedback.js"></script>
@@ -29,6 +32,7 @@
 	<div id="wrapp">
 		<div id="wrap">
 			{% include "app/topPage.html" %}
+
 			<a id="btnfeedback-common" class="feedback cboxElement" href="javascript:;">
 			<!-- <img id="feedback-common" width="30" alt="feedback" src="/site_media/images/button/btn_feedback.png" style="background-color: rgb(0, 153, 204); left: 0; top: 400px; position: fixed; z-index: 9999;"> -->
 			 <span id="feedback-common" width="30" style="background-color: rgb(0, 153, 204); left: 0; top: 400px; position: fixed; z-index: 9999;">
@@ -49,7 +53,7 @@
 		
 		
 			<div id="content">
-				<h1>{% block head %} {% endblock %}</h1>
+				<h1>{% block page_header %} {% endblock %}</h1>
 				
 				<div id="main_content">{% block content %} {% endblock %}</div>
 			
