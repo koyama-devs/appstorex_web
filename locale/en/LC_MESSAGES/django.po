@@ -1,11 +1,11 @@
-# English Translation for PDApp9
-# Copyright (C) 2025 PDApp9 Project
-# This file is distributed under the same license as the PDApp9 package.
+# English Translation for AppStoreX
+# Copyright (C) 2025 AppStoreX Project
+# This file is distributed under the same license as the AppStoreX package.
 # Translator: FULL NAME <EMAIL@ADDRESS>, 2025.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: PDApp9 1.0\n"
+"Project-Id-Version: AppStoreX 1.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-18 16:13+0900\n"
 "PO-Revision-Date: 2025-06-06 12:00+0900\n"
@@ -490,7 +490,6 @@ msgstr "Close"
 
 #: .\templates\common\feedback\feedbackbox.html:14
 #, fuzzy
-#| msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của PDApp9"
 msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của AppStoreX"
 msgstr "Your feedback will be sent to AppStoreX's mailbox"
 
@@ -514,7 +513,6 @@ msgstr "All fields are required."
 
 #: .\templates\common\feedback\feedbackbox.html:34
 #, fuzzy
-#| msgid "Cảm ơn đã đóng góp ý kiến, PDApp9 sẽ trả lời bạn sớm nhất!"
 msgid "Cảm ơn đã đóng góp ý kiến, AppStoreX sẽ trả lời bạn sớm nhất!"
 msgstr ""
 "Thank you for your feedback. AppStoreX will respond as soon as possible!"
@@ -530,8 +528,6 @@ msgid "Đang gửi..."
 msgstr "Sending..."
 
 #: .\templates\common\home.html:11
-#, fuzzy
-#| msgid "PDapp9 | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
 msgid "AppStoreX | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
 msgstr "AppStoreX | Store of Apps, Games, E-books, Comics for Smartphone"
 
@@ -577,8 +573,6 @@ msgid "Mã số thẻ cào:"
 msgstr "Scratch card code:"
 
 #: .\templates\common\user\add_user_point_box.html:28
-#, fuzzy
-#| msgid "PDApp9 sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
 msgid "AppStoreX sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
 msgstr "AppStoreX will update your points as soon as possible, thank you!"
 
@@ -750,21 +744,3 @@ msgstr "Now you can either login"
 #: .\templates\registration\register_success.html:7
 msgid " go back to the home page"
 msgstr "go back to the home page"
-
-#~ msgid "PDApp9 site admin"
-#~ msgstr "PDApp9 site admin"
-
-#~ msgid "PDApp9 Administration"
-#~ msgstr "PDApp9 Administration"
-
-#~ msgid "Your usename and password didn't match. Please try again."
-#~ msgstr "Your username and password didn't match. Please try again."
-
-#~ msgid "Username:"
-#~ msgstr "Username:"
-
-#~ msgid "Password:"
-#~ msgstr "Password:"
-
-#~ msgid "Forgot password"
-#~ msgstr "Forgot password"

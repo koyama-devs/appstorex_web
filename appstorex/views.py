@@ -1,4 +1,4 @@
-from django.http import  Http404, HttpResponseRedirect, HttpResponse
+﻿from django.http import  Http404, HttpResponseRedirect, HttpResponse
 from django.contrib.auth import logout, authenticate, login
 from django.contrib.auth.models import User
 from django.shortcuts import render, get_object_or_404, redirect
@@ -554,7 +554,7 @@ def check_to_download_comic(request, comic_id):
 @never_cache
 def get_page_by_os(request, osName):
     app = App()
-    tags = TagApp.objects.order_by('name')
+    tags = Tag.objects.filter(category='app').order_by('slug')
     for tag in tags:
         tag.weight = App.objects.filter(tags=tag, isActive=True).count()
 
@@ -928,26 +928,32 @@ def rating_app(request):
     
 @never_cache
 def tag_app_page(request, tag_name):
-    tag = get_object_or_404(TagApp, name=tag_name)
-    apps = tag.app_set.filter(isActive=True).order_by('-id')
+    # Lấy tag thuộc category 'app'
+    tag = get_object_or_404(Tag, slug=tag_name, category='app')
+
+    # Lấy các App có tag này
+    apps = App.objects.filter(tags=tag, isActive=True).order_by('-id')
     
     paginator = Paginator(apps, APPS_TAG_PER_PAGE)
+
     try:
         page = int(request.GET.get('page', '1'))
     except ValueError:
         page = 1
+
     try:
         apps_page = paginator.page(page)
     except (EmptyPage, InvalidPage):
         apps_page = paginator.page(paginator.num_pages)
-    
+
     variables = {
-                'apps':   apps_page,
-                'tag_name': tag_name,
-                'show_tags': True,
-                'show_user': True,
-                'show_pagination': True                       
-                }
+        'apps': apps_page,
+        'tag_name': tag_name,
+        'show_tags': True,
+        'show_user': True,
+        'show_pagination': True
+    }
+
     ajax = request.GET.get('ajax')
 
     if ajax:
@@ -1071,71 +1077,133 @@ def app_save_page(request):
     else:
         return render(request, 'app/app_save.html', variables)
 
-def _app_save(request, form, app_id):
+# def _app_save(request, form, app_id):
   
+#     category = CategoryApp.objects.get(id=int(form.data['category']))
+    
+#     if app_id == -1:
+#         app =  App.objects.create(category=category, post_by=request.user)
+#     else:
+#         app = App.objects.get(id=app_id)
+#         app.tags = ""
+
+#     app.category = category
+#     #update  title.
+#     app.name = form.cleaned_data['name']
+    
+#     #if the s is being update, clear old tag list.
+
+#     #create new tag list
+#     tag_names = form.cleaned_data['tags'].split('|')
+#     for tag_name in tag_names:
+#         if tag_name == "" or tag_name == " ":
+#             tag, dummy = TagApp.objects.get_or_create(name=category.name)
+#         else:
+#             tag, dummy = TagApp.objects.get_or_create(name=tag_name)
+#         app.tags.add(tag)  
+    
+    
+#     app.os = form.cleaned_data['os']
+#     app.osVersion = form.cleaned_data['osVersion']
+#     app.link = form.cleaned_data['link']
+#     if form.cleaned_data['image']:
+#         app.image = form.cleaned_data['image'] 
+#     app.publish_date = form.cleaned_data['publish_date']
+#     app.newest_version = form.cleaned_data['newest_version']
+#     if form.cleaned_data['description']:
+#         app.description = form.cleaned_data['description']
+#     else:
+#         app.description = ""
+#     app.new_function = form.cleaned_data['new_function']
+#     app.capicity = form.cleaned_data['capicity']
+    
+#     app.point = form.cleaned_data['point']
+#     if app.point is None:
+#         app.point = 0
+#     #save  to database
+#     app.save()
+#     return app
+def _app_save(request, form, app_id):
     category = CategoryApp.objects.get(id=int(form.data['category']))
-    
+
     if app_id == -1:
-        app =  App.objects.create(category=category, post_by=request.user)
+        # Tạo mới app với category và người post
+        app = App.objects.create(category=category, post_by=request.user)
     else:
+        # Lấy app hiện tại và xóa tag cũ
         app = App.objects.get(id=app_id)
-        app.tags = ""
+        app.tags.clear()  # Xóa tất cả tag cũ
 
+    # Cập nhật các trường
     app.category = category
-    #update  title.
     app.name = form.cleaned_data['name']
-    
-    #if the s is being update, clear old tag list.
 
-    #create new tag list
+    # Tạo danh sách tag mới
     tag_names = form.cleaned_data['tags'].split('|')
     for tag_name in tag_names:
-        if tag_name == "" or tag_name == " ":
-            tag, dummy = TagApp.objects.get_or_create(name=category.name)
-        else:
-            tag, dummy = TagApp.objects.get_or_create(name=tag_name)
-        app.tags.add(tag)  
-    
-    
+        tag_name = tag_name.strip()
+        if not tag_name:
+            # Nếu tag_name rỗng, có thể bỏ qua hoặc gán tag theo category (tuỳ bạn)
+            # Ở đây mình bỏ qua tag rỗng
+            continue
+        tag, created = Tag.objects.get_or_create(name=tag_name, defaults={'category': category})
+        app.tags.add(tag)
+
     app.os = form.cleaned_data['os']
     app.osVersion = form.cleaned_data['osVersion']
     app.link = form.cleaned_data['link']
-    if form.cleaned_data['image']:
-        app.image = form.cleaned_data['image'] 
+
+    if form.cleaned_data.get('image'):
+        app.image = form.cleaned_data['image']
+
     app.publish_date = form.cleaned_data['publish_date']
     app.newest_version = form.cleaned_data['newest_version']
-    if form.cleaned_data['description']:
-        app.description = form.cleaned_data['description']
-    else:
-        app.description = ""
+    app.description = form.cleaned_data.get('description', '') or ''
     app.new_function = form.cleaned_data['new_function']
     app.capicity = form.cleaned_data['capicity']
-    
-    app.point = form.cleaned_data['point']
-    if app.point is None:
-        app.point = 0
-    #save  to database
+
+    app.point = form.cleaned_data.get('point') or 0
+
     app.save()
     return app
 
-@cache_page(60 * 15)  
-def tag_app_cloud_page(request):
+# @cache_page(60 * 15)  
+# def tag_app_cloud_page(request):
 
-    tags = TagApp.objects.order_by('name')
+#     tags = TagApp.objects.order_by('name')
     
+#     for tag in tags:
+#         tag.weight = App.objects.filter(tags=tag, isActive=True).count()
+        
+#     variables = {'tags': tags}
+    
+#     return render(request, 'app/tag_app_cloud_page.html', variables)
+    
+# def ajax_tag_autocomplete(request):
+#     q = request.GET.get('q')
+#     if q:
+#         tags = TagApp.objects.filter(name__istartswith=q)[:10]
+#         return HttpResponse('\n'.join(tag.name for tag in tags))
+#     return HttpResponse()
+
+@cache_page(60 * 15)
+def tag_app_cloud_page(request):
+    tags = Tag.objects.order_by('name')  
+    
+    # Tính trọng số weight cho từng tag (số app active có tag đó)
     for tag in tags:
         tag.weight = App.objects.filter(tags=tag, isActive=True).count()
-        
+    
     variables = {'tags': tags}
-    
     return render(request, 'app/tag_app_cloud_page.html', variables)
-    
+
 def ajax_tag_autocomplete(request):
-    q = request.GET.get('q')
+    q = request.GET.get('q', '')
     if q:
-        tags = TagApp.objects.filter(name__istartswith=q)[:10]
+        tags = Tag.objects.filter(name__istartswith=q)[:10]
+        # Trả về tên các tag nối thành chuỗi ngăn cách bằng \n
         return HttpResponse('\n'.join(tag.name for tag in tags))
-    return HttpResponse()
+    return HttpResponse('')  # Nếu không có q thì trả về chuỗi rỗng
 
 @never_cache
 def addCommentApp(request):
@@ -1201,106 +1269,191 @@ def addFeedbackApp(request):
 
 #Ebook---------------------------------------------------------------------
 
-@never_cache   
+# @never_cache   
+# def get_ebook_page(request):
+#     ebook = Ebook()
+    
+#     tags = TagEbook.objects.order_by('name')
+    
+#     # Calculate tag, min, max counts
+#     min_count = max_count = 0
+    
+#     for tag in tags:
+#         tag.weight = Ebook.objects.filter(tags=tag, isActive=True).count()
+
+#     formCaptcha = CaptchaForm()
+    
+#     try:
+#         category_list = CategoryEbook.objects.all()
+#         all_ebook_list = ebook.get_all_ebook_list()
+#         new_ebook_list = ebook.get_new_ebook_list()
+#         most_downloaded_ebook_list = ebook.get_most_downloaded_ebook_list()
+#         hot_ebook_list = ebook.get_hot_ebook_list()
+#     except:
+#         category_list = "" 
+#         all_ebook_list = ""
+#         new_ebook_list = ""
+#         most_downloaded_ebook_list = ""
+#         hot_ebook_list = ""
+    
+#     all_ebook_list_paginator = Paginator(all_ebook_list, EBOOKS_PER_PAGE)
+#     new_ebook_list_paginator = Paginator(new_ebook_list, EBOOKS_PER_PAGE)
+#     most_downloaded_ebook_list_paginator = Paginator(most_downloaded_ebook_list, EBOOKS_PER_PAGE)
+#     hot_ebook_list_paginator = Paginator(hot_ebook_list, EBOOKS_PER_PAGE)
+    
+#     paging_all = True
+#     paging_new = True
+#     paging_download = True
+#     paging_hot = True
+    
+#     if request.GET.get('page_all'):
+#         page_all = int(request.GET.get('page_all', '1'))
+#     else:
+#         page_all = 1
+#         paging_all = False
+
+#     if request.GET.get('page_new'):
+#         page_new = int(request.GET.get('page_new', '1'))
+#     else:
+#         page_new = 1
+#         paging_new = False
+        
+#     if request.GET.get('page_download'):
+#         page_download = int(request.GET.get('page_download', '1'))
+#     else:
+#         page_download = 1
+#         paging_download = False
+        
+#     if request.GET.get('page_hot'):
+#         page_hot = int(request.GET.get('page_hot', '1'))
+#     else:
+#         page_hot = 1
+#         paging_hot = False
+        
+#     try:
+#         all_ebook_list_page = all_ebook_list_paginator.page(page_all)
+#     except (EmptyPage, InvalidPage):
+#         all_ebook_list_page = all_ebook_list_paginator.page(all_ebook_list_paginator.num_pages) 
+#     try:
+#         new_ebook_list_page = new_ebook_list_paginator.page(page_new)
+#     except (EmptyPage, InvalidPage):
+#         new_ebook_list_page = new_ebook_list_paginator.page(new_ebook_list_paginator.num_pages)
+#     try:
+#         most_downloaded_ebook_list_page = most_downloaded_ebook_list_paginator.page(page_download)
+#     except (EmptyPage, InvalidPage):
+#         most_downloaded_ebook_list_page = most_downloaded_ebook_list_paginator.page(most_downloaded_ebook_list_paginator.num_pages)
+#     try:
+#         hot_ebook_list_page = hot_ebook_list_paginator.page(page_hot)
+#     except (EmptyPage, InvalidPage):   
+#         hot_ebook_list_page = hot_ebook_list_paginator.page(hot_ebook_list_paginator.num_pages)
+    
+#     ajax = request.GET.get('ajax')
+       
+#     if ajax:
+#         if paging_all:
+#             variables = {'all_ebook_list': all_ebook_list_page, 'show_pagination': True}
+#             return render(request, 'ebook/tab/tab_all_ebook.html', variables)
+#         elif paging_new:
+#             variables = {'new_ebook_list': new_ebook_list_page, 'show_pagination': True}
+#             return render(request, 'ebook/tab/tab_new_ebook.html', variables)
+#         elif paging_download:
+#             variables = {'most_downloaded_ebook_list': most_downloaded_ebook_list_page, 'show_pagination': True}
+#             return render(request, 'ebook/tab/tab_download_ebook.html', variables)
+#         elif paging_hot:
+#             variables = {'hot_ebook_list': hot_ebook_list_page, 'show_pagination': True}
+#             return render(request, 'ebook/tab/tab_hot_ebook.html', variables)
+#     else:    
+#         variables = {
+#             'show_pagination': True,
+#             'all_ebook_list': all_ebook_list_page,
+#             'new_ebook_list': new_ebook_list_page,
+#             'most_downloaded_ebook_list': most_downloaded_ebook_list_page,
+#             'hot_ebook_list': hot_ebook_list_page,
+#             'tags': tags,
+#             'category_list': category_list,
+#             'formCaptcha': formCaptcha
+#         }
+#         return render(request, 'ebook/ebook_page.html', variables)
+@never_cache
 def get_ebook_page(request):
     ebook = Ebook()
-    
-    tags = TagEbook.objects.order_by('name')
-    
-    # Calculate tag, min, max counts
-    min_count = max_count = 0
-    
+
+    # Lấy tag category='ebook' và order by name
+    tags = Tag.objects.filter(category='ebook').order_by('name')
+
+    # Tính trọng số weight cho từng tag (số ebook active có tag đó)
     for tag in tags:
         tag.weight = Ebook.objects.filter(tags=tag, isActive=True).count()
 
     formCaptcha = CaptchaForm()
-    
+
     try:
         category_list = CategoryEbook.objects.all()
         all_ebook_list = ebook.get_all_ebook_list()
         new_ebook_list = ebook.get_new_ebook_list()
         most_downloaded_ebook_list = ebook.get_most_downloaded_ebook_list()
         hot_ebook_list = ebook.get_hot_ebook_list()
-    except:
-        category_list = "" 
-        all_ebook_list = ""
-        new_ebook_list = ""
-        most_downloaded_ebook_list = ""
-        hot_ebook_list = ""
-    
-    all_ebook_list_paginator = Paginator(all_ebook_list, EBOOKS_PER_PAGE)
-    new_ebook_list_paginator = Paginator(new_ebook_list, EBOOKS_PER_PAGE)
-    most_downloaded_ebook_list_paginator = Paginator(most_downloaded_ebook_list, EBOOKS_PER_PAGE)
-    hot_ebook_list_paginator = Paginator(hot_ebook_list, EBOOKS_PER_PAGE)
-    
-    paging_all = True
-    paging_new = True
-    paging_download = True
-    paging_hot = True
-    
-    if request.GET.get('page_all'):
-        page_all = int(request.GET.get('page_all', '1'))
-    else:
-        page_all = 1
-        paging_all = False
+    except Exception:
+        category_list = []
+        all_ebook_list = []
+        new_ebook_list = []
+        most_downloaded_ebook_list = []
+        hot_ebook_list = []
 
-    if request.GET.get('page_new'):
-        page_new = int(request.GET.get('page_new', '1'))
-    else:
-        page_new = 1
-        paging_new = False
-        
-    if request.GET.get('page_download'):
-        page_download = int(request.GET.get('page_download', '1'))
-    else:
-        page_download = 1
-        paging_download = False
-        
-    if request.GET.get('page_hot'):
-        page_hot = int(request.GET.get('page_hot', '1'))
-    else:
-        page_hot = 1
-        paging_hot = False
-        
-    try:
-        all_ebook_list_page = all_ebook_list_paginator.page(page_all)
-    except (EmptyPage, InvalidPage):
-        all_ebook_list_page = all_ebook_list_paginator.page(all_ebook_list_paginator.num_pages) 
-    try:
-        new_ebook_list_page = new_ebook_list_paginator.page(page_new)
-    except (EmptyPage, InvalidPage):
-        new_ebook_list_page = new_ebook_list_paginator.page(new_ebook_list_paginator.num_pages)
-    try:
-        most_downloaded_ebook_list_page = most_downloaded_ebook_list_paginator.page(page_download)
-    except (EmptyPage, InvalidPage):
-        most_downloaded_ebook_list_page = most_downloaded_ebook_list_paginator.page(most_downloaded_ebook_list_paginator.num_pages)
-    try:
-        hot_ebook_list_page = hot_ebook_list_paginator.page(page_hot)
-    except (EmptyPage, InvalidPage):   
-        hot_ebook_list_page = hot_ebook_list_paginator.page(hot_ebook_list_paginator.num_pages)
-    
+    # Tạo paginator cho từng list
+    paginators = {
+        'all': Paginator(all_ebook_list, EBOOKS_PER_PAGE),
+        'new': Paginator(new_ebook_list, EBOOKS_PER_PAGE),
+        'download': Paginator(most_downloaded_ebook_list, EBOOKS_PER_PAGE),
+        'hot': Paginator(hot_ebook_list, EBOOKS_PER_PAGE),
+    }
+
+    # Lấy page số từ GET param, mặc định 1, và đánh cờ paging
+    page_numbers = {}
+    paging_flags = {}
+    for key in ['all', 'new', 'download', 'hot']:
+        page_param = f'page_{key}'
+        if request.GET.get(page_param):
+            try:
+                page_numbers[key] = int(request.GET.get(page_param, '1'))
+                paging_flags[key] = True
+            except ValueError:
+                page_numbers[key] = 1
+                paging_flags[key] = False
+        else:
+            page_numbers[key] = 1
+            paging_flags[key] = False
+
+    # Lấy trang hiện tại, nếu lỗi thì lấy trang cuối
+    pages = {}
+    for key in ['all', 'new', 'download', 'hot']:
+        try:
+            pages[key] = paginators[key].page(page_numbers[key])
+        except (EmptyPage, InvalidPage):
+            pages[key] = paginators[key].page(paginators[key].num_pages)
+
     ajax = request.GET.get('ajax')
-       
+
     if ajax:
-        if paging_all:
-            variables = {'all_ebook_list': all_ebook_list_page, 'show_pagination': True}
+        if paging_flags['all']:
+            variables = {'all_ebook_list': pages['all'], 'show_pagination': True}
             return render(request, 'ebook/tab/tab_all_ebook.html', variables)
-        elif paging_new:
-            variables = {'new_ebook_list': new_ebook_list_page, 'show_pagination': True}
+        elif paging_flags['new']:
+            variables = {'new_ebook_list': pages['new'], 'show_pagination': True}
             return render(request, 'ebook/tab/tab_new_ebook.html', variables)
-        elif paging_download:
-            variables = {'most_downloaded_ebook_list': most_downloaded_ebook_list_page, 'show_pagination': True}
+        elif paging_flags['download']:
+            variables = {'most_downloaded_ebook_list': pages['download'], 'show_pagination': True}
             return render(request, 'ebook/tab/tab_download_ebook.html', variables)
-        elif paging_hot:
-            variables = {'hot_ebook_list': hot_ebook_list_page, 'show_pagination': True}
+        elif paging_flags['hot']:
+            variables = {'hot_ebook_list': pages['hot'], 'show_pagination': True}
             return render(request, 'ebook/tab/tab_hot_ebook.html', variables)
-    else:    
+    else:
         variables = {
             'show_pagination': True,
-            'all_ebook_list': all_ebook_list_page,
-            'new_ebook_list': new_ebook_list_page,
-            'most_downloaded_ebook_list': most_downloaded_ebook_list_page,
-            'hot_ebook_list': hot_ebook_list_page,
+            'all_ebook_list': pages['all'],
+            'new_ebook_list': pages['new'],
+            'most_downloaded_ebook_list': pages['download'],
+            'hot_ebook_list': pages['hot'],
             'tags': tags,
             'category_list': category_list,
             'formCaptcha': formCaptcha
@@ -1496,33 +1649,63 @@ def rating_ebook(request):
         variables = {'ebook':ebook}
         return render(request, 'ebook/average_rating.html', variables)    
     
+# @never_cache
+# def tag_ebook_page(request, tag_name):
+#     tag = get_object_or_404(TagEbook, name=tag_name)
+#     ebooks = tag.ebook_set.filter(isActive=True).order_by('-id')
+    
+#     paginator = Paginator(ebooks, EBOOKS_TAG_PER_PAGE)
+#     try:
+#         page = int(request.GET.get('page', '1'))
+#     except ValueError:
+#         page = 1
+#     try:
+#         ebooks_page = paginator.page(page)
+#     except (EmptyPage, InvalidPage):
+#         ebooks_page = paginator.page(paginator.num_pages)
+    
+#     variables = {
+#                 'ebooks':   ebooks_page,
+#                 'tag_name': tag_name,
+#                 'show_tags': True,
+#                 'show_user': True,
+#                 'show_pagination': True                         
+#                 }
+#     ajax = request.GET.get('ajax')
+
+#     if ajax:
+#         return render(request, 'app/tag_ebook.html', variables)
+#     return render(request, 'ebook/tag_ebook_page.html', variables)		
 @never_cache
 def tag_ebook_page(request, tag_name):
-    tag = get_object_or_404(TagEbook, name=tag_name)
+    # Lấy tag từ bảng Tag với category là 'ebook'
+    tag = get_object_or_404(Tag, name=tag_name, category='ebook')
+    # Lấy các ebook có liên kết với tag này, lọc isActive=True, sắp xếp giảm dần theo id
     ebooks = tag.ebook_set.filter(isActive=True).order_by('-id')
-    
+
     paginator = Paginator(ebooks, EBOOKS_TAG_PER_PAGE)
     try:
         page = int(request.GET.get('page', '1'))
     except ValueError:
         page = 1
+
     try:
         ebooks_page = paginator.page(page)
     except (EmptyPage, InvalidPage):
         ebooks_page = paginator.page(paginator.num_pages)
-    
+
     variables = {
-                'ebooks':   ebooks_page,
-                'tag_name': tag_name,
-                'show_tags': True,
-                'show_user': True,
-                'show_pagination': True                         
-                }
+        'ebooks': ebooks_page,
+        'tag_name': tag_name,
+        'show_tags': True,
+        'show_user': True,
+        'show_pagination': True,
+    }
     ajax = request.GET.get('ajax')
 
     if ajax:
         return render(request, 'app/tag_ebook.html', variables)
-    return render(request, 'ebook/tag_ebook_page.html', variables)		
+    return render(request, 'ebook/tag_ebook_page.html', variables)
 
 @never_cache
 @login_required 
@@ -1614,53 +1797,100 @@ def ebook_save_page(request):
     else:
         return render(request, 'ebook/ebook_save.html', variables)
   
-def _ebook_save(request, form, ebook_id):
+# def _ebook_save(request, form, ebook_id):
   
-    category = CategoryEbook.objects.get(id=int(form.data['category']))
+#     category = CategoryEbook.objects.get(id=int(form.data['category']))
     
+#     if ebook_id == -1:
+#         ebook =  Ebook.objects.create(category=category, post_by=request.user)
+#     else:
+#         ebook = Ebook.objects.get(id=ebook_id)
+#         ebook.tags = ""
+
+#     ebook.category = category
+#     #update  title.
+#     ebook.name = form.cleaned_data['name']
+#     ebook.author = form.cleaned_data['author']
+    
+#     #if the s is being update, clear old tag list.
+
+#     #create new tag list
+#     tag_names = form.cleaned_data['tags'].split('|')
+#     for tag_name in tag_names:
+#         if tag_name == "" or tag_name == " ":
+#             tag, dummy = TagEbook.objects.get_or_create(name=category.name)
+#         else:
+#             tag, dummy = TagEbook.objects.get_or_create(name=tag_name)
+#         ebook.tags.add(tag)
+        
+#     ebook.link = form.cleaned_data['link']
+#     if form.cleaned_data['image']:
+#         ebook.image = form.cleaned_data['image']
+#     ebook.publish_date = form.cleaned_data['publish_date']
+#     ebook.newest_episode = form.cleaned_data['newest_episode']
+#     ebook.description = form.cleaned_data['description']
+#     ebook.capicity = form.cleaned_data['capicity']
+#     ebook.point = form.cleaned_data['point']
+#     if ebook.point is None:
+#         ebook.point = 0
+#     #save  to database
+#     ebook.save()
+#     return ebook
+
+# @cache_page(60 * 15)  
+# def tag_ebook_cloud_page(request):
+#     tags = TagEbook.objects.order_by('name')
+    
+#     for tag in tags:
+#         tag.weight = Ebook.objects.filter(tags=tag, isActive=True).count()
+        
+#     variables = {'tags': tags}
+#     return render(request, 'ebook/tag_ebook_cloud_page.html', variables)
+def _ebook_save(request, form, ebook_id):
+    category = CategoryEbook.objects.get(id=int(form.data['category']))
+
     if ebook_id == -1:
-        ebook =  Ebook.objects.create(category=category, post_by=request.user)
+        ebook = Ebook.objects.create(category=category, post_by=request.user)
     else:
         ebook = Ebook.objects.get(id=ebook_id)
-        ebook.tags = ""
+        # Xóa hết tags cũ trước khi add tag mới
+        ebook.tags.clear()
 
     ebook.category = category
-    #update  title.
     ebook.name = form.cleaned_data['name']
     ebook.author = form.cleaned_data['author']
-    
-    #if the s is being update, clear old tag list.
 
-    #create new tag list
     tag_names = form.cleaned_data['tags'].split('|')
     for tag_name in tag_names:
-        if tag_name == "" or tag_name == " ":
-            tag, dummy = TagEbook.objects.get_or_create(name=category.name)
-        else:
-            tag, dummy = TagEbook.objects.get_or_create(name=tag_name)
+        tag_name = tag_name.strip()
+        if not tag_name:
+            tag_name = category.name  # fallback nếu tag rỗng
+        tag, created = Tag.objects.get_or_create(name=tag_name, category='ebook')
         ebook.tags.add(tag)
-        
+
     ebook.link = form.cleaned_data['link']
+
     if form.cleaned_data['image']:
         ebook.image = form.cleaned_data['image']
+
     ebook.publish_date = form.cleaned_data['publish_date']
     ebook.newest_episode = form.cleaned_data['newest_episode']
-    ebook.description = form.cleaned_data['description']
+    ebook.description = form.cleaned_data.get('description', '') or ''
     ebook.capicity = form.cleaned_data['capicity']
-    ebook.point = form.cleaned_data['point']
-    if ebook.point is None:
-        ebook.point = 0
-    #save  to database
+
+    ebook.point = form.cleaned_data.get('point') or 0
+
     ebook.save()
     return ebook
 
-@cache_page(60 * 15)  
+
+@cache_page(60 * 15)
 def tag_ebook_cloud_page(request):
-    tags = TagEbook.objects.order_by('name')
-    
+    tags = Tag.objects.filter(category='ebook').order_by('name')
+
     for tag in tags:
         tag.weight = Ebook.objects.filter(tags=tag, isActive=True).count()
-        
+
     variables = {'tags': tags}
     return render(request, 'ebook/tag_ebook_cloud_page.html', variables)
 	
@@ -1754,10 +1984,112 @@ def get_user_like_ebook(request):
 
 #Comic---------------------------------------------------------------------
 
+# @never_cache   
+# def get_comic_page(request):
+#     comic = Comic()
+#     tags = TagComic.objects.order_by('name')
+
+#     for tag in tags:
+#         tag.weight = Comic.objects.filter(tags=tag, isActive=True).count()
+
+#     formCaptcha = CaptchaForm()
+
+#     try:
+#         category_list = CategoryComic.objects.all()
+#         all_comic_list = comic.get_all_comic_list()
+#         new_comic_list = comic.get_new_comic_list()
+#         most_downloaded_comic_list = comic.get_most_downloaded_comic_list()
+#         hot_comic_list = comic.get_hot_comic_list()
+#     except:
+#         category_list = ""
+#         all_comic_list = ""
+#         new_comic_list = ""
+#         most_downloaded_comic_list = ""
+#         hot_comic_list = ""
+
+#     all_comic_list_paginator = Paginator(all_comic_list, COMICS_PER_PAGE)
+#     new_comic_list_paginator = Paginator(new_comic_list, COMICS_PER_PAGE)
+#     most_downloaded_comic_list_paginator = Paginator(most_downloaded_comic_list, COMICS_PER_PAGE)
+#     hot_comic_list_paginator = Paginator(hot_comic_list, COMICS_PER_PAGE)
+
+#     paging_all = True
+#     paging_new = True
+#     paging_download = True
+#     paging_hot = True
+
+#     if request.GET.get('page_all'):
+#         page_all = int(request.GET.get('page_all', '1'))
+#     else:
+#         page_all = 1
+#         paging_all = False
+
+#     if request.GET.get('page_new'):
+#         page_new = int(request.GET.get('page_new', '1'))
+#     else:
+#         page_new = 1
+#         paging_new = False
+
+#     if request.GET.get('page_download'):
+#         page_download = int(request.GET.get('page_download', '1'))
+#     else:
+#         page_download = 1
+#         paging_download = False
+
+#     if request.GET.get('page_hot'):
+#         page_hot = int(request.GET.get('page_hot', '1'))
+#     else:
+#         page_hot = 1
+#         paging_hot = False
+
+#     try:
+#         all_comic_list_page = all_comic_list_paginator.page(page_all)
+#     except (EmptyPage, InvalidPage):
+#         all_comic_list_page = all_comic_list_paginator.page(all_comic_list_paginator.num_pages)
+#     try:
+#         new_comic_list_page = new_comic_list_paginator.page(page_new)
+#     except (EmptyPage, InvalidPage):
+#         new_comic_list_page = new_comic_list_paginator.page(new_comic_list_paginator.num_pages)
+#     try:
+#         most_downloaded_comic_list_page = most_downloaded_comic_list_paginator.page(page_download)
+#     except (EmptyPage, InvalidPage):
+#         most_downloaded_comic_list_page = most_downloaded_comic_list_paginator.page(most_downloaded_comic_list_paginator.num_pages)
+#     try:
+#         hot_comic_list_page = hot_comic_list_paginator.page(page_hot)
+#     except (EmptyPage, InvalidPage):
+#         hot_comic_list_page = hot_comic_list_paginator.page(hot_comic_list_paginator.num_pages)
+
+#     ajax = request.GET.get('ajax')
+
+#     if ajax:
+#         if paging_all:
+#             variables = {'all_comic_list': all_comic_list_page, 'show_pagination': True}
+#             return render(request, 'comic/tab/tab_all_comic.html', variables)
+#         elif paging_new:
+#             variables = {'new_comic_list': new_comic_list_page, 'show_pagination': True}
+#             return render(request, 'comic/tab/tab_new_comic.html', variables)
+#         elif paging_download:
+#             variables = {'most_downloaded_comic_list': most_downloaded_comic_list_page, 'show_pagination': True}
+#             return render(request, 'comic/tab/tab_download_comic.html', variables)
+#         elif paging_hot:
+#             variables = {'hot_comic_list': hot_comic_list_page, 'show_pagination': True}
+#             return render(request, 'comic/tab/tab_hot_comic.html', variables)
+
+#     variables = {
+#         'show_pagination': True,
+#         'all_comic_list': all_comic_list_page,
+#         'new_comic_list': new_comic_list_page,
+#         'most_downloaded_comic_list': most_downloaded_comic_list_page,
+#         'hot_comic_list': hot_comic_list_page,
+#         'tags': tags,
+#         'category_list': category_list,
+#         'formCaptcha': formCaptcha
+#     }
+#     return render(request, 'comic/comic_page.html', variables)
 @never_cache   
 def get_comic_page(request):
     comic = Comic()
-    tags = TagComic.objects.order_by('name')
+    # Lấy tag chung, filter theo category 'comic'
+    tags = Tag.objects.filter(category='comic').order_by('name')
 
     for tag in tags:
         tag.weight = Comic.objects.filter(tags=tag, isActive=True).count()
@@ -2045,33 +2377,62 @@ def rating_comic(request):
         variables = {'comic':comic}
         return render(request, 'comic/average_rating.html', variables)   
      
+# @never_cache
+# def tag_comic_page(request, tag_name):
+#     tag = get_object_or_404(TagComic, name=tag_name)
+#     comics = tag.comic_set.filter(isActive=True).order_by('-id')
+    
+#     paginator = Paginator(comics, COMICS_TAG_PER_PAGE)
+#     try:
+#         page = int(request.GET.get('page', '1'))
+#     except ValueError:
+#         page = 1
+#     try:
+#         comics_page = paginator.page(page)
+#     except (EmptyPage, InvalidPage):
+#         comics_page = paginator.page(paginator.num_pages)
+    
+#     variables = {
+#                 'comics':   comics_page,
+#                 'tag_name': tag_name,
+#                 'show_tags': True,
+#                 'show_user': True,
+#                 'show_pagination': True                       
+#                 }
+#     ajax = request.GET.get('ajax')
+
+#     if ajax:
+#         return render(request, 'app/tag_comic.html', variables)
+#     return render(request, 'comic/tag_comic_page.html', variables)	
 @never_cache
 def tag_comic_page(request, tag_name):
-    tag = get_object_or_404(TagComic, name=tag_name)
+    # Lấy tag chung, filter category='comic'
+    tag = get_object_or_404(Tag, name=tag_name, category='comic')
     comics = tag.comic_set.filter(isActive=True).order_by('-id')
-    
+
     paginator = Paginator(comics, COMICS_TAG_PER_PAGE)
     try:
         page = int(request.GET.get('page', '1'))
     except ValueError:
         page = 1
+
     try:
         comics_page = paginator.page(page)
     except (EmptyPage, InvalidPage):
         comics_page = paginator.page(paginator.num_pages)
-    
+
     variables = {
-                'comics':   comics_page,
-                'tag_name': tag_name,
-                'show_tags': True,
-                'show_user': True,
-                'show_pagination': True                       
-                }
+        'comics': comics_page,
+        'tag_name': tag_name,
+        'show_tags': True,
+        'show_user': True,
+        'show_pagination': True
+    }
     ajax = request.GET.get('ajax')
 
     if ajax:
         return render(request, 'app/tag_comic.html', variables)
-    return render(request, 'comic/tag_comic_page.html', variables)	
+    return render(request, 'comic/tag_comic_page.html', variables)
 		
 @never_cache
 @login_required 
@@ -2165,29 +2526,76 @@ def comic_save_page(request):
     else:
         return render(request, 'comic/comic_save.html', variables)
   
-def _comic_save(request, form, comic_id):
+# def _comic_save(request, form, comic_id):
   
+#     category = CategoryComic.objects.get(id=int(form.data['category']))
+    
+#     if comic_id == -1:
+#         comic =  Comic.objects.create(category=category, post_by=request.user)
+#     else:
+#         comic = Comic.objects.get(id=comic_id)
+#         comic.tags = ""
+
+#     comic.category = category
+#     #update  title.
+#     comic.name = form.cleaned_data['name']
+#     comic.author = form.cleaned_data['author']
+    
+#     tag_names = form.cleaned_data['tags'].split('|')
+#     for tag_name in tag_names:
+#         if tag_name == "" or tag_name == " ":
+#             tag, dummy = TagComic.objects.get_or_create(name=category.name)
+#         else:
+#             tag, dummy = TagComic.objects.get_or_create(name=tag_name)
+#         comic.tags.add(tag)
+  
+#     comic.link = form.cleaned_data['link']
+#     if form.cleaned_data['image']:
+#         comic.image = form.cleaned_data['image']
+#     comic.publish_date = form.cleaned_data['publish_date']
+#     comic.newest_episode = form.cleaned_data['newest_episode']
+#     comic.description = form.cleaned_data['description']
+#     comic.capicity = form.cleaned_data['capicity']
+#     comic.point = form.cleaned_data['point']
+#     if comic.point is None:
+#         comic.point = 0
+#     #save  to database
+#     comic.save()
+#     return comic
+
+# @cache_page(60 * 15)  
+# def tag_comic_cloud_page(request):
+
+#     tags = TagComic.objects.order_by('name')
+        
+#     # Calculate tag weights
+#     for tag in tags:
+#         tag.weight = Comic.objects.filter(tags=tag, isActive=True).count()
+        
+#     variables = {'tags': tags}
+#     return render(request, 'comic/tag_comic_cloud_page.html', variables)
+
+def _comic_save(request, form, comic_id):
     category = CategoryComic.objects.get(id=int(form.data['category']))
     
     if comic_id == -1:
-        comic =  Comic.objects.create(category=category, post_by=request.user)
+        comic = Comic.objects.create(category=category, post_by=request.user)
     else:
         comic = Comic.objects.get(id=comic_id)
-        comic.tags = ""
+        comic.tags.clear()  # Xóa các tag cũ, nên dùng clear() thay vì gán rỗng string
 
     comic.category = category
-    #update  title.
     comic.name = form.cleaned_data['name']
     comic.author = form.cleaned_data['author']
-    
+
     tag_names = form.cleaned_data['tags'].split('|')
     for tag_name in tag_names:
-        if tag_name == "" or tag_name == " ":
-            tag, dummy = TagComic.objects.get_or_create(name=category.name)
+        if tag_name.strip() == "":
+            tag, dummy = Tag.objects.get_or_create(name=category.name, category='comic')
         else:
-            tag, dummy = TagComic.objects.get_or_create(name=tag_name)
+            tag, dummy = Tag.objects.get_or_create(name=tag_name.strip(), category='comic')
         comic.tags.add(tag)
-  
+
     comic.link = form.cleaned_data['link']
     if form.cleaned_data['image']:
         comic.image = form.cleaned_data['image']
@@ -2195,19 +2603,15 @@ def _comic_save(request, form, comic_id):
     comic.newest_episode = form.cleaned_data['newest_episode']
     comic.description = form.cleaned_data['description']
     comic.capicity = form.cleaned_data['capicity']
-    comic.point = form.cleaned_data['point']
-    if comic.point is None:
-        comic.point = 0
-    #save  to database
+    comic.point = form.cleaned_data['point'] or 0
+
     comic.save()
     return comic
 
 @cache_page(60 * 15)  
 def tag_comic_cloud_page(request):
-
-    tags = TagComic.objects.order_by('name')
-        
-    # Calculate tag weights
+    tags = Tag.objects.filter(category='comic').order_by('name')
+    
     for tag in tags:
         tag.weight = Comic.objects.filter(tags=tag, isActive=True).count()
         

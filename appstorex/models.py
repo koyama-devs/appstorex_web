@@ -1,4 +1,4 @@
-from datetime import datetime, timedelta
+﻿from datetime import datetime, timedelta
 
 from django.contrib import admin
 from django.contrib.auth.models import User
@@ -9,7 +9,38 @@ from django.template.loader import get_template
 from smtplib import SMTPException
 
 from config import settings as PDsettings
+from django.utils import translation
+from django.utils.translation import gettext_lazy as _
 
+class Tag(models.Model):
+    CATEGORY_CHOICES = [
+        ('app', _('App')),
+        ('ebook', _('Ebook')),
+        ('comic', _('Comic')),
+    ]
+    slug = models.SlugField()
+    category = models.CharField(max_length=10, choices=CATEGORY_CHOICES)
+    
+    class Meta:
+        unique_together = ('slug', 'category')
+    
+    def get_translated_name(self):
+        lang = translation.get_language()
+        translation_obj = self.translations.filter(language_code=lang).first()
+        if translation_obj:
+            return translation_obj.name
+        return self.slug
+
+class TagTranslation(models.Model): 
+    tag = models.ForeignKey(Tag, related_name='translations', on_delete=models.CASCADE)
+    language_code = models.CharField(max_length=10)
+    name = models.CharField(max_length=100)
+    
+    class Meta:
+        unique_together = ('tag', 'language_code')
+        
+    def __str__(self):
+        return f"{self.name} ({self.language_code})"
 
 class UserPoint(models.Model):
     user = models.ForeignKey(User, on_delete=models.CASCADE)
@@ -93,11 +124,24 @@ class CategoryApp(models.Model):
         return all_apps
 
 
-class TagApp(models.Model):
-    name = models.CharField(max_length=64, unique=True)
+# class TagApp(models.Model):
+#     name = models.CharField(max_length=64, unique=True)
 
-    def __str__(self):
-        return self.name
+#     def __str__(self):
+#         return self.name
+# class TagApp(models.Model):
+#     slug = models.SlugField(unique=True)
+
+# class TagAppTranslation(models.Model):
+#     tag = models.ForeignKey(TagApp, related_name='translations', on_delete=models.CASCADE)
+#     language_code = models.CharField(max_length=10)
+#     name = models.CharField(max_length=100)
+
+    # class Meta:
+    #     unique_together = ('tag', 'language_code')
+
+    # def __str__(self):
+    #     return f"{self.name} ({self.language_code})"
 
 
 class AppScreenImage(models.Model):
@@ -107,8 +151,6 @@ class AppScreenImage(models.Model):
 
     def __str__(self):
         return self.image.name
-
-
 class App(models.Model):
     name = models.CharField(max_length=200)
     post_by = models.ForeignKey(User, on_delete=models.CASCADE)
@@ -120,7 +162,7 @@ class App(models.Model):
     os = models.ManyToManyField(OS)
     osVersion = models.ManyToManyField(OSVersion, blank=True)
     category = models.ForeignKey(CategoryApp, on_delete=models.CASCADE)
-    tags = models.ManyToManyField(TagApp, default="")
+    tags = models.ManyToManyField(Tag)
     date = models.DateTimeField(auto_now_add=True)
     publish_date = models.DateField(auto_now_add=False, blank=True, null=True)
     downloadnum = models.IntegerField(default=0)
@@ -386,12 +428,24 @@ class CategoryEbook(models.Model):
         return all_ebooks
 
 
-class TagEbook(models.Model):
-    name = models.CharField(max_length=64, unique=True)
+# class TagEbook(models.Model):
+#     name = models.CharField(max_length=64, unique=True)
 
-    def __str__(self):
-        return self.name
+#     def __str__(self):
+#         return self.name
+# class TagEbook(models.Model):
+#     slug = models.SlugField(unique=True)
+    
+# class TagEbookTranslation(models.Model):
+#     tag = models.ForeignKey(TagEbook, related_name='translations', on_delete=models.CASCADE)
+#     language_code = models.CharField(max_length=10)
+# #     name = models.CharField(max_length=100)
 
+#     class Meta:
+#         unique_together = ('tag', 'language_code')
+
+#     def __str__(self):
+#         return f"{self.name} ({self.language_code})"
 
 class EbookScreenImage(models.Model):
     image = models.ImageField(
@@ -412,7 +466,7 @@ class Ebook(models.Model):
     )
     screen_images = models.ManyToManyField(EbookScreenImage, blank=True)
     category = models.ForeignKey(CategoryEbook, on_delete=models.CASCADE)
-    tags = models.ManyToManyField(TagEbook, default="")
+    tags = models.ManyToManyField(Tag)
     date = models.DateTimeField(auto_now_add=True)
     publish_date = models.DateField(auto_now_add=False, blank=True, null=True)
     downloadnum = models.IntegerField(default=0)
@@ -425,6 +479,7 @@ class Ebook(models.Model):
     rating_avgScore = models.FloatField(default=0.0)
     view_count = models.IntegerField(default=0)
     like_count = models.IntegerField(default=0)
+
 
     def __str__(self):
         return self.name
@@ -590,11 +645,24 @@ class CategoryComic(models.Model):
         return all_comics
 
 
-class TagComic(models.Model):
-    name = models.CharField(max_length=64, unique=True)
+# class TagComic(models.Model):
+#     name = models.CharField(max_length=64, unique=True)
 
-    def __str__(self):
-        return self.name
+#     def __str__(self):
+#         return self.name
+# class TagComic(models.Model):
+#     slug = models.SlugField(unique=True)
+
+# class TagComicTranslation(models.Model):
+#     tag = models.ForeignKey(TagComic, related_name='translations', on_delete=models.CASCADE)
+#     language_code = models.CharField(max_length=10)
+#     name = models.CharField(max_length=100)
+
+#     class Meta:
+#         unique_together = ('tag', 'language_code')
+
+#     def __str__(self):
+#         return f"{self.name} ({self.language_code})"
 
 
 class ComicScreenImage(models.Model):
@@ -616,7 +684,7 @@ class Comic(models.Model):
     )
     screen_images = models.ManyToManyField(ComicScreenImage, blank=True)
     category = models.ForeignKey(CategoryComic, on_delete=models.CASCADE)
-    tags = models.ManyToManyField(TagComic, default="")
+    tags = models.ManyToManyField(Tag)
     date = models.DateTimeField(auto_now_add=True)
     publish_date = models.DateField(auto_now_add=False, blank=True, null=True)
     downloadnum = models.IntegerField(default=0)
@@ -742,3 +810,4 @@ class FeedbackComic(models.Model):
         send_mail(
             subject, message, PDsettings.DEFAULT_FROM_EMAIL, [PDsettings.ADMIN_EMAIL]
         )
+    

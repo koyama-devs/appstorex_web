@@ -1,4 +1,4 @@
-import os
+﻿import os
 import chardet
 
 # Định nghĩa loại file cần chuyển

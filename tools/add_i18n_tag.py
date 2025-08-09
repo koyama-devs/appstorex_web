@@ -1,4 +1,4 @@
-import os
+﻿import os
 
 # Các thư mục nên bỏ qua (thư viện bên thứ ba hoặc môi trường ảo)
 SKIP_DIRS = ['venv', '.venv', 'env', 'site-packages', '__pycache__']

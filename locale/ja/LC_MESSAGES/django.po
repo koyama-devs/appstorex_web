@@ -459,8 +459,6 @@ msgid "close"
 msgstr "閉じる"
 
 #: .\templates\common\feedback\feedbackbox.html:14
-#, fuzzy
-#| msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của PDApp9"
 msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của AppStoreX"
 msgstr "あなたの意見はAppStoreXのメールボックスに送信されます"
 
@@ -483,8 +481,6 @@ msgid "Phải điền tất cả các trường."
 msgstr "すべての項目を入力してください。"
 
 #: .\templates\common\feedback\feedbackbox.html:34
-#, fuzzy
-#| msgid "Cảm ơn đã đóng góp ý kiến, PDApp9 sẽ trả lời bạn sớm nhất!"
 msgid "Cảm ơn đã đóng góp ý kiến, AppStoreX sẽ trả lời bạn sớm nhất!"
 msgstr "ご意見ありがとうございます。AppStoreXはできるだけ早く返信します！"
 
@@ -499,8 +495,6 @@ msgid "Đang gửi..."
 msgstr "送信中..."
 
 #: .\templates\common\home.html:11
-#, fuzzy
-#| msgid "PDapp9 | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
 msgid "AppStoreX | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
 msgstr "AppStoreX | スマートフォン用アプリ、ゲーム、電子書籍、漫画のストア"
 
@@ -544,8 +538,6 @@ msgid "Mã số thẻ cào:"
 msgstr "プリペイドカード番号："
 
 #: .\templates\common\user\add_user_point_box.html:28
-#, fuzzy
-#| msgid "PDApp9 sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
 msgid "AppStoreX sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
 msgstr "AppStoreXはできるだけ早くポイントを更新します。ありがとうございます！"
 
@@ -715,21 +707,4 @@ msgstr "現在、ログインするか"
 msgid " go back to the home page"
 msgstr "ホームページに戻ることができます。"
 
-#~ msgid "PDApp9 site admin"
-#~ msgstr "PDApp9 サイト管理"
 
-#~ msgid "PDApp9 Administration"
-#~ msgstr "PDApp9 管理画面"
-
-#~ msgid "Your usename and password didn't match. Please try again."
-#~ msgstr ""
-#~ "ユーザー名またはパスワードが間違っています。もう一度お試しください。"
-
-#~ msgid "Username:"
-#~ msgstr "ユーザー名："
-
-#~ msgid "Password:"
-#~ msgstr "パスワード："
-
-#~ msgid "Forgot password"
-#~ msgstr "パスワードをお忘れですか"

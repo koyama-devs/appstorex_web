@@ -1,11 +1,11 @@
-# Vietnamese Translation for PDApp9
-# Copyright (C) 2025 PDApp9 Project
-# This file is distributed under the same license as the PDApp9 package.
+# Vietnamese Translation for AppStoreX
+# Copyright (C) 2025 AppStoreX
+# This file is distributed under the same license as the AppStoreX package.
 # Translator: FULL NAME <EMAIL@ADDRESS>, 2025.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: PDApp9 1.0\n"
+"Project-Id-Version: AppStoreX 1.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-18 16:14+0900\n"
 "PO-Revision-Date: 2025-06-06 12:00+0900\n"
@@ -487,8 +487,6 @@ msgid "close"
 msgstr "Đóng"
 
 #: .\templates\common\feedback\feedbackbox.html:14
-#, fuzzy
-#| msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của PDApp9"
 msgid "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của AppStoreX"
 msgstr "Ý kiến của bạn sẽ được gửi đến hộp thư điện tử của AppStoreX"
 
@@ -511,8 +509,6 @@ msgid "Phải điền tất cả các trường."
 msgstr "Phải điền tất cả các trường."
 
 #: .\templates\common\feedback\feedbackbox.html:34
-#, fuzzy
-#| msgid "Cảm ơn đã đóng góp ý kiến, PDApp9 sẽ trả lời bạn sớm nhất!"
 msgid "Cảm ơn đã đóng góp ý kiến, AppStoreX sẽ trả lời bạn sớm nhất!"
 msgstr "Cảm ơn đã đóng góp ý kiến, AppStoreX sẽ trả lời bạn sớm nhất!"
 
@@ -527,8 +523,6 @@ msgid "Đang gửi..."
 msgstr "Đang gửi..."
 
 #: .\templates\common\home.html:11
-#, fuzzy
-#| msgid "PDapp9 | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
 msgid "AppStoreX | Kho Ứng dụng, Game, Ebook, Comic cho Smartphone"
 msgstr "AppStoreX | Kho Ứng dụng, Game, Ebook, Truyện tranh cho Smartphone"
 
@@ -574,8 +568,6 @@ msgid "Mã số thẻ cào:"
 msgstr "Mã số thẻ cào:"
 
 #: .\templates\common\user\add_user_point_box.html:28
-#, fuzzy
-#| msgid "PDApp9 sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
 msgid "AppStoreX sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
 msgstr "AppStoreX sẽ cập nhật điểm cho bạn sớm nhất có thể, cảm ơn!"
 
@@ -748,30 +740,3 @@ msgstr "Bây giờ bạn có thể đăng nhập"
 msgid " go back to the home page"
 msgstr "quay lại trang chủ"
 
-#~ msgid "PDApp9 site admin"
-#~ msgstr "Quản trị site PDApp9"
-
-#~ msgid "PDApp9 Administration"
-#~ msgstr "Quản lý PDApp9"
-
-#, fuzzy
-#~| msgid "or"
-#~ msgid "rb"
-#~ msgstr "hoặc"
-
-#, fuzzy
-#~| msgid "or"
-#~ msgid "r"
-#~ msgstr "hoặc"
-
-#~ msgid "Your usename and password didn't match. Please try again."
-#~ msgstr "Tên đăng nhập hoặc mật khẩu không đúng. Vui lòng thử lại."
-
-#~ msgid "Username:"
-#~ msgstr "Tên đăng nhập:"
-
-#~ msgid "Password:"
-#~ msgstr "Mật khẩu:"
-
-#~ msgid "Forgot password"
-#~ msgstr "Quên mật khẩu"

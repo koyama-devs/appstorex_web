@@ -96,7 +96,7 @@ function addFeedbackEbook(ebook_id) {
 						});	
                           	
                 	
-					$('#feedback-success').html('Ý kiến của bạn đã được gửi tới người quản trị, PDApp9 sẽ sớm trả lời bạn. Cảm ơn!');
+					$('#feedback-success').html('Ý kiến của bạn đã được gửi tới người quản trị, AppStoreX sẽ sớm trả lời bạn. Cảm ơn!');
 					$('#feedback-success').show('fast');
 					
 					$('#id_name').val('');
